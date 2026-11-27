@@ -1008,15 +1008,6 @@ const works = [
 
 
 // Function definitions
-
-const turnOffPreloader = () => {
-    const preloader = document.querySelector("#pre-loader");
-    preloader.style.display = "none";
-
-    const main = document.querySelector(".main");
-    main.style.display = "block";
-}
-
 const loadContentFromUrl = () => {
     let hash = window.location.hash;
 
@@ -1060,81 +1051,63 @@ const generateInfoParagraphs = (work) => {
     return info;
 }
 
-const generateThumbnails = (work) =>{
-    let aditionalImages = '<div class="image active" style="background-image: url(images/media-works/thumbnails/' + work.hero + '.jpg);"> <p style="display:none;">' + work.description + '</p></div>';
-
-    for (let i = 0; i < work.aditionalImages.length; i++) {
-            aditionalImages += '<div class="image" style="background-image: url(images/media-works/thumbnails/' + work.aditionalImages[i].name + '.jpg);"> <p style="display:none;">' + work.aditionalImages[i].description + '</p></div>';
-    }
-
-    return aditionalImages;
+const generateImage = (work, name, description, isFirst) => {
+    return `
+        <div class="image">
+            <picture>
+                <source srcset="images/media-works/content/${name}.webp" type="image/webp">
+                <source srcset="images/media-works/content/${name}.jpg" type="image/jpeg">
+                <img src="images/media-works/content/${name}.jpg" alt="${work.title} ${description}" ${isFirst ? '' : 'loading="lazy"'}>
+            </picture>
+            ${description ? `<p class="description">${description}</p>` : ''}
+        </div>
+    `;
 }
 
-const generateContent = (work, paragraphsInfo, thumbnails) => {
+const generateImages = (work) => {
+    let images = generateImage(work, work.hero, work.description, true);
+
+    for (let i = 0; i < work.aditionalImages.length; i++) {
+        images += generateImage(work, work.aditionalImages[i].name, work.aditionalImages[i].description, false);
+    }
+
+    return images;
+}
+
+const generateContent = (work, paragraphsInfo, images) => {
     let content = `
         <div class="content-container">
 
-            <div class="pre-loader pre-loader-content">
+          <div class="pre-loader-content">
             <div class="loader">
                 <svg viewBox="25 25 50 50">
                 <circle cx="50" cy="50" r="20"></circle>
                 </svg>
             </div>
-            </div>
+          </div>
 
-            <div class="content" style="display:none;">
+          <div class="content" style="display:none;">
 
-                <div class="image-container">
-                    <div class="image">
+              <div class="button-container">
+                  <button type="button" class="back">
+                      <img src="icons/cheveron-left.svg" alt="Left arrow icon.">
+                      <span class="boldify">Back to Work</span>
+                  </button>
+              </div>
 
-                        <picture>
-                        <source id="sourceWebp" srcset="images/media-works/content/${work.hero}.webp" type="image/webp">
-                        <source id="sourceJpg" srcset="images/media-works/content/${work.hero}.jpg" type="image/jpeg">
-                        <img id="srcImg" src="images/media-works/content/${work.hero}.jpg" alt="${work.title} ${work.description}">
-                        </picture>
+              <div class="info-container">
+                  <div class="info text">
+                      <p class="title">${work.title}</p>
+                      ${paragraphsInfo}
+                  </div>
+              </div>
 
-                        <div class="">
-                            <p class="description">${work.description}</p>
-                        </div>
-                    </div>
-                </div>
+              <div class="image-container">
+                  ${images}
+              </div>
 
-                <div class="info-container">
+          </div>
 
-                    <div class="info">
-
-                        <div class="button-container">
-                            <button type="button" class="close">
-                                <img aria-hidden="true" src="icons/close-outline.svg" alt="Menu icon.">
-                            </button>
-                        </div>
-
-                        <p class="title">${work.title}</p>
-
-                        ${paragraphsInfo}
-                    </div>
-
-
-                    <p class="more" ${work.aditionalImages.length > 0 ? '' : 'style="display:none;"'}>More images:</p>
-                    <div class="aditional-images" ${work.aditionalImages.length > 0 ? '' : 'style="display:none;"'}>
-                        ${thumbnails}
-                    </div>
-
-                </div>
-
-                <div class="controls-container" ${work.aditionalImages.length > 0 ? '' : 'style="display:none;"'}>
-                    <div class="controls">
-                        <button aria-label="Previous image" type="button" name="button" class="previous">
-                            <img aria-hidden="true" src="icons/cheveron-outline-left.svg" alt="Left icon.">
-                        </button>
-
-                        <button aria-label="Next image" type="button" name="button" class="next">
-                            <img aria-hidden="true" src="icons/cheveron-outline-right.svg" alt="Close menu icon.">
-                        </button>
-                    </div>
-                </div>
-
-            </div>
         </div>
     `;
 
@@ -1167,180 +1140,15 @@ const closeAndResetWindow = () => {
     });
 }
 
-const selectImage = (event) => {
-    const heroImage = document.querySelector(".image picture");
-
-    const sourceWebp = document.querySelector("#sourceWebp");
-    const sourceJpg = document.querySelector("#sourceJpg");
-    const srcImg = document.querySelector("#srcImg");
-
-    // Avoid image transition
-    srcImg.style.transitionProperty = "none";
-    srcImg.style.right = "unset";
-    srcImg.style.left = "unset";
-
-    const aditionalImages = document.querySelectorAll(".aditional-images .image");
-
-    aditionalImages.forEach((element) => {
-        element.classList.remove("active");
-    });
-
-    event.currentTarget.classList.add("active");
-
-    const to = (event.currentTarget.style.backgroundImage.length) -6;
-    const url = event.currentTarget.style.backgroundImage.slice(35, to);
-
-    const description = event.currentTarget.firstElementChild.innerHTML;
-
-    sourceWebp.srcset = "images/media-works/content/" + url + ".webp";
-    sourceJpg.srcset = "images/media-works/content/" + url + ".jpg";
-    srcImg.src = "images/media-works/content/" + url + ".jpg";
-
-    heroImage.nextElementSibling.firstElementChild.innerHTML = description;
-}
-
-const next = () => {
-    const heroImage = document.querySelector(".image img");
-    // reset properties
-    heroImage.style.right = "unset";
-    heroImage.style.left = "unset";
-
-    const aditionalImages = document.querySelectorAll(".aditional-images .image");
-
-    const currentSelected = document.querySelector(".image.active");
-
-    let nextImage = currentSelected.nextElementSibling;
-
-    if (nextImage == null){
-        nextImage = aditionalImages[0];
-    }
-
-    aditionalImages.forEach((element) => {
-        element.classList.remove("active");
-    });
-
-    nextImage.classList.add("active");
-
-    const to = (nextImage.style.backgroundImage.length) -6;
-    const url = nextImage.style.backgroundImage.slice(35, to);
-
-    const description = nextImage.firstElementChild.innerHTML;
-
-    // set transition
-    heroImage.style.opacity = "0";
-    heroImage.style.transitionProperty = "none";
-    heroImage.style.right = "-100%";
-    heroImage.style.transitionProperty = "right";
-
-    const sourceWebp = document.querySelector("#sourceWebp");
-    const sourceJpg = document.querySelector("#sourceJpg");
-    const srcImg = document.querySelector("#srcImg");
-
-    sourceWebp.srcset = "images/media-works/content/" + url + ".webp";
-    sourceJpg.srcset = "images/media-works/content/" + url + ".jpg";
-    srcImg.src = "images/media-works/content/" + url + ".jpg";
-
-
-    srcImg.onload = () => {
-        setTimeout(() => {
-            heroImage.style.opacity = "1";
-            heroImage.style.right = "0%";
-        }, 200);
-    };
-
-
-    heroImage.parentElement.nextElementSibling.firstElementChild.innerHTML = description;
-}
-
-const previous = () => {
-    const heroImage = document.querySelector(".image img");
-    // reset properties
-    heroImage.style.right = "unset";
-    heroImage.style.left = "unset";
-
-    const aditionalImages = document.querySelectorAll(".aditional-images .image");
-
-    const currentSelected = document.querySelector(".image.active");
-
-    let previousImage = currentSelected.previousElementSibling;
-
-    if (previousImage == null){
-        const lastImage = (aditionalImages.length) -1;
-        previousImage = aditionalImages[lastImage];
-    }
-
-    aditionalImages.forEach((element) => {
-        element.classList.remove("active");
-    });
-
-    previousImage.classList.add("active");
-
-    const to = (previousImage.style.backgroundImage.length) -6;
-    const url = previousImage.style.backgroundImage.slice(35, to);
-
-    const description = previousImage.firstElementChild.innerHTML;
-
-    // set transition
-    heroImage.style.opacity = "0";
-    heroImage.style.transitionProperty = "none";
-    heroImage.style.left = "-100%";
-    heroImage.style.transitionProperty = "left";
-
-    const sourceWebp = document.querySelector("#sourceWebp");
-    const sourceJpg = document.querySelector("#sourceJpg");
-    const srcImg = document.querySelector("#srcImg");
-
-    sourceWebp.srcset = "images/media-works/content/" + url + ".webp";
-    sourceJpg.srcset = "images/media-works/content/" + url + ".jpg";
-    srcImg.src = "images/media-works/content/" + url + ".jpg";
-
-
-    srcImg.onload = () => {
-        setTimeout(() => {
-            heroImage.style.opacity = "1";
-            heroImage.style.left = "0%";
-        }, 200);
-    };
-
-    heroImage.parentElement.nextElementSibling.firstElementChild.innerHTML = description;
-}
-
-const swipeImage = () => {
-    let image = document.querySelector(".main-works .image-container .image img");
-
-    if (document.querySelector(".aditional-images").children.length > 1){
-        let touchstartX = 0;
-        let touchendX = 0;
-
-        image.addEventListener('touchstart', function(event){
-            touchstartX = event.changedTouches[0].screenX;
-        }, {passive: true});
-
-        image.addEventListener('touchend', function(event) {
-            touchendX = event.changedTouches[0].screenX;
-            handleGesture(touchendX, touchstartX);
-        }, {passive: true});
-    }
-}
-
-const handleGesture = (touchendX, touchstartX) => {
-    if (touchendX < touchstartX && (touchstartX - touchendX) > 50 ) {
-        next();
-    }
-    if (touchendX > touchstartX && (touchendX - touchstartX > 50) ) {
-        previous();
-    }
-}
-
 const loadContent = (work) => {
 
     removeKeyboardFocus();
 
     const info = generateInfoParagraphs(work);
 
-    const aditionalImages = generateThumbnails(work);
+    const images = generateImages(work);
 
-    const content = generateContent(work, info, aditionalImages);
+    const content = generateContent(work, info, images);
 
     const mainWorks = document.querySelector(".main-works");
     mainWorks.insertAdjacentHTML('beforeend', content);
@@ -1349,7 +1157,6 @@ const loadContent = (work) => {
     document.querySelector("html").style.overflowY = "hidden";
 
     turnOffContentPreloader();
-
 
     // Add content functionalities:
 
@@ -1362,72 +1169,35 @@ const loadContent = (work) => {
         }
     });
 
-    // Close window by clicking X icon
+    // Close window by clicking back icon
     const close = document.querySelector(".button-container button");
     close.addEventListener('click', closeAndResetWindow);
 
-    // Change hero image by clicking an aditional image
-    const aditionalImagesContent = document.querySelectorAll(".aditional-images .image");
-
-    aditionalImagesContent.forEach((image) => {
-        image.addEventListener("click", selectImage);
-    });
-
-    // Change hero image by clicking < / >  icons
-    const nextArrow = document.querySelector(".controls .next");
-    nextArrow.addEventListener('click', next);
-
-    const previousArrow = document.querySelector(".controls .previous");
-    previousArrow.addEventListener('click', previous);
-
     // Key events
     document.onkeydown = (e) => {
-        const key = e.key;
-
-        if (key === 'ArrowLeft' && work.aditionalImages.length > 0){
-            previous();
-        }
-        if (key === 'ArrowRight' && work.aditionalImages.length > 0){
-            next();
-        }
-        if (key === 'Escape'){
+        if (e.key === 'Escape'){
             closeAndResetWindow();
         }
     }
-
-    // Touch events for swiping image
-    swipeImage();
 }
 
 
 // Code execution
 
-window.onload = () =>  {
+window.addEventListener('load', () => {
+  loadContentFromUrl();
+});
 
-    loadContentFromUrl();
-
-    // Set viewport for mobile
-    // First we get the viewport height and we multiple it by 1% to get a value for a vh unit
-    let vh = window.innerHeight * 0.01;
-    // Then we set the value in the --vh custom property to the root of the document
-    document.documentElement.style.setProperty('--vh', `${vh}px`);
-
-    turnOffPreloader();
-};
-
-
-window.onhashchange = () => {
+window.addEventListener('hashchange', () => {
     // In case back button is clicked
     checkUrlAndCloseWindow();
-};
-
+});
 
 const galleryImages = document.querySelectorAll(".main-works .row .col");
 
 galleryImages.forEach((image) => {
     image.addEventListener("click", fetchAndLoadWork);
 });
-
 
 // Lazy loading images:
 if ("IntersectionObserver" in window) {
