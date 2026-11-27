@@ -1,0 +1,56 @@
+/*************************************/
+/*                                   */
+/*              CONTACT              */
+/*                                   */
+/*************************************/
+
+.main-contact {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @media (min-width:992px) {
+    flex-direction: row;
+  }
+}
+
+.main-contact .info-container {
+  text-align: center;
+  margin: 0 auto;
+
+  @media (min-width:992px) {
+    width: 45%;
+  }
+}
+
+.main-contact .info-container p {
+  margin: 35px 18px 10px;
+
+  @media (min-width:992px) {
+    margin: 42px 18px 10px;
+  }
+}
+
+.main-contact .info-container a {
+  text-decoration: underline;
+  margin: 0;
+}
+
+.main-contact .image-container {
+  width: 100%;
+  margin: 40px 0 0;
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+
+  @media (min-width:992px) {
+    width: 50%;
+    margin: 0;
+    border-top: none;
+  }
+}
+
+.main-contact .image-container img {
+  width: 100%;
+}
