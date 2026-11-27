@@ -30,12 +30,13 @@
     <meta name="google-site-verification" content="CvuJhiNGD3_lOTLGGaXsOGxU1iEVtcPrb66tmn_yLo8" />
 
     <!-- Fonts -->
-    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;600&display=swap" rel="stylesheet"> -->
+    <link rel="preload" href="./fonts/Oswald-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="./fonts/Oswald-Medium.ttf" as="font" type="font/ttf" crossorigin>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="css/styles-home.css?v=1.1.0">
+    <link rel="stylesheet" href="css/general-settings.css?v=3.0.0">
+    <link rel="stylesheet" href="css/preloader.css?v=3.0.0">
+    <link rel="stylesheet" href="css/styles-home.css?v=3.0.0">
 
     <!-- Clarity -->
     <!-- <script type="text/javascript">
@@ -45,8 +46,8 @@
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "9pu050nfeg");
     </script> -->
-
   </head>
+
   <body>
 
     <div class="pre-loader">
@@ -57,71 +58,42 @@
       </div>
     </div>
 
-    <main class="main-home">
+    <div class="container">
 
-        <div class="name-container">
+      <main class="main main-home">
+
+        <nav class="home">
+
+          <div class="heading">
             <h1>Max Dalton</h1>
             <p>Illustration</p>
-        </div>
+          </div>
 
-        <div class="image-container">
-            <a href="work.html">
-
-            </a>
-        </div>
-
-        <nav class="mobile home">
-            <button aria-label="Open Menu" class="open" type="button" name="button">
-                <img aria-hidden="true" src="icons/menu.svg" alt="Open menu icon.">
-            </button>
-
-            <button aria-label="Close Menu" class="close" type="button" name="button">
-                <img aria-hidden="true" src="icons/close-outline.svg" alt="Close menu icon.">
-            </button>
-
-            <ul class="menu-items">
-                <li>
-                  <a href="about.html">About</a>
-                </li>
-                <li>
-                  <a href="work.html">Work</a>
-                </li>
-                <li>
-                  <a href="shop.html">Shop</a>
-                </li>
-                <li>
-                  <a href="news.html">Latest News</a>
-                </li>
-                <li>
-                  <a href="contact.html">Contact</a>
-                </li>
-            </ul>
-        </nav>
-
-        <nav class="desktop home">
           <ul class="menu-items">
             <li>
-              <a href="about.html" title="About">About</a>
+              <a href="about.html">About</a>
             </li>
             <li>
-              <a href="work.html" title="Work">Work</a>
+              <a href="work.html">Work</a>
             </li>
             <li>
-              <a href="shop.html" title="Shop">Shop</a>
+              <a href="shop.html">Shop</a>
             </li>
             <li>
-              <a href="news.html" title="Latest News">Latest News</a>
+              <a href="news.html">Latest News</a>
             </li>
             <li>
-              <a href="contact.html" title="Contact">Contact</a>
+              <a href="contact.html">Contact</a>
             </li>
           </ul>
+
         </nav>
 
+      </main>
 
-    </main>
+    </div>
 
-    <script src="js/home.js?v=1.0.0"></script>
+    <script src="js/preloader.js?v=3.0.0"></script>
 
   </body>
 </html>
