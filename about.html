@@ -19,8 +19,15 @@
 
     <meta name="description" content="I'm Max Dalton, an illustrator, painter and occasional musician and writer.">
 
+    <!-- Fonts -->
+    <link rel="preload" href="./fonts/Oswald-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="./fonts/Oswald-Medium.ttf" as="font" type="font/ttf" crossorigin>
+
     <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css?v=1.1.1">
+    <link rel="stylesheet" href="css/general-settings.css?v=3.0.0">
+    <link rel="stylesheet" href="css/preloader.css?v=3.0.0">
+    <link rel="stylesheet" href="css/navigation.css?v=3.0.0">
+    <link rel="stylesheet" href="css/styles-about.css?v=3.0.0">
 
     <!-- Clarity -->
     <!-- <script type="text/javascript">
@@ -30,106 +37,105 @@
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "9pu050nfeg");
     </script> -->
-
   </head>
+
   <body>
+
+    <div class="pre-loader">
+      <div class="loader">
+        <svg viewBox="25 25 50 50">
+          <circle cx="50" cy="50" r="20"></circle>
+        </svg>
+      </div>
+    </div>
 
     <div class="container">
 
-        <nav class="mobile general">
+      <nav class="general">
 
-            <a href="/" class="name-container">
-                <h1>Max Dalton</h1>
-                <p>Illustration</p>
-            </a>
+        <a href="/" class="heading">
+          <h1>Max Dalton</h1>
+        </a>
 
-            <div class="">
-                <button aria-label="Open Menu" class="open" type="button" name="button">
-                    <img aria-hidden="true" src="icons/menu.svg" alt="Menu icon.">
-                </button>
+        <button aria-label="Open Menu" class="open" type="button" name="button">
+          <img aria-hidden="true" src="icons/menu.svg" alt="Menu icon.">
+        </button>
 
-                <button aria-label="Close Menu" class="close" type="button" name="button">
-                    <img aria-hidden="true" src="icons/close-outline.svg" alt="Menu icon.">
-                </button>
+        <button aria-label="Close Menu" class="close" type="button" name="button">
+          <img aria-hidden="true" src="icons/close.svg" alt="Menu icon.">
+        </button>
 
-                <ul class="menu-items">
-                    <li>
-                      <a href="about.html" style="font-family: 'Josefin Sans Bold', sans-serif; font-weight: 600;">About</a>
-                    </li>
-                    <li>
-                      <a href="work.html">Work</a>
-                    </li>
-                    <li>
-                      <a href="shop.html">Shop</a>
-                    </li>
-                    <li>
-                      <a href="news.html">Latest News</a>
-                    </li>
-                    <li>
-                      <a href="contact.html">Contact</a>
-                    </li>
-                </ul>
-            </div>
+        <ul class="menu-items">
+          <li>
+            <a href="about.html" data-title="About" style="font-family: 'Oswald Medium', sans-serif; font-weight: 500;">About</a>
+          </li>
+          <li>
+            <a href="work.html" data-title="Work">Work</a>
+          </li>
+          <li>
+            <a href="shop.html" data-title="Shop">Shop</a>
+          </li>
+          <li>
+            <a href="news.html" data-title="Latest News">Latest News</a>
+          </li>
+          <li>
+            <a href="contact.html" data-title="Contact">Contact</a>
+          </li>
+        </ul>
 
-        </nav>
+      </nav>
 
+      <main class="main main-about">
 
-        <nav class="desktop general">
-
-            <a href="/" class="name-container">
-                <h1>Max Dalton</h1>
-                <p>Illustration</p>
-            </a>
-
-            <ul class="menu-items">
-                <li>
-                  <a href="about.html" style="font-family: 'Josefin Sans Bold', sans-serif; font-weight: 600;">About</a>
-                </li>
-                <li>
-                  <a href="work.html">Work</a>
-                </li>
-                <li>
-                  <a href="shop.html">Shop</a>
-                </li>
-                <li>
-                  <a href="news.html">Latest News</a>
-                </li>
-                <li>
-                  <a href="contact.html">Contact</a>
-                </li>
-                </ul>
-        </nav>
-
-        <div class="pre-loader">
-          <div class="loader">
-            <svg viewBox="25 25 50 50">
-              <circle cx="50" cy="50" r="20"></circle>
-            </svg>
-          </div>
+        <div class="image-container">
+          <div class="image"></div>
         </div>
 
-        <main class="main main-about">
+        <div class="bio-container">
+          <h2>About</h2>
 
-            <div class="image-container">
-            </div>
+          <p class="text"><span class="boldify">Max Dalton</span> (b. 1975) is a graphic artist and author whose work moves between illustration, publishing, advertising and design. Characterised by an obsessive attention to detail and a distinctive sense of colour, his work has taken many forms, from books and advertising campaigns to record covers, packaging, limited-edition prints and exhibitions.</p>
 
-            <div class="bio-container">
-                <p class="title">About</p>
-                <p>I'm Max Dalton, an illustrator, painter and occasional musician and writer. I often create illustrations for posters, books, magazines, newspapers, advertising and products.</p>
-                <p>In the last fifteen years I've participated in many group and solo art shows in New York, San Francisco, Los Angeles, Arizona, Paris, Seoul and more. I'm represented by Spoke Art Gallery.</p>
-                <p>My work has been published in many magazines such as The New Yorker, Monocle and O, The Oprah Magazine.</p>
-            </div>
+          <p class="text">His illustrations have appeared in The New Yorker, Monocle, Entertainment Weekly and numerous other publications. He has worked on advertising, branding and product projects internationally, including campaigns for Suntory Craft Boss in Japan, McDonald's in the USA, Eurostar and the Financial Times in the UK, as well as projects for Samsung and Seventeen.</p>
 
-        </main>
+          <p class="text">Dalton has illustrated numerous books, including The Wes Anderson Collection series, Mad Men Carousel and Breaking Bad 101 (Abrams Books), Mister Rogers' Neighborhood (Clarkson Potter) and The Lonely Phone Booth (Godine).</p>
+
+          <p class="text">Since 2010, he has also produced more than 100 limited-edition prints and other works for Spoke Art Gallery in New York. His work has been shown in numerous solo and group exhibitions in New York, Los Angeles, San Francisco and elsewhere, including a major retrospective at MAMU in Seoul in 2021. His limited-edition prints, paintings and drawings are held in private collections around the world.</p>
+
+          <p class="text">He lives and works in Berlin, Germany.</p>
+
+          <h3>Selected clients</h3>
+
+          <ul>
+            <li class="text">The New Yorker</li>
+            <li class="text">Abrams Books</li>
+            <li class="text">Hachette Book Group</li>
+            <li class="text">Thames & Hudson</li>
+            <li class="text">Pledis Entertainment</li>
+            <li class="text">Penguin Random House</li>
+            <li class="text">Suntory Craft Boss</li>
+            <li class="text">AEON</li>
+            <li class="text">McDonalds</li>
+            <li class="text">ESPN</li>
+            <li class="text">CGV cinemas</li>
+            <li class="text">Samsung</li>
+            <li class="text">The Financial Times</li>
+            <li class="text">Entertainment Weekly</li>
+            <li class="text">Disney</li>
+            <li class="text">Amazon</li>
+            <li class="text">Nickelodeon</li>
+            <li class="text">United States Golf Association</li>
+            <li class="text">Monocle</li>
+            <li class="text">Frank Lloyd Wright Foundation</li>
+          </ul>
+        </div>
+
+      </main>
 
     </div>
 
-
-    <script src="js/preloader.js?v=1.0.0"></script>
-
-    <script src="js/nav-general.js?v=1.0.0"></script>
-
-    <script src="js/about.js?v=1.0.0"></script>
+    <script src="js/preloader.js?v=3.0.0"></script>
+    <script src="js/nav-general.js?v=3.0.0"></script>
 
   </body>
 </html>
