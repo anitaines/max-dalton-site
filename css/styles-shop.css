@@ -1,0 +1,37 @@
+/*************************************/
+/*                                   */
+/*               SHOP                */
+/*                                   */
+/*************************************/
+
+.main-shop {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: space-between;
+  justify-content: center;
+}
+
+.main-shop .item-container a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-shop .item-container img {
+  width: 100px;
+}
+
+.main-shop .item-container p {
+  text-decoration: underline;
+  margin: 0;
+  padding: 21px 0 0 20px;
+}
+
+.main-shop .image-container {
+  background-color: #fff;
+  text-align: center;
+}
+
+.main-shop .image-container img {
+  width: 100%;
+}
