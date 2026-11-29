@@ -92,9 +92,16 @@
 
       </main>
 
+      <div class="disclaimer">© <span id="current-year">2026</span> Max Dalton - All rights reserved</div>
+
     </div>
 
     <script src="js/preloader.js?v=3.0.0"></script>
+
+    <script>
+      const currentYear = document.getElementById('current-year');
+      if (currentYear) currentYear.textContent = new Date().getFullYear();
+    </script>
 
   </body>
 </html>
