@@ -220,6 +220,7 @@
   list-style: none;
   padding: 0;
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
 
   @media (min-width:992px) {
@@ -235,7 +236,7 @@
   background-color: #fff;
   height: 30px;
   width: 30px;
-  margin: 0 10px;
+  margin: 10px;
   text-align: center;
   line-height: 26px;
 }
@@ -267,7 +268,7 @@
   height: 44px;
 
   @media (min-width:992px) {
-    bottom: -8px;
+    bottom: 0;
   }
 }
 
