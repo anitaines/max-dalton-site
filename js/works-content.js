@@ -1,1009 +1,1486 @@
 // Data
 const works = [
-    {
-        name: 'Guggenheim',
-        hero: 'guggenheim', //.jpg || .webp
-        description: 'Poster',
-        title: 'The Guggenheim',
-        info: ["Poster created for the 2018 Frank Lloyd Wright Foundation's show Timeless."],
-        aditionalImages: [
-            {
-                name: 'guggenheim_det_1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'guggenheim_det_2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'guggenheim_det_3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'guggenheim_det_4', //.jpg || .webp
-                description: 'Poster detail',
-            }
-        ]
-
-    },
-    {
-        name: 'Warhol',
-        hero: 'warhol', //.jpg || .webp
+  {
+    name: 'monet',
+    hero: 'monet_main', //.jpg || .webp
+    description: '',
+    title: 'Claude Monet painting at Giverny',
+    info: ['From the book "Painters of the 20th Century Painting in Their Studios".'],
+    additionalImages: [
+      {
+        name: 'monet_det1', //.jpg || .webp
         description: '',
-        title: "Andy Warhol's studio",
-        info: ['Illustration for the upcoming book Painters of the 20th century painting in their studios.'],
-        aditionalImages: [
-            {
-                name: 'warhol_det_1', //.jpg || .webp
-                description: 'Detail',
-            },
-            {
-                name: 'warhol_det_2', //.jpg || .webp
-                description: 'Detail',
-            }
-        ]
-
-    },
-    {
-        name: 'Seoul',
-        hero: 'seoul_1', //.jpg || .webp
-        description: 'Picture credit: My Art Museum',
-        title: "My Art Museum (Seoul)",
-        info: ['Solo show at My Art Museum located in Seoul, South Korea (2021)'],
-        aditionalImages: [
-            {
-                name: 'seoul_2', //.jpg || .webp
-                description: 'Picture credit: My Art Museum',
-            },
-            {
-                name: 'seoul_3', //.jpg || .webp
-                description: 'Picture credit: My Art Museum',
-            },
-            {
-                name: 'seoul_4', //.jpg || .webp
-                description: 'Picture credit: My Art Museum',
-            },
-            {
-                name: 'seoul_5', //.jpg || .webp
-                description: 'Picture credit: My Art Museum',
-            },
-            {
-                name: 'seoul_6', //.jpg || .webp
-                description: 'Picture credit: My Art Museum',
-            },
-            {
-                name: 'seoul_7', //.jpg || .webp
-                description: 'Picture credit: My Art Museum',
-            },
-            {
-                name: 'seoul_8', //.jpg || .webp
-                description: 'Picture credit: My Art Museum',
-            }
-        ]
-
-    },
-    {
-        name: 'FrenchDispatch',
-        hero: 'tfd', //.jpg || .webp
-        description: 'Book cover',
-        title: 'The French Dispatch Book',
-        info: ['Cover for the fifth volume of The New York Times best-seller The Wes Anderson Collection books.', 'To be released in 2022.'],
-        aditionalImages: [
-            {
-                name: 'tfd_det_1', //.jpg || .webp
-                description: 'Book cover detail',
-            },
-            {
-                name: 'tfd_det_2', //.jpg || .webp
-                description: 'Book cover detail',
-            },
-            {
-                name: 'tfd_det_3', //.jpg || .webp
-                description: 'Book cover detail',
-            }
-        ]
-
-    },
-    {
-        name: 'RomeoAndJuliet',
-        hero: 'romeojuliet', //.jpg || .webp
-        description: 'Poster',
-        title: 'Romeo and Juliet',
-        info: ["Poster created for the 2019 Frank Lloyd Wright Foundation's show Timeless."],
-        aditionalImages: [
-            {
-                name: 'romeojuliet_det_1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'romeojuliet_det_2', //.jpg || .webp
-                description: 'Poster detail',
-            }
-        ]
-
-    },
-    {
-        name: 'Atrain',
-        hero: 'taketheatrain', //.jpg || .webp
+      },
+      {
+        name: 'monet_det2', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'guggenheim',
+    hero: 'guggenheim_main', //.jpg || .webp
+    description: '',
+    title: 'The Guggenheim Museum',
+    info: ['Poster designed for Frank Lloyd Wright: Timeless, a traveling pop-up art exhibition featuring the architecture of Frank Lloyd Wright. Taliesin West (Scottsdale, AZ), Hashimoto Contemporary (New York City) and Taliesin (Spring Green, WI).'],
+    additionalImages: [
+      {
+        name: 'guggenheim_det1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'guggenheim_det2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'guggenheim_det3', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'gb-hotel',
+    hero: 'gb_hotel_det1', //.jpg || .webp
+    description: '',
+    title: 'The Grand Budapest Hotel Book',
+    info: ['The Wes Anderson Collection:', 'The Grand Budapest Hotel.', 'Abrams Books, 2015.'],
+    additionalImages: [
+        {
+          name: 'gb_hotel_det2', //.jpg || .webp
+          description: '',
+        },
+        {
+          name: 'gb_hotel_det3', //.jpg || .webp
+          description: '',
+        },
+        {
+          name: 'gb_hotel_det4', //.jpg || .webp
+          description: '',
+        }
+    ]
+  },
+  {
+    name: 'french-dispatch',
+    hero: 'tfd_det_1', //.jpg || .webp
+    description: '',
+    title: 'The French Dispatch Book',
+    info: ['The Wes Anderson Collection:', 'The French Dispatch.', 'Abrams Books, 2023.'],
+    additionalImages: [
+      {
+        name: 'tfd_det_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'tfd_det_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'tfd_det_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'tfd_det_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'tfd_det_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'tfd_det_7', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'tfd_det_8', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'asteroid-city',
+    hero: 'asteroid_city_det_1', //.jpg || .webp
+    description: '',
+    title: 'Asteroid City Book',
+    info: ['The Wes Anderson Collection:', 'Asteroid City.', 'Abrams Books, 2025.'],
+    additionalImages: [
+      {
+        name: 'asteroid_city_det_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'asteroid_city_det_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'asteroid_city_det_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'asteroid_city_det_5', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'murder-club',
+    hero: 'murder_club', //.jpg || .webp
+    description: '',
+    title: 'The Literary Detectives\' Murder Club',
+    info: ['A 1000-piece whodunnit jigsaw puzzle.', 'Thames & Hudson, 2026.'],
+    additionalImages: [
+      {
+        name: 'murder_club_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'murder_club_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'murder_club_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'murder_club_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'murder_club_5', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'sex-pistols',
+    hero: 'pistols', //.jpg || .webp
+    description: 'Never Mind the Bollocks - The Sex Pistols',
+    title: 'The fake record cover collection',
+    info: ['Featured in the solo show "MAXTAPE", July 8th - 30th, 2017 at SPOKE NYC.'],
+    additionalImages: [
+      {
+        name: 'smiths', //.jpg || .webp
+        description: 'Meat is Murder - The Smiths',
+      },
+      {
+        name: 'monk', //.jpg || .webp
+        description: 'Monk\'s Dream - The Thelonious Monk Quartet',
+      },
+      {
+        name: 'theband', //.jpg || .webp
+        description: 'Music from Big Pink - The Band',
+      },
+      {
+        name: 'mingus1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'mingus2', //.jpg || .webp
+        description: 'Ah Um - Charles Mingus',
+      },
+      {
+        name: 'let_it_bleed', //.jpg || .webp
+        description: 'Let it Bleed - The Rolling Stones',
+      },
+      {
+        name: 'caravan', //.jpg || .webp
+        description: 'Caravan - Art Blakey & The Jazz Messengers',
+      },
+      {
+        name: 'rooftop', //.jpg || .webp
+        description: 'On the Rooftop - The Beatles',
+      },
+      {
+        name: 'bird', //.jpg || .webp
+        description: 'On 52nd street - Charlie Parker',
+      },
+      {
+        name: 'london_calling', //.jpg || .webp
+        description: 'London Calling - The Clash',
+      },
+      {
+        name: 'coltrane', //.jpg || .webp
+        description: 'Ascension - John Coltrane',
+      },
+      {
+        name: 'miles', //.jpg || .webp
+        description: 'Miles Smiles - Miles Davis',
+      },
+      {
+        name: 'dex', //.jpg || .webp
         description: 'Take the A train - Dexter Gordon',
-        title: 'Fake records covers',
-        info: ['A series reinterpreting the covers of some most celebrated albums.'],
-        aditionalImages: [
-            {
-                name: 'records1', //.jpg || .webp
-                description: 'Never mind the bollocks - The Sex Pistols',
-            },
-            {
-                name: 'records2', //.jpg || .webp
-                description: 'On the Rooftop - The Beatles',
-            },
-            {
-                name: 'records3', //.jpg || .webp
-                description: 'On 52nd street - Charlie Parker',
-            },
-            {
-                name: 'records4', //.jpg || .webp
-                description: 'Meat is murder - The Smiths',
-            },
-            {
-                name: 'records5', //.jpg || .webp
-                description: 'London Calling - The Clash',
-            },
-            {
-                name: 'records6', //.jpg || .webp
-                description: 'Elvis Presley - Elvis Presley',
-            },
-            {
-                name: 'records7', //.jpg || .webp
-                description: 'Ascension - John Coltrane',
-            },
-            {
-                name: 'records8', //.jpg || .webp
-                description: 'Miles Smiles- Miles Davis',
-            },
-            {
-                name: 'records9', //.jpg || .webp
-                description: 'Duck Stab - The Residents',
-            },
-        ]
-
-    },
-    {
-        name: 'Miles',
-        hero: 'miles', //.jpg || .webp
-        description: 'Miles Smiles- Miles Davis',
-        title: 'Fake records covers',
-        info: ['A series reinterpreting the covers of some most celebrated albums.'],
-        aditionalImages: [
-            {
-                name: 'records1', //.jpg || .webp
-                description: 'Never mind the bollocks - The Sex Pistols',
-            },
-            {
-                name: 'records2', //.jpg || .webp
-                description: 'On the Rooftop - The Beatles',
-            },
-            {
-                name: 'records3', //.jpg || .webp
-                description: 'On 52nd street - Charlie Parker',
-            },
-            {
-                name: 'records4', //.jpg || .webp
-                description: 'Meat is murder - The Smiths',
-            },
-            {
-                name: 'records5', //.jpg || .webp
-                description: 'London Calling - The Clash',
-            },
-            {
-                name: 'records6', //.jpg || .webp
-                description: 'Elvis Presley - Elvis Presley',
-            },
-            {
-                name: 'records7', //.jpg || .webp
-                description: 'Ascension - John Coltrane',
-            },
-            {
-                name: 'records9', //.jpg || .webp
-                description: 'Duck Stab - The Residents',
-            },
-            {
-                name: 'records10', //.jpg || .webp
-                description: 'Take the A train - Dexter Gordon',
-            },
-        ]
-
-    },
-    {
-        name: 'HardBopTimes',
-        hero: 'hardbop', //.jpg || .webp
-        description: 'Poster',
-        title: 'Hard Bop Times',
-        info: ['A poster featuring some of the stars of the late 50s/early 60s Jazz movement.'],
-        aditionalImages: [
-            {
-                name: 'hardbop_det_1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'hardbop_det_2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'hardbop_det_3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'hardbop_det_4', //.jpg || .webp
-                description: 'Poster detail',
-            }
-        ]
-
-    },
-    {
-        name: 'NewYorker',
-        hero: 'josh', //.jpg || .webp
-        description: 'Editorial',
-        title: 'The New Yorker',
-        info: ["Illustration for The New Yorker's article about Josh Thomas' TV show."],
-        aditionalImages: [
-            {
-                name: 'the_new_yorker', //.jpg || .webp
-                description: '',
-            },
-        ]
-
-    },
-    {
-        name: 'Rosetta',
-        hero: 'rosetta', //.jpg || .webp
+      },
+    ]
+  },
+  {
+    name: 'the-vvitch',
+    hero: 'vvitch0', //.jpg || .webp
+    description: '',
+    title: 'The Vvitch, A New-England Folktale',
+    info: ['Poster inspired by the film by Robert Eggers.', 'All illustrations were individually hand-carved on wood, hand-printed and digitised to create the poster.'],
+    additionalImages: [
+      {
+        name: 'vvitch1', //.jpg || .webp
         description: '',
-        title: 'Sister Rosetta',
-        info: ['Illustration of Sister Rosetta Tharpe.'],
-        aditionalImages: [
-            // {
-            //     name: 'the_new_yorker', //.jpg || .webp
-            //     description: '',
-            // },
-        ]
-
-    },
-    {
-        name: 'Witches',
-        hero: 'rosemary', //.jpg || .webp
-        description: 'Poster',
-        title: 'All of them Witches',
-        info: ["Poster inspired in the 1968 Roman Polanski's film Rosemary's Baby."],
-        aditionalImages: [
-            {
-                name: 'rosemary_det_1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'rosemary_det_2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'rosemary_det_3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'ViewMaxTer',
-        hero: 'viewmaxter_1', //.jpg || .webp
-        description: '3D Viewer',
-        title: 'View-Max-Ter',
-        info: ["The classic 3D viewer toy. There's seven different reels to choose from."],
-        aditionalImages: [
-            {
-                name: 'viewmaxter_2', //.jpg || .webp
-                description: 'Sci-fi movies',
-            },
-            {
-                name: 'viewmaxter_3', //.jpg || .webp
-                description: 'Seinfeld',
-            },
-            {
-                name: 'viewmaxter_4', //.jpg || .webp
-                description: 'E.T. The Extra-terrestrial',
-            },
-            {
-                name: 'viewmaxter_5', //.jpg || .webp
-                description: 'Twin Peaks',
-            },
-            {
-                name: 'viewmaxter_6', //.jpg || .webp
-                description: 'Wes Anderson movies',
-            },
-            {
-                name: 'viewmaxter_7', //.jpg || .webp
-                description: 'Frank Lloyd Wright',
-            },
-            {
-                name: 'viewmaxter_8', //.jpg || .webp
-                description: 'A young Max using the View-Max-ter',
-            },
-        ]
-
-    },
-    {
-        name: 'IsleOfDogs',
-        hero: 'isle-of-dogs_detail1', //.jpg || .webp
-        description: 'Group Show',
-        title: 'Isle of Dogs',
-        info: ['A few images from the 2018 group show Isle of Dogs in NYC.'],
-        aditionalImages: [
-            {
-                name: 'isle-of-dogs_detail2', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'isle-of-dogs_detail3', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'isle-of-dogs_detail4', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'isle-of-dogs_detail5', //.jpg || .webp
-                description: '',
-            },
-        ]
-
-    },
-    {
-        name: 'Ferris',
-        hero: 'ferris', //.jpg || .webp
-        description: 'Poster',
-        title: "Ferris Bueller's Day Off",
-        info: ["Poster and playable board game inspired in the 1986 film Ferris Bueller's Day Off."],
-        aditionalImages: [
-            {
-                name: 'ferris_det_1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'ferris_det_2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'ferris_det_3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'Tenenbaums',
-        hero: 'tenenbaums', //.jpg || .webp
-        description: 'Poster',
-        title: "111 Archer Avenue",
-        info: ["Poster inspired in Wes Anderson's film The Royal Tenenbaums.', 'This illustration is also part of the book The Wes Anderson Collection, written by Matt Zoller Seitz and published by Abrams Books."],
-        aditionalImages: [
-            {
-                name: 'tenenbaums_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'tenenbaums_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'tenenbaums_det3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'BiggerBoat',
-        hero: 'jaws', //.jpg || .webp
-        description: 'Poster',
-        title: "You're gonna need a bigger boat",
-        info: ['Poster inspired in the 1975 film Jaws.', 'From the series Best Moments in Film History.'],
-        aditionalImages: [
-            {
-                name: 'jaws_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'Pete',
-        hero: 'musicians_det4', //.jpg || .webp
-        description: 'Pete Townshend',
-        title: "Musicians in pen and ink ",
-        info: ['A series of drawings portraying a few music stars.'],
-        aditionalImages: [
-            {
-                name: 'musicians_det1', //.jpg || .webp
-                description: 'Frank Zappa',
-            },
-            {
-                name: 'musicians_det2', //.jpg || .webp
-                description: 'Billie Holiday',
-            },
-            {
-                name: 'musicians_det3', //.jpg || .webp
-                description: 'Hank Williams',
-            },
-            {
-                name: 'musicians_det5', //.jpg || .webp
-                description: 'Johnny Cash',
-            },
-            {
-                name: 'musicians_det6', //.jpg || .webp
-                description: 'Johnny Ramone',
-            },
-            {
-                name: 'musicians_det7', //.jpg || .webp
-                description: 'Bob Dylan',
-            },
-        ]
-
-    },
-    {
-        name: 'Hendrix',
-        hero: 'hendrix', //.jpg || .webp
-        description: 'Poster',
-        title: "The Jimi Hendrix Experience",
-        info: ['Poster inspired in all the guitars that Jimi Hendrix used along his short career.'],
-        aditionalImages: [
-            {
-                name: 'hendrix_det1', //.jpg || .webp
-                description: 'Red variant',
-            },
-            {
-                name: 'hendrix_det2', //.jpg || .webp
-                description: 'Green variant',
-            },
-        ]
-
-    },
-    {
-        name: 'PulpFiction',
-        hero: 'pulp_fiction', //.jpg || .webp
-        description: 'Poster',
-        title: "Pulp Fiction Action Figure Collection",
-        info: ["An imaginary action figure collection inspired in Quentin Tarantino's film."],
-        aditionalImages: [
-            {
-                name: 'pulpfiction_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'pulpfiction_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'pulpfiction_det3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'pulpfiction_det4', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'pulpfiction_det5', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'pulpfiction_det6', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'Dave',
-        hero: '2001_det2', //.jpg || .webp
-        description: 'Poster',
-        title: "I'm afraid Dave",
-        info: ["A poster inspired in Stanley Kubrick's film 2001: A space Odyssey.', 'This poster is a 3D image viewable with red and blue spectacles."],
-        aditionalImages: [
-            {
-                name: '2001_det1', //.jpg || .webp
-                description: 'Poster as seen using red and blue spectacles',
-            },
-        ]
-
-    },
-    {
-        name: 'Birds',
-        hero: 'birds', //.jpg || .webp
-        description: 'Poster',
-        title: "The Birds",
-        info: ["Poster inspired in Alfred Hitchcock's film from 1963."],
-        aditionalImages: [
-            {
-                name: 'birds_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'birds_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'SexPistols',
-        hero: 'records1', //.jpg || .webp
-        description: 'Never mind the bollocks - The Sex Pistols',
-        title: 'Fake records covers',
-        info: ['A series reinterpreting the covers of some most celebrated albums.'],
-        aditionalImages: [
-            {
-                name: 'records2', //.jpg || .webp
-                description: 'On the Rooftop - The Beatles',
-            },
-            {
-                name: 'records3', //.jpg || .webp
-                description: 'On 52nd street - Charlie Parker',
-            },
-            {
-                name: 'records4', //.jpg || .webp
-                description: 'Meat is murder - The Smiths',
-            },
-            {
-                name: 'records5', //.jpg || .webp
-                description: 'London Calling - The Clash',
-            },
-            {
-                name: 'records6', //.jpg || .webp
-                description: 'Elvis Presley - Elvis Presley',
-            },
-            {
-                name: 'records7', //.jpg || .webp
-                description: 'Ascension - John Coltrane',
-            },
-            {
-                name: 'records8', //.jpg || .webp
-                description: 'Miles Smiles- Miles Davis',
-            },
-            {
-                name: 'records9', //.jpg || .webp
-                description: 'Duck Stab - The Residents',
-            },
-            {
-                name: 'records10', //.jpg || .webp
-                description: 'Take the A train - Dexter Gordon',
-            },
-        ]
-
-    },
-    {
-        name: 'WesAndersonCollection',
-        hero: 'wes_anderson_collection_detail1', //.jpg || .webp
-        description: 'The Wes Anderson Collection',
-        title: 'The Wes Anderson Collection',
-        info: ["Series of books about Wes Anderson's movies.", "Written by Matt Zoller Seitz."],
-        aditionalImages: [
-            {
-                name: 'wes_anderson_collection_detail2', //.jpg || .webp
-                description: 'The Wes Anderson Collection (interior pages)',
-            },
-            {
-                name: 'wes_anderson_collection_detail3', //.jpg || .webp
-                description: 'The Wes Anderson Collection (interior pages)',
-            },
-            {
-                name: 'wes_anderson_collection_detail5', //.jpg || .webp
-                description: 'The Grand Budapest Hotel',
-            },
-            {
-                name: 'wes_anderson_collection_detail6', //.jpg || .webp
-                description: 'The Grand Budapest Hotel (interior pages)',
-            },
-            {
-                name: 'wes_anderson_collection_detail4', //.jpg || .webp
-                description: 'The Grand Budapest Hotel (interior pages)',
-            },
-            {
-                name: 'wes_anderson_collection_detail7', //.jpg || .webp
-                description: 'The Grand Budapest Hotel (interior pages)',
-            },
-            {
-                name: 'wes_anderson_collection_detail8', //.jpg || .webp
-                description: 'Bad Dads',
-            },
-            {
-                name: 'wes_anderson_collection_detail9', //.jpg || .webp
-                description: 'Bad Dads',
-            },
-            {
-                name: 'wes_anderson_collection_detail10', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'wes_anderson_collection_detail11', //.jpg || .webp
-                description: 'Isle of Dogs',
-            },
-        ]
-
-    },
-    {
-        name: 'CocktailParty',
-        hero: 'cutout1', //.jpg || .webp
-        description: 'Poster',
-        title: 'The cocktail party cut-out set',
-        info: ["Along with The Sunday Barbecue Cut-Out Set it's one of the earliest posters I've made."],
-        aditionalImages: [
-            {
-                name: 'cutout_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'cutout_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'cutout_det3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'cutout_det4', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'cutout2', //.jpg || .webp
-                description: 'The Sunday Barbecue Cut-Out Set Poster',
-            },
-        ]
-
-    },
-    {
-        name: 'SketchBook',
-        hero: 'moleskine_1', //.jpg || .webp
+      },
+      {
+        name: 'vvitch2', //.jpg || .webp
         description: '',
-        title: 'Sketch book pages',
-        info: ['A few pages from the many sketch books I have.'],
-        aditionalImages: [
-            {
-                name: 'moleskine_2', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'moleskine_3', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'moleskine_4', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'moleskine_5', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'moleskine_6', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'moleskine_7', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'moleskine_8', //.jpg || .webp
-                description: '',
-            },
-        ]
-
-    },
-    {
-        name: 'TenGreatYears',
-        hero: 'ten_great_years', //.jpg || .webp
-        description: 'Poster',
-        title: 'Ten Great Years',
-        info: ['An image portraying the many looks of the fabulous four.'],
-        aditionalImages: [
-            // {
-            //     name: '',
-            //     description: '',
-            // },
-        ]
-
-    },
-    {
-        name: 'Rug',
-        hero: 'rug', //.jpg || .webp
-        description: 'Poster',
-        title: "The Dude's Rug",
-        info: ['A poster inspired in the 1998 The Big Lebowski film.', '(It really ties the room together.)'],
-        aditionalImages: [
-            {
-                name: 'rug_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'rug_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'rug_det3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'LongTimeAgo',
-        hero: 'Along_time_ago', //.jpg || .webp
-        description: 'Poster',
-        title: "A long time ago",
-        info: ['A poster inspired in the three first original Star Wars films.'],
-        aditionalImages: [
-            // {
-            //     name: '',
-            //     description: '',
-            // },
-        ]
-
-    },
-    {
-        name: 'Leon',
-        hero: 'leon', //.jpg || .webp
-        description: 'Poster',
-        title: "Leon",
-        info: ["Poster inspired in Luc Besson's 1994 film Leon, The Professional, starring Natalie Portman, Jean Reno, Gary Oldman and Danny Aiello."],
-        aditionalImages: [
-            {
-                name: 'leon_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'leon_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'leon_det3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'Belafonte',
-        hero: 'belafonte', //.jpg || .webp
-        description: 'Poster',
-        title: "Belafonte",
-        info: ["Poster inspired in Wes Anderson's film The Life Aquatic.', 'This illustration is also part of the book The Wes Anderson Collection, written by Matt Zoller Seitz and published by Abrams Books."],
-        aditionalImages: [
-            {
-                name: 'belafonte_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'belafonte_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'belafonte_det3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'PlayingCards',
-        hero: 'playing_cards_1', //.jpg || .webp
-        description: "Wes Anderson Playing Card Set Vol.2",
-        title: "Playing Cards",
-        info: ['Limited editions of playing cards inspired in movies and musicians.'],
-        aditionalImages: [
-            {
-                name: 'playing_cards_2', //.jpg || .webp
-                description: "Wes Anderson Playing Card Set Vol.1",
-            },
-            {
-                name: 'playing_cards_3', //.jpg || .webp
-                description: "Wes Anderson Playing Card Set Vol.1",
-            },
-            {
-                name: 'playing_cards_4', //.jpg || .webp
-                description: "The Beatles Ten Great Years Playing Cards",
-            },
-            {
-                name: 'playing_cards_5', //.jpg || .webp
-                description: "A Galaxy Far, Far Away Playing Cards",
-            },
-            {
-                name: 'playing_cards_6', //.jpg || .webp
-                description: "A Galaxy Far, Far Away Playing Cards",
-            },
-        ]
-
-    },
-    {
-        name: 'NoMaam',
-        hero: 'no_maam', //.jpg || .webp
-        description: 'Poster',
-        title: "No maam, we're musicians",
-        info: ['Poster inspired in the 1980 film the Blues Brothers, starring Dan Aykroyd and John Belushi.'],
-        aditionalImages: [
-            {
-                name: 'no_maam_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'no_maam_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'no_maam_det3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'England',
-        hero: 'England', //.jpg || .webp
-        description: 'Poster',
-        title: "England 932 A.D.",
-        info: ['Poster inspired in the 1975 film Monty Python and the Holy Grail.'],
-        aditionalImages: [
-            {
-                name: 'England_det1', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'England_det2', //.jpg || .webp
-                description: 'Poster detail',
-            },
-            {
-                name: 'England_det3', //.jpg || .webp
-                description: 'Poster detail',
-            },
-        ]
-
-    },
-    {
-        name: 'LonelyPhoneBooth',
-        hero: 'lonely-phone-booth-detail1', //.jpg || .webp
-        description: 'Book',
-        title: "The Lonely Phone Booth",
-        info: ['A picture book about the last phone booth in New York City.', 'Written by Peter Ackerman.'],
-        aditionalImages: [
-            {
-                name: 'lonely-phone-booth-detail2', //.jpg || .webp
-                description: 'Book detail',
-            },
-            {
-                name: 'lonely-phone-booth-detail3', //.jpg || .webp
-                description: 'Book detail',
-            },
-            {
-                name: 'lonely-phone-booth-detail4', //.jpg || .webp
-                description: 'Another book from the same series',
-            },
-            // {
-            //     name: 'lonely-phone-booth-detail5', //.jpg || .webp
-            //     description: 'Book detail',
-            // },
-        ]
-
-    },
-    {
-        name: 'MagneticDolls',
-        hero: 'magnetic_dolls', //.jpg || .webp
+      },
+      {
+        name: 'vvitch3', //.jpg || .webp
         description: '',
-        title: "Bill's Magnetic Dolls Collection",
-        info: ['A limited edition of fridge magnets inspired in the many characters of actor Bill Murray.'],
-        aditionalImages: [
-            // {
-            //     name: '',
-            //     description: '',
-            // },
-        ]
-
-    },
-    {
-        name: 'Puzzle',
-        hero: 'puzzle_1', //.jpg || .webp
-        description: "Le Fabuleux Destin D'Amélie Poulin",
-        title: "Puzzles",
-        info: ["A limited edition of puzzles made especially for Max's 2017 solo show in NYC."],
-        aditionalImages: [
-            {
-                name: 'puzzle_2', //.jpg || .webp
-                description: "Le Fabuleux Destin D'Amélie Poulin",
-            },
-            {
-                name: 'puzzle_3', //.jpg || .webp
-                description: 'All Of Them Witches',
-            },
-            {
-                name: 'puzzle_4', //.jpg || .webp
-                description: '',
-            },
-        ]
-
-    },
-    {
-        name: 'ExtremeOpposites',
-        hero: 'Too_old', //.jpg || .webp
-        description: "",
-        title: "Extreme Opposites",
-        info: ['A picture book written and illustrated by Max in 2013.', 'It was also published in Italy under the name of Troppo Opposti.', '*The last two images Too full/Too empty have never been published.'],
-        aditionalImages: [
-            {
-                name: 'Too_young', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'Too_hard', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'Too_soft', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'Too_narrow', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'Too_wide', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'Too_quiet', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'Too_noisy', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'Too_full', //.jpg || .webp
-                description: '',
-            },
-            {
-                name: 'Too_empty', //.jpg || .webp
-                description: '',
-            },
-        ]
-
-    },
-    {
-        name: 'Maxtape',
-        hero: 'maxtape', //.jpg || .webp
+      },
+      {
+        name: 'vvitch4', //.jpg || .webp
         description: '',
-        title: "Maxtape",
-        info: ['Pictures from Max’s 2017 solo show at Spoke Art Gallery, New York City.'],
-        aditionalImages: [
-            {
-                name: 'show2017_1', //.jpg || .webp
-                description: 'Photos courtesy of Lanee Bird: www.laneebird.com',
-            },
-            {
-                name: 'show2017_2', //.jpg || .webp
-                description: 'Photos courtesy of Lanee Bird: www.laneebird.com',
-            },
-            {
-                name: 'show2017_3', //.jpg || .webp
-                description: 'Photos courtesy of Lanee Bird: www.laneebird.com',
-            },
-            {
-                name: 'show2017_4', //.jpg || .webp
-                description: 'Photos courtesy of Lanee Bird: www.laneebird.com',
-            },
-            {
-                name: 'show2017_5', //.jpg || .webp
-                description: 'Photos courtesy of Lanee Bird: www.laneebird.com',
-            },
-            {
-                name: 'show2017_6', //.jpg || .webp
-                description: 'Photos courtesy of Lanee Bird: www.laneebird.com',
-            },
-        ]
-
-    },
+      },
+      {
+        name: 'vvitch5', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'doctor-who',
+    hero: 'doctor_who', //.jpg || .webp
+    description: '',
+    title: 'Tardis',
+    info: ['Inspired by the British TV show Doctor Who and Saul Bass\'s picture book Henri\'s Walk to Paris.', 'Originally featured in the solo show A Match Made in Space, May 4-5, 2019, at SPOKE Art in San Francisco.'],
+    additionalImages: []
+  },
+  {
+    name: 'the-birds',
+    hero: 'the_birds', //.jpg || .webp
+    description: '',
+    title: 'The Birds',
+    info: ['Poster inspired by the 1963 film by Alfred Hitchcock.'],
+    additionalImages: []
+  },
+  {
+    name: 'paris-sketch-1',
+    hero: 'paris_sketch_1', //.jpg || .webp
+    description: '',
+    title: 'Paris',
+    info: ['A series of watercolours made on a sketchbook during a trip to Paris.'],
+    additionalImages: [
+      {
+        name: 'paris_sketch_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_7', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'paris-sketch-2',
+    hero: 'paris_sketch_3', //.jpg || .webp
+    description: '',
+    title: 'Paris',
+    info: ['A series of watercolours made on a sketchbook during a trip to Paris.'],
+    additionalImages: [
+      {
+        name: 'paris_sketch_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_7', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'paris-sketch-3',
+    hero: 'paris_sketch_5', //.jpg || .webp
+    description: '',
+    title: 'Paris',
+    info: ['A series of watercolours made on a sketchbook during a trip to Paris.'],
+    additionalImages: [
+      {
+        name: 'paris_sketch_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'paris_sketch_7', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'hemingway-paris',
+    hero: 'hemingway_paris_0', //.jpg || .webp
+    description: '',
+    title: 'Hemingway\'s Paris',
+    info: ['A 1000-piece jigsaw puzzle.', 'Featuring the 1920s Hemingway\'s Paris, home to some of the most influential artists and writers of the twentieth century.', 'Thames & Hudson, 2025.'],
+    additionalImages: [
+      {
+        name: 'hemingway_paris_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_7', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_8', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_9', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_10', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hemingway_paris_11', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'more-paris',
+    hero: 'more_paris_sketch_1', //.jpg || .webp
+    description: '',
+    title: 'Paris',
+    info: ['More watercolours made on a sketchbook during a trip to Paris.'],
+    additionalImages: [
+      {
+        name: 'more_paris_sketch_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_7', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_8', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_9', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_10', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_12', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_13', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_15', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_16', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'hard-bop-times',
+    hero: 'hard_bop_times_0', //.jpg || .webp
+    description: '',
+    title: 'Hard Bop Times',
+    info: ['A poster featuring 35 of the most influential musicians of the Jazz movement.'],
+    additionalImages: [
+      {
+        name: 'hard_bop_times_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hard_bop_times_2', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'the-new-yorker-josh-thomas',
+    hero: 'the_new_yorker_josh_thomas_1', //.jpg || .webp
+    description: '',
+    title: 'The New Yorker',
+    info: ['Illustration for The New Yorker Magazine (2021).'],
+    additionalImages: [
+      {
+        name: 'the_new_yorker_josh_thomas_2', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'sister-rosetta',
+    hero: 'sister_rosetta', //.jpg || .webp
+    description: '',
+    title: 'Sister Rosetta Tharpe',
+    info: [],
+    additionalImages: []
+  },
+  {
+    name: 'pete',
+    hero: 'townshend', //.jpg || .webp
+    description: '',
+    title: 'Musicians',
+    info: ['A series of pen and ink drawings featuring musicians of all times (2017).'],
+    additionalImages: [
+      {
+        name: 'zappa', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'sid', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'ramone', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'minnie', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hank', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'dylan', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'django', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'cash', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'billie', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'hendrix',
+    hero: 'hendrix_1', //.jpg || .webp
+    description: '',
+    title: 'The Jimi Hendrix Experience',
+    info: ['A portrait of Jimi Hendrix in an imaginary room filled with the guitars and equipment he used throughout his short but remarkable career.'],
+    additionalImages: [
+      {
+        name: 'hendrix_det_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hendrix_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hendrix_3', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'belafonte',
+    hero: 'belafonte1', //.jpg || .webp
+    description: '',
+    title: 'The Belafonte',
+    info: ['An illustration inspired by Wes Anderson\'s 2004 film The Life Aquatic with Steve Zissou.', 'Featured in The Wes Anderson Collection book (Abrams, 2013).'],
+    additionalImages: [
+      {
+        name: 'belafonte-det1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'belafonte-det2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'belafonte-det3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'belafonte-det4', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'jaws',
+    hero: 'jaws_1', //.jpg || .webp
+    description: '',
+    title: 'You\'re gonna need a bigger boat',
+    info: ['Inspired by Steven Spielberg\'s 1975 film Jaws.', 'Part of a series of movie quotes illustrations originally featured in the solo show On A Mission From God, Spoke Art San Francisco, 2015.'],
+    additionalImages: [
+      {
+        name: 'jaws_det_1', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'wes-anderson-cards',
+    hero: 'wes_anderson_cards_0', //.jpg || .webp
+    description: '',
+    title: 'Wes Anderson\'s Playing Cards',
+    info: [],
+    additionalImages: [
+      {
+        name: 'wes_anderson_cards_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'wes_anderson_cards_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'wes_anderson_cards_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'wes_anderson_cards_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'wes_anderson_cards_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'wes_anderson_cards_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'wes_anderson_cards_7', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'wes_anderson_cards_8', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: '111-archer-avenue',
+    hero: '111_archer_avenue_1', //.jpg || .webp
+    description: '',
+    title: '111 Archer Avenue',
+    info: ['An illustration inspired by Wes Anderson\'s 2001 film The Royal Tenenbaums.', 'Featured in The Wes Anderson Collection book (Abrams, 2013).'],
+    additionalImages: [
+      {
+        name: '111_archer_avenue_det1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: '111_archer_avenue_det2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: '111_archer_avenue_det3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: '111_archer_avenue_det4', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'viewmaxter',
+    hero: 'viewmaxter_det_1', //.jpg || .webp
+    description: '',
+    title: 'View-Max-Ter',
+    info: ['The View-Max-Ter is a retro 3D viewer.', 'Throughout the years Max has created different reels including Sci-Fi movies, E.T., Wes Anderson, Frank Lloyd Wright and Twin Peaks.'],
+    additionalImages: [
+      {
+        name: 'viewmaxter_det_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'et-viewmaxter', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'FLW-viewmaxter', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'lynch-viewmaxter', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'scifi-viewmaxter', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'wa-viewmaxter', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'ferris-bueller',
+    hero: 'ferris_bueller_1', //.jpg || .webp
+    description: '',
+    title: 'Ferris Bueller\'s Day Off Board Game',
+    info: ['A playable poster created in 2010 for a group show at Gallery 1988, Los Angeles.'],
+    additionalImages: [
+      {
+        name: 'ferris_bueller_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'ferris_bueller_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'ferris_bueller_4', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'mr-rogers',
+    hero: 'mr_rogers_1', //.jpg || .webp
+    description: '',
+    title: 'Mister Rogers\' Neighbourhood',
+    info: ['A book, an activity journal and a set of cards published by Clarkson Potter in 2019.'],
+    additionalImages: [
+      {
+        name: 'mr_rogers_2', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'no-direction-home',
+    hero: 'no_direction_home_0', //.jpg || .webp
+    description: '',
+    title: 'No Direction Home',
+    info: ['A poster inspired by the origins of Bob Dylan.'],
+    additionalImages: [
+      {
+        name: 'no_direction_home_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'no_direction_home_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'no_direction_home_3', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'ten-great-years',
+    hero: 'ten_great_years_1', //.jpg || .webp
+    description: '',
+    title: 'Ten Great Years',
+    info: ['Featuring the different looks throughout The Beatles career.'],
+    additionalImages: [
+      {
+        name: 'ten_great_years_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'ten_great_years_3', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'all-of-them-witches',
+    hero: 'all_of_them_witches_1', //.jpg || .webp
+    description: '',
+    title: 'All Of Them Witches',
+    info: ['Inspired by Roman Polanski\'s 1968 film Rosemary\'s Baby.'],
+    additionalImages: [
+      {
+        name: 'all_of_them_witches_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'all_of_them_witches_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'all_of_them_witches_4', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'emily-dickinson',
+    hero: 'emily_dickinson_6', //.jpg || .webp
+    description: '',
+    title: 'Emily Dickinson Gift Collection',
+    info: ['A library kit, a journal and stationery set.', 'Hachette Book Group, 2026.'],
+    additionalImages: [
+      {
+        name: 'emily_dickinson_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'emily_dickinson_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'emily_dickinson_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'emily_dickinson_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'emily_dickinson_2', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'painters-studios',
+    hero: 'painters_studios_1', //.jpg || .webp
+    description: '',
+    title: 'Painters of the 20th Century Painting in Their Studios',
+    info: ['A 96-page book illustrating the studios of 30 of the most renowned painters of the 20th century, with wonderful texts by Edel Cassidy.', 'Paragon Books.'],
+    additionalImages: [
+      {
+        name: 'painters_studios_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_7', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_8', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_9', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_10', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_11', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'painters_studios_12', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'coltrane',
+    hero: 'coltrane', //.jpg || .webp
+    description: 'Ascension - John Coltrane',
+    title: 'The fake record cover collection',
+    info: ['Featured in the solo show "MAXTAPE", July 8th - 30th, 2017 at SPOKE NYC.'],
+    additionalImages: [
+      {
+        name: 'smiths', //.jpg || .webp
+        description: 'Meat is Murder - The Smiths',
+      },
+      {
+        name: 'monk', //.jpg || .webp
+        description: 'Monk\'s Dream - The Thelonious Monk Quartet',
+      },
+      {
+        name: 'theband', //.jpg || .webp
+        description: 'Music from Big Pink - The Band',
+      },
+      {
+        name: 'mingus1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'mingus2', //.jpg || .webp
+        description: 'Ah Um - Charles Mingus',
+      },
+      {
+        name: 'let_it_bleed', //.jpg || .webp
+        description: 'Let it Bleed - The Rolling Stones',
+      },
+      {
+        name: 'caravan', //.jpg || .webp
+        description: 'Caravan - Art Blakey & The Jazz Messengers',
+      },
+      {
+        name: 'rooftop', //.jpg || .webp
+        description: 'On the Rooftop - The Beatles',
+      },
+      {
+        name: 'bird', //.jpg || .webp
+        description: 'On 52nd street - Charlie Parker',
+      },
+      {
+        name: 'london_calling', //.jpg || .webp
+        description: 'London Calling - The Clash',
+      },
+      {
+        name: 'miles', //.jpg || .webp
+        description: 'Miles Smiles - Miles Davis',
+      },
+      {
+        name: 'dex', //.jpg || .webp
+        description: 'Take the A train - Dexter Gordon',
+      },
+      {
+        name: 'pistols', //.jpg || .webp
+        description: 'Never Mind the Bollocks - The Sex Pistols',
+      },
+    ]
+  },
+  {
+    name: 'dexter-gordon',
+    hero: 'dex', //.jpg || .webp
+    description: 'Take the A train - Dexter Gordon',
+    title: 'The fake record cover collection',
+    info: ['Featured in the solo show "MAXTAPE", July 8th - 30th, 2017 at SPOKE NYC.'],
+    additionalImages: [
+      {
+        name: 'smiths', //.jpg || .webp
+        description: 'Meat is Murder - The Smiths',
+      },
+      {
+        name: 'monk', //.jpg || .webp
+        description: 'Monk\'s Dream - The Thelonious Monk Quartet',
+      },
+      {
+        name: 'theband', //.jpg || .webp
+        description: 'Music from Big Pink - The Band',
+      },
+      {
+        name: 'mingus1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'mingus2', //.jpg || .webp
+        description: 'Ah Um - Charles Mingus',
+      },
+      {
+        name: 'let_it_bleed', //.jpg || .webp
+        description: 'Let it Bleed - The Rolling Stones',
+      },
+      {
+        name: 'caravan', //.jpg || .webp
+        description: 'Caravan - Art Blakey & The Jazz Messengers',
+      },
+      {
+        name: 'rooftop', //.jpg || .webp
+        description: 'On the Rooftop - The Beatles',
+      },
+      {
+        name: 'bird', //.jpg || .webp
+        description: 'On 52nd street - Charlie Parker',
+      },
+      {
+        name: 'london_calling', //.jpg || .webp
+        description: 'London Calling - The Clash',
+      },
+      {
+        name: 'miles', //.jpg || .webp
+        description: 'Miles Smiles - Miles Davis',
+      },
+      {
+        name: 'coltrane', //.jpg || .webp
+        description: 'Ascension - John Coltrane',
+      },
+      {
+        name: 'pistols', //.jpg || .webp
+        description: 'Never Mind the Bollocks - The Sex Pistols',
+      },
+    ]
+  },
+  {
+    name: 'fair-and-square',
+    hero: 'fair_and_square_0', //.jpg || .webp
+    description: '',
+    title: 'Fair & Square',
+    info: ['Branding illustrations for Fair & Square crackers available in 4 different flavours.'],
+    additionalImages: [
+      {
+        name: 'fair_and_square_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'fair_and_square_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'fair_and_square_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'fair_and_square_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'fair_and_square_5', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'bff',
+    hero: 'bff_0', //.jpg || .webp
+    description: '',
+    title: 'Best Friends Forever',
+    info: ['A poster inspired by the most famous friendships in film.'],
+    additionalImages: [
+      {
+        name: 'bff_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'bff_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'bff_3', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'johnny',
+    hero: 'ramone', //.jpg || .webp
+    description: '',
+    title: 'Musicians',
+    info: ['A series of pen and ink drawings featuring musicians of all times (2017).'],
+    additionalImages: [
+      {
+        name: 'zappa', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'sid', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'townshend', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'minnie', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'hank', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'dylan', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'django', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'cash', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'billie', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'craft-boss',
+    hero: 'craft_boss_0', //.jpg || .webp
+    description: '',
+    title: 'Craft Boss',
+    info: ['Illustrations for the 2024 advertising campaign of the popular Japanese beverage Craft Boss.'],
+    additionalImages: [
+      {
+        name: 'cityscape1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'cityscape2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'cityscape3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'characters', //.jpg || .webp
+        description: '',
+      },{
+        name: 'shinagawa-st', //.jpg || .webp
+        description: '',
+      },{
+        name: 'book', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'godzilla',
+    hero: 'godzilla_0', //.jpg || .webp
+    description: '',
+    title: 'Godzilla',
+    info: ['Poster inspired by Ishiro Honda\'s 1954 film.'],
+    additionalImages: []
+  },
+  {
+    name: 'the-new-yorker',
+    hero: 'the_new_yorker_moma', //.jpg || .webp
+    description: '',
+    title: 'The New Yorker',
+    info: ['Diverse illustrations for The New Yorker magazine.'],
+    additionalImages: [
+      {
+        name: 'the_new_yorker_fall_previews_2019_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'the_new_yorker_fall_previews_2019_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'the_new_yorker_fall_previews_2019_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'the_new_yorker_magic_flute-2019', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'the_new_yorker_dracula_frank_2019', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'new-york',
+    hero: 'new_york_1', //.jpg || .webp
+    description: '',
+    title: 'New York',
+    info: ['A New York map for a journal by the stationery company Monoblock.'],
+    additionalImages: [
+      {
+        name: 'new_york_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'new_york_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'new_york_4', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'space-odyssey',
+    hero: 'space_odyssey_1', //.jpg || .webp
+    description: '',
+    title: '2001',
+    info: ['A 3D poster inspired by Stanley Kubrick\'s 1968 film 2001: A Space Odyssey.', 'The original prints were sold with additional 3D glasses by Spoke Art Gallery.'],
+    additionalImages: [
+      {
+        name: 'space_odyssey_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'space_odyssey_3', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'sci-fi',
+    hero: '2001', //.jpg || .webp
+    description: '',
+    title: 'Sci-Fi',
+    info: ['A series of characters inspired by sci-fi movies of all times.', 'They were part of the solo show A Match Made in Space, Spoke Art San Francisco, 2019.'],
+    additionalImages: [
+      {
+        name: 'the_fly', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'star_trek', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'plan_9', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'mars_attacks', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'blade_runner', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'alien', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'a_clockwork_orange', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'star-wars',
+    hero: 'star_wars_0', //.jpg || .webp
+    description: '',
+    title: 'Star Wars',
+    info: ['Poster inspired by the first three original films of the Star Wars saga.'],
+    additionalImages: [
+      {
+        name: 'star_wars_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'star_wars_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'star_wars_3', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'romeo-and-juliet',
+    hero: 'romeo_and_juliet_1', //.jpg || .webp
+    description: '',
+    title: 'Frank Lloyd Wright',
+    info: ['Poster inspired by the Romeo and Juliet windmill by architect Frank Lloyd Wright.', 'Designed for Frank Lloyd Wright: Timeless, a traveling pop-up art exhibition featuring the architecture of Frank Lloyd Wright.', 'Taliesin West (Scottsdale, AZ), Hashimoto Contemporary (New York City) and Taliesin (Spring Green, WI).'],
+    additionalImages: []
+  },
+  {
+    name: 'pulp-fiction',
+    hero: 'pulp_fiction_1', //.jpg || .webp
+    description: '',
+    title: 'Pulp Fiction',
+    info: ['Poster inspired by Quentin Tarantino\'s 1994 film Pulp Fiction.'],
+    additionalImages: [
+      {
+        name: 'pulp_fiction_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'pulp_fiction_3', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'hugo',
+    hero: 'hugo_1', //.jpg || .webp
+    description: '',
+    title: 'Hugo',
+    info: ['Poster inspired by Martin Scorsese\'s 2011 film Hugo.'],
+    additionalImages: [
+      {
+        name: 'hugo_2', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'double-threat',
+    hero: 'double_threat_0', //.jpg || .webp
+    description: '',
+    title: 'Double Threat',
+    info: ['Promotional poster designed for Jeff Goodman\'s theatre play Double Threat.'],
+    additionalImages: []
+  },
+  {
+    name: 'mingus',
+    hero: 'mingus_1', //.jpg || .webp
+    description: '',
+    title: 'Charles Mingus',
+    info: ['Illustration celebrating an anniversary of Charles Mingus performing at the Berliner Philharmonie.'],
+    additionalImages: [
+      {
+        name: 'mingus_2', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'christmas-card',
+    hero: 'christmas_card_0', //.jpg || .webp
+    description: '',
+    title: 'Xmas',
+    info: ['A Christmas card in pen and ink.'],
+    additionalImages: []
+  },
+  {
+    name: 'more-paris-2',
+    hero: 'more_paris_sketch_7', //.jpg || .webp
+    description: '',
+    title: 'Paris',
+    info: ['More watercolours made on a sketchbook during a trip to Paris.'],
+    additionalImages: [
+      {
+        name: 'more_paris_sketch_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_1', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_8', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_9', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_10', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_12', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_13', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_15', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'more_paris_sketch_16', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'extreme-opposites-cover',
+    hero: 'extreme_opposites_1', //.jpg || .webp
+    description: '',
+    title: 'Extreme Opposites',
+    info: ['Book published by David R. Godine in 2013.'],
+    additionalImages: [
+      {
+        name: 'extreme_opposites_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_7', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'extreme-opposites-too-noisy',
+    hero: 'extreme_opposites_2', //.jpg || .webp
+    description: '',
+    title: 'Extreme Opposites',
+    info: ['Book published by David R. Godine in 2013.'],
+    additionalImages: [
+      {
+        name: 'extreme_opposites_3', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_7', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_1', //.jpg || .webp
+        description: '',
+      }
+    ]
+  },
+  {
+    name: 'extreme-opposites-too-quiet',
+    hero: 'extreme_opposites_3', //.jpg || .webp
+    description: '',
+    title: 'Extreme Opposites',
+    info: ['Book published by David R. Godine in 2013.'],
+    additionalImages: [
+      {
+        name: 'extreme_opposites_2', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_4', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_5', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_6', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_7', //.jpg || .webp
+        description: '',
+      },
+      {
+        name: 'extreme_opposites_1', //.jpg || .webp
+        description: '',
+      },
+    ]
+  }
 ];
 
 
@@ -1015,6 +1492,11 @@ const loadContentFromUrl = () => {
         hash = hash.replace('#', '');
 
         let workSelected = works.find(obj => obj.name === hash);
+
+        if (!workSelected) {
+            console.error('Work not found:', hash);
+            return;
+        }
 
         loadContent(workSelected);
     }
@@ -1051,13 +1533,13 @@ const generateInfoParagraphs = (work) => {
     return info;
 }
 
-const generateImage = (work, name, description, isFirst) => {
+const generateImage = (work, name, description) => {
     return `
         <div class="image">
             <picture>
                 <source srcset="images/media-works/content/${name}.webp" type="image/webp">
                 <source srcset="images/media-works/content/${name}.jpg" type="image/jpeg">
-                <img src="images/media-works/content/${name}.jpg" alt="${work.title} ${description}" ${isFirst ? '' : 'loading="lazy"'}>
+                <img src="images/media-works/content/${name}.jpg" alt="${work.title} illustration">
             </picture>
             ${description ? `<p class="description">${description}</p>` : ''}
         </div>
@@ -1065,10 +1547,10 @@ const generateImage = (work, name, description, isFirst) => {
 }
 
 const generateImages = (work) => {
-    let images = generateImage(work, work.hero, work.description, true);
+    let images = generateImage(work, work.hero, work.description);
 
-    for (let i = 0; i < work.aditionalImages.length; i++) {
-        images += generateImage(work, work.aditionalImages[i].name, work.aditionalImages[i].description, false);
+    for (let i = 0; i < work.additionalImages.length; i++) {
+        images += generateImage(work, work.additionalImages[i].name, work.additionalImages[i].description);
     }
 
     return images;
@@ -1097,15 +1579,20 @@ const generateContent = (work, paragraphsInfo, images) => {
 
               <div class="info-container">
                   <div class="info text">
-                      <p class="title">${work.title}</p>
+                      <h2 class="title">${work.title}</h2>
                       ${paragraphsInfo}
                   </div>
               </div>
 
               <div class="image-container">
                   ${images}
-              </div>
 
+                  <div class="button-container bottom">
+                      <button type="button" class="back">
+                          <span class="">Back to Work</span>
+                      </button>
+                  </div>
+              </div>
           </div>
 
         </div>
@@ -1125,9 +1612,12 @@ const turnOffContentPreloader = () => {
 }
 
 const closeAndResetWindow = () => {
+    let contentContainer = document.querySelector(".content-container");
+
+    if (!contentContainer) return;
+
     document.querySelector("html").style.overflowY = "scroll";
 
-    let contentContainer = document.querySelector(".content-container");
     contentContainer.remove();
 
     document.onkeydown = null;
@@ -1173,6 +1663,9 @@ const loadContent = (work) => {
     const close = document.querySelector(".button-container button");
     close.addEventListener('click', closeAndResetWindow);
 
+    const bottomClose = document.querySelector(".button-container.bottom button");
+    bottomClose.addEventListener('click', closeAndResetWindow);
+
     // Key events
     document.onkeydown = (e) => {
         if (e.key === 'Escape'){
@@ -1198,68 +1691,3 @@ const galleryImages = document.querySelectorAll(".main-works .row .col");
 galleryImages.forEach((image) => {
     image.addEventListener("click", fetchAndLoadWork);
 });
-
-// Lazy loading images:
-if ("IntersectionObserver" in window) {
-
-    let observer = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-          if(entry.isIntersecting){
-              let pictureSourceDesktopWebp = entry.target.firstElementChild.firstElementChild;
-
-              if(pictureSourceDesktopWebp.srcset == ''){
-                  pictureSourceDesktopWebp.srcset = pictureSourceDesktopWebp.dataset.srcset;
-              }
-
-              let pictureSourceDesktopJpeg = entry.target.firstElementChild.firstElementChild.nextElementSibling;
-
-              if(pictureSourceDesktopJpeg.srcset == ''){
-                  pictureSourceDesktopJpeg.srcset = pictureSourceDesktopJpeg.dataset.srcset;
-              }
-
-              let pictureSourceMobileWebp = entry.target.firstElementChild.firstElementChild.nextElementSibling.nextElementSibling;
-
-              if(pictureSourceMobileWebp.srcset == ''){
-                  pictureSourceMobileWebp.srcset = pictureSourceMobileWebp.dataset.srcset;
-              }
-
-              let pictureSourceMobileJpeg = entry.target.firstElementChild.firstElementChild.nextElementSibling.nextElementSibling.nextElementSibling;
-
-              if(pictureSourceMobileJpeg.srcset == ''){
-                  pictureSourceMobileJpeg.srcset = pictureSourceMobileJpeg.dataset.srcset;
-              }
-
-              let pictureImg = entry.target.firstElementChild.lastElementChild;
-
-              if(pictureImg.src == ''){
-                  pictureImg.src = pictureImg.dataset.src;
-              }
-
-              observer.unobserve(entry.target);
-            }
-          });
-      }, {root: document.querySelector('.main.main-works'), rootMargin: "0px 0px 500px 0px"});
-
-      document.querySelectorAll('.col').forEach(col => { observer.observe(col) });
-
-} else {
-
-    let images = document.querySelectorAll('.col picture');
-
-    images.forEach(function(image) {
-
-        let pictureSource = image.firstElementChild;
-
-        let pictureImg = image.lastElementChild;
-
-
-        if(pictureSource.srcset == ''){
-            pictureSource.srcset = pictureSource.dataset.srcset;
-        }
-
-        if(pictureImg.src == ''){
-            pictureImg.src = pictureImg.dataset.src;
-        }
-
-    });
-}

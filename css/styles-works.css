@@ -24,6 +24,14 @@
 .main-works .row .col img {
   width: 100%;
   height: auto;
+  outline-color: #fff;
+  outline-style: solid;
+  outline-width: 2px;
+  transition: outline-color 0.3s ease-in-out;
+}
+
+.main-works .row .col:hover img {
+  outline-color: #000;
 }
 
 
@@ -37,14 +45,12 @@
   width: 100vw;
   height: 101vh;
   overflow-y: scroll;
+  background-color: #fff;
 }
 
 .pre-loader-content {
   height: 101vh;
   width: 100vw;
-  position: absolute;
-  top: 0;
-  z-index: 100;
   background-color: #fff;
   display: flex;
   justify-content: center;
@@ -55,16 +61,14 @@
 
 .main-works .content-container .content {
   max-width: 1440px;
-  min-height: calc(100vh - 60px);
-  margin: 60px 0 0;
-  background-color: #fff;
+  min-height: 100vh;
+  margin: 61px 0 0;
   display: flex;
   flex-wrap: nowrap;
   flex-direction: column;
 
   @media (min-width:992px){
-    min-height: calc(100vh - 73px);
-    margin: 72px auto 0;
+    margin: 73px auto 0;
     flex-wrap: wrap;
     flex-direction: row;
     justify-content: center;
@@ -107,6 +111,40 @@
   margin: 12px;
 }
 
+.main-works .button-container.bottom {
+  display: none;
+
+  @media (min-width:992px){
+    position: static;
+    padding: 0;
+    margin: 0 0 25px;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.main-works .button-container.bottom .back {
+  font-family: 'Oswald Light';
+  font-weight: 300;
+  position: relative;
+}
+
+.main-works .button-container.bottom .back::before {
+  content: '- - x - -';
+  position: absolute;
+  top: -12px;
+  left: 25%;
+  padding: 0 5px;
+  font-size: 16px;
+  font-family: 'Oswald Light';
+  font-weight: 300;
+}
+
+.main-works .button-container.bottom .back span {
+  font-size: 14px;
+  margin: 10px 6px;
+}
+
 .main-works .info-container {
   width: 100%;
   margin: 45px 0 0;
@@ -128,15 +166,15 @@
 }
 
 .main-works .info-container p {
-  margin: 6px 0;
+  margin: 0;
 }
 
 .main-works .info-container .title {
-  margin: 24px 0 24px;
-  font-family: 'Oswald Medium', sans-serif;
-  font-weight: 500;
-  text-transform: uppercase;
-  font-size: 24px;
+  text-align: center;
+
+  @media (min-width:992px) {
+    text-align: right;
+  }
 }
 
 .main-works .image-container {
@@ -161,7 +199,6 @@
 .main-works .image-container .image img {
   max-width: 560px;
   width: 100%;
-  box-shadow: 0px 25px 20px -10px rgba(0, 0, 0, 0.3);
 
   @media (min-width:768px) {
     max-height: 75vh;
