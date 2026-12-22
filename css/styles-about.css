@@ -1,0 +1,61 @@
+/*************************************/
+/*                                   */
+/*              ABOUT                */
+/*                                   */
+/*************************************/
+
+.main-about {
+  display: flex;
+  flex-direction: column;
+
+  @media (min-width:992px) {
+    flex-direction: row;
+  }
+}
+
+.main-about .image-container {
+    width: 100%;
+    padding: 6px;
+
+  @media (min-width:992px) {
+    width: 32%;
+    border-bottom: none;
+  }
+}
+
+.main-about .image {
+  background-image: url('../images/media-about/about.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+  height: 45vh;
+  min-height: 400px;
+
+  @media (min-width:992px) {
+    height: calc(100vh - 73px - 12px);
+  }
+}
+
+.main-about .bio-container {
+  margin: 0 auto;
+}
+
+.main-about .bio-container p {
+  text-align: center;
+  max-width: 774px;
+}
+
+.main-about .bio-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.main-about .bio-container li {
+  max-width: 774px;
+  margin: 4px 18px;
+  text-align: left;
+}
+
+.main-about .bio-container h3 {
+  margin: 18px;
+}

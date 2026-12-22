@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
   xmlns:atom="http://www.w3.org/2005/Atom"
   xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -7,9 +8,216 @@
     <link>https://max-dalton.com/</link>
     <description>RSS feed containing the latest news from illustrator Max Dalton.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 23 May 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://max-dalton.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Jean-Michel Basquiat</title>
+      <link>https://max-dalton.com/news.html?name=jean-michel-basquiat</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=jean-michel-basquiat</guid>
+      <media:content url="https://max-dalton.com/images/media-news/jean-michel-basquiat-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=jean-michel-basquiat">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Helen Frankenthaler</title>
+      <link>https://max-dalton.com/news.html?name=helen-frankenthaler</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=helen-frankenthaler</guid>
+      <media:content url="https://max-dalton.com/images/media-news/helen-frankenthaler-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=helen-frankenthaler">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Any Doctor Who fans out there?</title>
+      <link>https://max-dalton.com/news.html?name=doctor-who</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=doctor-who</guid>
+      <media:content url="https://max-dalton.com/images/media-news/doctor-who-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=doctor-who">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Star Wars: The Bingo</title>
+      <link>https://max-dalton.com/news.html?name=star-wars-bingo</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=star-wars-bingo</guid>
+      <media:content url="https://max-dalton.com/images/media-news/star-wars-bingo-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=star-wars-bingo">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Illustration for The New Yorker</title>
+      <link>https://max-dalton.com/news.html?name=newyorkermag-nov2026</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=newyorkermag-nov2026</guid>
+      <media:content url="https://max-dalton.com/images/media-news/newyorkermag-nov2026-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=newyorkermag-nov2026">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Lichtenstein</title>
+      <link>https://max-dalton.com/news.html?name=lichtenstein</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=lichtenstein</guid>
+      <media:content url="https://max-dalton.com/images/media-news/lichtenstein-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=lichtenstein">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Happy 95th birthday, Ed Emberley!</title>
+      <link>https://max-dalton.com/news.html?name=ed-emberley</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=ed-emberley</guid>
+      <media:content url="https://max-dalton.com/images/media-news/ed-emberley-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=ed-emberley">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Portrait</title>
+      <link>https://max-dalton.com/news.html?name=portrait</link>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=portrait</guid>
+      <media:content url="https://max-dalton.com/images/media-news/portrait-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=portrait">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Rothko</title>
+      <link>https://max-dalton.com/news.html?name=mark-rothko</link>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=mark-rothko</guid>
+      <media:content url="https://max-dalton.com/images/media-news/mark-rothko-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=mark-rothko">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>John Coltrane&#x27;s 100th birthday</title>
+      <link>https://max-dalton.com/news.html?name=coltrane-100th-birthday</link>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=coltrane-100th-birthday</guid>
+      <media:content url="https://max-dalton.com/images/media-news/coltrane-100th-birthday-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=coltrane-100th-birthday">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>The Literary Detectives&#x27; Murder Club</title>
+      <link>https://max-dalton.com/news.html?name=literary-detectives-murder-club</link>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=literary-detectives-murder-club</guid>
+      <media:content url="https://max-dalton.com/images/media-news/literary-detectives-murder-club-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=literary-detectives-murder-club">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Yayoi Kusama (1929-2026)</title>
+      <link>https://max-dalton.com/news.html?name=yayoi-kusama</link>
+      <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=yayoi-kusama</guid>
+      <media:content url="https://max-dalton.com/images/media-news/yayoi-kusama-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=yayoi-kusama">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Happy International Dog Day!</title>
+      <link>https://max-dalton.com/news.html?name=international-dog-day</link>
+      <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=international-dog-day</guid>
+      <media:content url="https://max-dalton.com/images/media-news/international-dog-day-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=international-dog-day">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Schult&#xFC;te</title>
+      <link>https://max-dalton.com/news.html?name=schultute</link>
+      <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=schultute</guid>
+      <media:content url="https://max-dalton.com/images/media-news/schultute-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=schultute">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Portlandia</title>
+      <link>https://max-dalton.com/news.html?name=portlandia</link>
+      <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=portlandia</guid>
+      <media:content url="https://max-dalton.com/images/media-news/portlandia-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=portlandia">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Talking Heads</title>
+      <link>https://max-dalton.com/news.html?name=talking-heads</link>
+      <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=talking-heads</guid>
+      <media:content url="https://max-dalton.com/images/media-news/talking-heads-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=talking-heads">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Old work</title>
+      <link>https://max-dalton.com/news.html?name=old-work</link>
+      <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=old-work</guid>
+      <media:content url="https://max-dalton.com/images/media-news/old-work-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=old-work">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>It&#x27;s International Cat Day</title>
+      <link>https://max-dalton.com/news.html?name=international-cat-day</link>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=international-cat-day</guid>
+      <media:content url="https://max-dalton.com/images/media-news/international-cat-day-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=international-cat-day">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Old sketches of Paris</title>
+      <link>https://max-dalton.com/news.html?name=old-sketches-of-paris</link>
+      <pubDate>Sun, 02 Aug 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=old-sketches-of-paris</guid>
+      <media:content url="https://max-dalton.com/images/media-news/old-sketches-of-paris-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=old-sketches-of-paris">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Wes Anderson&#x27;s Playing Cards</title>
+      <link>https://max-dalton.com/news.html?name=wes-anderson-playing-cards</link>
+      <pubDate>Sat, 18 Jul 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=wes-anderson-playing-cards</guid>
+      <media:content url="https://max-dalton.com/images/media-news/wes-anderson-playing-cards-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=wes-anderson-playing-cards">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Poetry of Flowers: An Emily Dickinson Journal</title>
+      <link>https://max-dalton.com/news.html?name=emily-dickinson-journal</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=emily-dickinson-journal</guid>
+      <media:content url="https://max-dalton.com/images/media-news/emily-dickinson-journal-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=emily-dickinson-journal">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>An Emily Dickinson Stationery Set</title>
+      <link>https://max-dalton.com/news.html?name=emily-dickinson-stationery-set</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=emily-dickinson-stationery-set</guid>
+      <media:content url="https://max-dalton.com/images/media-news/emily-dickinson-stationery-set-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=emily-dickinson-stationery-set">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Happy to share this! &#x2014; From the Desk of Emily Dickinson: A Library Kit</title>
+      <link>https://max-dalton.com/news.html?name=emily-dickinson-library-kit</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=emily-dickinson-library-kit</guid>
+      <media:content url="https://max-dalton.com/images/media-news/emily-dickinson-library-kit-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=emily-dickinson-library-kit">More info</a></strong></div></content:encoded>
+    </item>
 
     <item>
       <title>The Phoenician Scheme</title>

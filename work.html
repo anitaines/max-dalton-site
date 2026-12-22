@@ -10,6 +10,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-chrome-192x192.png">
     <link rel="manifest" href="favicon/site.webmanifest">
     <link rel="mask-icon" href="favicon/safari-pinned-tab.svg" color="#5bbad5">
     <link rel="shortcut icon" href="favicon/favicon.ico">
@@ -17,10 +18,57 @@
     <meta name="msapplication-config" content="favicon/browserconfig.xml">
     <meta name="theme-color" content="#ffffff">
 
-    <meta name="description" content="Some of my illustration works.">
+    <meta name="description" content="Some of Max Dalton's illustration works.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://max-dalton.com/work.html">
+    <meta property="og:title" content="Max Dalton - Work">
+    <meta property="og:description" content="Some of Max Dalton's illustration works.">
+    <meta property="og:image" content="https://max-dalton.com/images/media-works/max-dalton-work.jpg">
+    <meta property="og:image:width" content="670">
+    <meta property="og:image:height" content="670">
+    <meta property="og:image:alt" content="Illustration of a punk kicking a red British telephone box.">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://max-dalton.com/work.html#webpage",
+      "url": "https://max-dalton.com/work.html",
+      "name": "Max Dalton - Work",
+      "description": "Some of Max Dalton's illustration works.",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://max-dalton.com/images/media-works/max-dalton-work.jpg",
+        "width": 670,
+        "height": 670
+      },
+      "image": "https://max-dalton.com/images/media-works/max-dalton-work.jpg",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://max-dalton.com/",
+        "name": "Max Dalton - Illustration"
+      },
+      "about": {
+        "@type": "Person",
+        "name": "Max Dalton",
+        "jobTitle": "Illustrator",
+        "url": "https://max-dalton.com/"
+      }
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preload" href="./fonts/Oswald-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="./fonts/Oswald-Medium.ttf" as="font" type="font/ttf" crossorigin>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css?v=1.0.0">
+    <link rel="stylesheet" href="css/general-settings.css?v=3.0.0">
+    <link rel="stylesheet" href="css/preloader.css?v=3.0.0">
+    <link rel="stylesheet" href="css/navigation.css?v=3.0.0">
+    <link rel="stylesheet" href="css/styles-works.css?v=3.0.0">
 
     <!-- Clarity -->
     <!-- <script type="text/javascript">
@@ -30,1719 +78,1207 @@
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "9pu050nfeg");
     </script> -->
-
   </head>
+
   <body>
+
+    <div class="pre-loader">
+      <div class="loader">
+        <svg viewBox="25 25 50 50">
+          <circle cx="50" cy="50" r="20"></circle>
+        </svg>
+      </div>
+    </div>
 
     <div class="container">
 
-        <nav class="mobile general">
+      <nav class="general">
 
-            <a href="/" class="name-container">
-                <h1>Max Dalton</h1>
-                <p>Illustration</p>
-            </a>
+        <a href="/" class="heading">
+          <h1>Max Dalton</h1>
+        </a>
 
-            <div class="">
-                <button aria-label="Open Menu" class="open" type="button" name="button">
-                    <img aria-hidden="true" src="icons/menu.svg" alt="Menu icon.">
-                </button>
+        <button aria-label="Open Menu" class="open" type="button" name="button">
+          <img aria-hidden="true" src="icons/menu.svg" alt="Menu icon.">
+        </button>
 
-                <button aria-label="Close Menu" class="close" type="button" name="button">
-                    <img aria-hidden="true" src="icons/close-outline.svg" alt="Menu icon.">
-                </button>
+        <button aria-label="Close Menu" class="close" type="button" name="button">
+          <img aria-hidden="true" src="icons/close.svg" alt="Menu icon.">
+        </button>
 
-                <ul class="menu-items">
-                    <li>
-                      <a href="about.html">About</a>
-                    </li>
-                    <li>
-                      <a href="work.html" style="font-family: 'Josefin Sans Bold', sans-serif; font-weight: 600;">Work</a>
-                    </li>
-                    <li>
-                      <a href="shop.html">Shop</a>
-                    </li>
-                    <li>
-                      <a href="news.html">Latest News</a>
-                    </li>
-                    <li>
-                      <a href="contact.html">Contact</a>
-                    </li>
-                </ul>
-            </div>
+        <ul class="menu-items">
+          <li>
+            <a href="about.html" data-title="About">About</a>
+          </li>
+          <li>
+            <a href="work.html" data-title="Work" style="font-family: 'Oswald Medium', sans-serif; font-weight: 500;">Work</a>
+          </li>
+          <li>
+            <a href="shop.html" data-title="Shop">Shop</a>
+          </li>
+          <li>
+            <a href="news.html" data-title="Latest News">Latest News</a>
+          </li>
+          <li>
+            <a href="contact.html" data-title="Contact">Contact</a>
+          </li>
+        </ul>
 
-        </nav>
+      </nav>
 
+      <main class="main main-works">
 
-        <nav class="desktop general">
+        <!-- eager -->
+        <!-- row 1 -->
+        <div class="row">
+          <a href="#monet" class="col" data-work="monet">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/monet.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/monet.jpg"
+                type="image/jpeg"
+              />
+              <img
+                src="images/media-works/gallery/monet.jpg"
+                alt="Illustration of Monet painting."
+                width="665"
+                height="568"
+              />
+            </picture>
+          </a>
 
-            <a href="/" class="name-container">
-                <h1>Max Dalton</h1>
-                <p>Illustration</p>
-            </a>
-
-            <ul class="menu-items">
-                <li>
-                  <a href="about.html">About</a>
-                </li>
-                <li>
-                  <a href="work.html" style="font-family: 'Josefin Sans Bold', sans-serif; font-weight: 600;">Work</a>
-                </li>
-                <li>
-                  <a href="shop.html">Shop</a>
-                </li>
-                <li>
-                  <a href="news.html">Latest News</a>
-                </li>
-                <li>
-                  <a href="contact.html">Contact</a>
-                </li>
-                </ul>
-        </nav>
-
-        <div id="pre-loader" class="pre-loader">
-          <div class="loader">
-            <svg viewBox="25 25 50 50">
-              <circle cx="50" cy="50" r="20"></circle>
-            </svg>
-          </div>
+          <a href="#guggenheim" class="col" data-work="guggenheim">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/guggenheim.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/guggenheim.jpg"
+                type="image/jpeg"
+              />
+              <img
+                src="images/media-works/gallery/guggenheim.jpg"
+                alt="Guggenheim Museum illustration."
+                width="757"
+                height="568"
+              />
+            </picture>
+          </a>
         </div>
 
-        <main class="main main-works">
+        <!-- row 2 -->
+        <div class="row">
+          <a href="#gb-hotel" class="col" data-work="gb-hotel">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/gb_hotel.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/gb_hotel.jpg"
+                type="image/jpeg"
+              />
+              <img
+                src="images/media-works/gallery/gb_hotel.jpg"
+                alt="The Grand Budapest Hotel book cover."
+                width="472"
+                height="564"
+              />
+            </picture>
+          </a>
 
-            <!-- eager -->
-            <!-- row 1 -->
-            <div class="row">
-                <a href="#Guggenheim" class="col" data-work="Guggenheim" data-src="guggenheim">
-                    <picture>
-                      <!-- desktop: -->
-                      <source
-                        srcset="images/media-works/gallery/guggenheim_d.webp"
-                        media="(min-width: 768px)"
-                        type="image/webp"
-                      />
-                      <source
-                        srcset="images/media-works/gallery/guggenheim_d.jpg"
-                        media="(min-width: 768px)"
-                        type="image/jpeg"
-                      />
-                      <!-- mobile: -->
-                      <source
-                        srcset="images/media-works/gallery/guggenheim_m.webp"
-                        media="(max-width: 767px)"
-                        type="image/webp"
-                      />
-                      <source
-                        srcset="images/media-works/gallery/guggenheim_m.jpg"
-                        media="(max-width: 767px)"
-                        type="image/jpeg"
-                      />
-                      <!-- -->
-                      <img
-                        src="images/media-works/gallery/guggenheim_d.jpg"
-                        alt="Guggenheim Museum illustration."
-                        width="898"
-                        height="674"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The Guggenheim</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
+          <a href="#french-dispatch" class="col" data-work="french-dispatch">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/tfd_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/tfd_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                src="images/media-works/gallery/tfd_main.jpg"
+                alt="The French Dispatch book cover."
+                width="472"
+                height="564"
+              />
+            </picture>
+          </a>
 
-                <a href="#Warhol" class="col" data-work="Warhol">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          srcset="images/media-works/gallery/warhol_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/warhol_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          srcset="images/media-works/gallery/warhol_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/warhol_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        src="images/media-works/gallery/warhol_d.jpg"
-                        alt="Andy Warhol's studio illustration."
-                        width="784"
-                        height="674"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Andy Warhol's studio</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Series -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#asteroid-city" class="col" data-work="asteroid-city">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/asteroid_city.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/asteroid_city.jpg"
+                type="image/jpeg"
+              />
+              <img
+                src="images/media-works/gallery/asteroid_city.jpg"
+                alt="Asteroid City book cover."
+                width="472"
+                height="564"
+              />
+            </picture>
+          </a>
+        </div>
 
-            <!-- row 2 -->
-            <div class="row">
-                <a href="#Seoul" class="col" data-work="Seoul">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          srcset="images/media-works/gallery/seoul_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/seoul_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          srcset="images/media-works/gallery/seoul_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/seoul_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        src="images/media-works/gallery/seoul_d.jpg"
-                        alt="My Art Museum (Seoul)"
-                        width="560"
-                        height="672"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>My Art Museum (Seoul)</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Solo Show -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#FrenchDispatch" class="col" data-work="FrenchDispatch">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          srcset="images/media-works/gallery/tfd_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/tfd_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          srcset="images/media-works/gallery/tfd_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/tfd_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        src="images/media-works/gallery/tfd_d.jpg"
-                        alt="The French Dispatch book cover"
-                        width="560"
-                        height="672"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The French Dispatch</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Book -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#RomeoAndJuliet" class="col" data-work="RomeoAndJuliet">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          srcset="images/media-works/gallery/romeojuliet_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/romeojuliet_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          srcset="images/media-works/gallery/romeojuliet_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/romeojuliet_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        src="images/media-works/gallery/romeojuliet_d.jpg"
-                        alt="Romeo and Juliet illustration."
-                        width="560"
-                        height="672"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Romeo and Juliet</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+        <!-- row 3 -->
+        <div class="row">
+          <a href="#murder-club" class="col" data-work="murder-club">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/murder_club.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/murder_club.jpg"
+                type="image/jpeg"
+              />
+              <img
+                src="images/media-works/gallery/murder_club.jpg"
+                alt="Illustration for the Murder Club puzzle."
+                width="777"
+                height="645"
+              />
+            </picture>
+          </a>
 
-            <!-- row 3 -->
-            <div class="row">
-                <a href="#Atrain" class="col" data-work="Atrain">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          srcset="images/media-works/gallery/taketheatrain_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/taketheatrain_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          srcset="images/media-works/gallery/taketheatrain_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/taketheatrain_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        src="images/media-works/gallery/taketheatrain_d.jpg"
-                        alt="Take the A Train illustration."
-                        width="841"
-                        height="841"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Take the A Train</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Series -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#Miles" class="col" data-work="Miles">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          srcset="images/media-works/gallery/miles_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/miles_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          srcset="images/media-works/gallery/miles_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          srcset="images/media-works/gallery/miles_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        src="images/media-works/gallery/miles_d.jpg"
-                        alt="Miles Smiles illustration."
-                        width="841"
-                        height="841"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Miles Smiles</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Series -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#sex-pistols" class="col" data-work="sex-pistols">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/pistols_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/pistols_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                src="images/media-works/gallery/pistols_main.jpg"
+                alt="Never mind the bollocks illustration."
+                width="645"
+                height="645"
+              />
+            </picture>
+          </a>
+        </div>
 
-            <!-- lazy -->
-            <!-- row 4 -->
-            <div class="row">
-                <a href="#HardBopTimes" class="col" data-work="HardBopTimes">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/hardbop_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/hardbop_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/hardbop_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/hardbop_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                      <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/hardbop_d.jpg"
-                        alt="Hard Bop Times illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Hard Bop Times</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#NewYorker" class="col" data-work="NewYorker">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/josh_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/josh_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/josh_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/josh_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/josh_d.jpg"
-                        alt="The New Yorker illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The New Yorker</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Editorial -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#Rosetta" class="col" data-work="Rosetta">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/rosetta_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/rosetta_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/rosetta_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/rosetta_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/rosetta_d.jpg"
-                        alt="Sister Rosetta illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Sister Rosetta</p>
-                        </div>
-                        <div class="title-detail">
-                            <!-- <p>- Series -</p> -->
-                        </div>
-                    </div>
-                </a>
-            </div>
+        <!-- lazy -->
+        <!-- row 4 -->
+        <div class="row">
+          <a href="#the-vvitch" class="col" data-work="the-vvitch">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/vvitch.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/vvitch.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/vvitch.jpg"
+                alt="The vvitch poster."
+                width="472"
+                height="629"
+              />
+            </picture>
+          </a>
 
-            <!-- row 5 -->
-            <div class="row">
-                <a href="#Witches" class="col" data-work="Witches">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/rosemary_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/rosemary_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/rosemary_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/rosemary_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/rosemary_d.jpg"
-                        alt="All of them Witches illustration."
-                        width="1688"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>All of them Witches</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#doctor-who" class="col" data-work="doctor-who">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/doctor_who_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/doctor_who_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/doctor_who_main.jpg"
+                alt="Doctor Who poster."
+                width="472"
+                height="629"
+              />
+            </picture>
+          </a>
 
-            <!-- row 6 -->
-            <div class="row">
-                <a href="#ViewMaxTer" class="col" data-work="ViewMaxTer">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/viewmaxter_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/viewmaxter_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/viewmaxter_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/viewmaxter_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/viewmaxter_d.jpg"
-                        alt="View-Max-Ter (3D Viewer)"
-                        width="488"
-                        height="536"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>View-Max-Ter</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- 3D Viewer -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#IsleOfDogs" class="col" data-work="IsleOfDogs">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/isle-of-dogs_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/isle-of-dogs_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/isle-of-dogs_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/isle-of-dogs_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/isle-of-dogs_d.jpg"
-                        alt="Isle of Dogs (Group Show)"
-                        width="488"
-                        height="536"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Isle of Dogs</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Group Show -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#Ferris" class="col" data-work="Ferris">
-                    <picture>
-                      <!-- desktop: -->
-                      <source
-                        data-srcset="images/media-works/gallery/ferris_d.webp"
-                        media="(min-width: 768px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/ferris_d.jpg"
-                        media="(min-width: 768px)"
-                        type="image/jpeg"
-                      />
-                      <!-- mobile: -->
-                      <source
-                        data-srcset="images/media-works/gallery/ferris_m.webp"
-                        media="(max-width: 767px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/ferris_m.jpg"
-                        media="(max-width: 767px)"
-                        type="image/jpeg"
-                      />
-                      <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/ferris_d.jpg"
-                        alt="Ferris Beulller's Day Off illustration."
-                        width="700"
-                        height="536"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Ferris Beulller's Day Off</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#the-birds" class="col" data-work="the-birds">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/the_birds_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/the_birds_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/the_birds_main.jpg"
+                alt="The Birds poster."
+                width="472"
+                height="629"
+              />
+            </picture>
+          </a>
+        </div>
 
-            <!-- row 7 -->
-            <div class="row">
-                <a href="#Tenenbaums" class="col" data-work="Tenenbaums">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/tenenbaums_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/tenenbaums_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/tenenbaums_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/tenenbaums_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/tenenbaums_d.jpg"
-                        alt="111 Archer Avenuellustration."
-                        width="1072"
-                        height="798"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>111 Archer Avenue</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#BiggerBoat" class="col" data-work="BiggerBoat">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/jaws_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/jaws_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/jaws_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/jaws_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/jaws_d.jpg"
-                        alt="You're gonna need a bigger boat illustration."
-                        width="610"
-                        height="798"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>You're gonna need a bigger boat</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+        <!-- row 5 -->
+        <div class="row">
+          <a href="#paris-sketch-1" class="col" data-work="paris-sketch-1">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/paris_sketch_main_1.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/paris_sketch_main_1.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/paris_sketch_main_1.jpg"
+                alt="Paris sketch."
+                width="472"
+                height="627"
+              />
+            </picture>
+          </a>
 
-            <!-- row 8 -->
-            <div class="row">
-                <a href="#Pete" class="col" data-work="Pete">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/musicians_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/musicians_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/musicians_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/musicians_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/musicians_d.jpg"
-                        alt="Pete Townshend illustration."
-                        width="611"
-                        height="760"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Pete Townshend</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#Hendrix" class="col" data-work="Hendrix">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/hendrix_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/hendrix_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/hendrix_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/hendrix_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/hendrix_d.jpg"
-                        alt="The Jimi Hendrix Experience illustration."
-                        width="1071"
-                        height="760"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The Jimi Hendrix Experience</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#paris-sketch-2" class="col" data-work="paris-sketch-2">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/paris_sketch_main_2.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/paris_sketch_main_2.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/paris_sketch_main_2.jpg"
+                alt="Paris sketch."
+                width="472"
+                height="627"
+              />
+            </picture>
+          </a>
 
-            <!-- row 9 -->
-            <div class="row">
-                <a href="#PulpFiction" class="col" data-work="PulpFiction">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/pulpfiction_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/pulpfiction_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/pulpfiction_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/pulpfiction_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/pulpfiction_d.jpg"
-                        alt="Pulp Fiction illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Pulp Fiction</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#Dave" class="col" data-work="Dave">
-                    <picture>
-                      <!-- desktop: -->
-                      <source
-                        data-srcset="images/media-works/gallery/2001_d.webp"
-                        media="(min-width: 768px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/2001_d.jpg"
-                        media="(min-width: 768px)"
-                        type="image/jpeg"
-                      />
-                      <!-- mobile: -->
-                      <source
-                        data-srcset="images/media-works/gallery/2001_m.webp"
-                        media="(max-width: 767px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/2001_m.jpg"
-                        media="(max-width: 767px)"
-                        type="image/jpeg"
-                      />
-                      <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/2001_d.jpg"
-                        alt="I'm afraid Dave illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>I'm afraid Dave</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#Birds" class="col" data-work="Birds">
-                    <picture>
-                      <!-- desktop: -->
-                      <source
-                        data-srcset="images/media-works/gallery/birds_d.webp"
-                        media="(min-width: 768px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/birds_d.jpg"
-                        media="(min-width: 768px)"
-                        type="image/jpeg"
-                      />
-                      <!-- mobile: -->
-                      <source
-                        data-srcset="images/media-works/gallery/birds_m.webp"
-                        media="(max-width: 767px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/birds_m.jpg"
-                        media="(max-width: 767px)"
-                        type="image/jpeg"
-                      />
-                      <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/birds_d.jpg"
-                        alt="The Birds illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The Birds</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#paris-sketch-3" class="col" data-work="paris-sketch-3">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/paris_sketch_main_3.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/paris_sketch_main_3.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/paris_sketch_main_3.jpg"
+                alt="Paris sketch."
+                width="472"
+                height="627"
+              />
+            </picture>
+          </a>
+        </div>
 
-            <!-- row 10 -->
-            <div class="row">
-                <a href="#SexPistols" class="col" data-work="SexPistols">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/sexpistols_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/sexpistols_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/sexpistols_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/sexpistols_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/sexpistols_d.jpg"
-                        alt="Never mind the bollocks illustration."
-                        width="560"
-                        height="560"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Never mind the bollocks</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#WesAndersonCollection" class="col" data-work="WesAndersonCollection">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/wes_anderson_collection_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/wes_anderson_collection_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/wes_anderson_collection_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/wes_anderson_collection_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/wes_anderson_collection_d.jpg"
-                        alt="The Wes Anderson Collection Books"
-                        width="560"
-                        height="560"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The Wes Anderson Collection</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Books -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#CocktailParty" class="col" data-work="CocktailParty">
-                    <picture>
-                      <!-- desktop: -->
-                      <source
-                        data-srcset="images/media-works/gallery/cutout_d.webp"
-                        media="(min-width: 768px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/cutout_d.jpg"
-                        media="(min-width: 768px)"
-                        type="image/jpeg"
-                      />
-                       <!-- mobile: -->
-                       <source
-                         data-srcset="images/media-works/gallery/cutout_m.webp"
-                         media="(max-width: 767px)"
-                         type="image/webp"
-                       />
-                       <source
-                         data-srcset="images/media-works/gallery/cutout_m.jpg"
-                         media="(max-width: 767px)"
-                         type="image/jpeg"
-                       />
-                       <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/cutout_d.jpg"
-                        alt="The cocktail party cut-out set illustration."
-                        width="560"
-                        height="560"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The cocktail party cut-out set</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+        <!-- row 6 -->
+        <div class="row">
+          <a href="#hemingway-paris" class="col" data-work="hemingway-paris">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/hemingway_paris.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/hemingway_paris.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/hemingway_paris.jpg"
+                alt="Paris illustration."
+                width="827"
+                height="592"
+              />
+            </picture>
+          </a>
 
-            <!-- row 11 -->
-            <div class="row">
-                <a href="#SketchBook" class="col" data-work="SketchBook">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/moleskine_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/moleskine_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/moleskine_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/moleskine_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/moleskine_d.jpg"
-                        alt="Sketch book pages."
-                        width="1068"
-                        height="819"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Sketch book pages</p>
-                        </div>
-                        <div class="title-detail">
-                            <!-- <p>- Poster -</p> -->
-                        </div>
-                    </div>
-                </a>
-                <a href="#TenGreatYears" class="col" data-work="TenGreatYears">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/ten_great_years_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/ten_great_years_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/ten_great_years_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/ten_great_years_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/ten_great_years_d.jpg"
-                        alt="Ten Great Years illustration."
-                        width="614"
-                        height="819"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Ten Great Years</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#more-paris" class="col" data-work="more-paris">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/more_paris_sketch_main_1.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/more_paris_sketch_main_1.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/more_paris_sketch_main_1.jpg"
+                alt="Paris illustration."
+                width="595"
+                height="592"
+              />
+            </picture>
+          </a>
+        </div>
 
-            <!-- row 12 -->
-            <div class="row">
-                <a href="#Rug" class="col" data-work="Rug">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/rug_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/rug_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/rug_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/rug_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/rug_d.jpg"
-                        alt="The Dude's Rug illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The Dude's Rug</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#LongTimeAgo" class="col" data-work="LongTimeAgo">
-                    <picture>
-                      <!-- desktop: -->
-                      <source
-                        data-srcset="images/media-works/gallery/Along_time_ago_d.webp"
-                        media="(min-width: 768px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/Along_time_ago_d.jpg"
-                        media="(min-width: 768px)"
-                        type="image/jpeg"
-                      />
-                      <!-- mobile: -->
-                      <source
-                        data-srcset="images/media-works/gallery/Along_time_ago_m.webp"
-                        media="(max-width: 767px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/Along_time_ago_m.jpg"
-                        media="(max-width: 767px)"
-                        type="image/jpeg"
-                      />
-                      <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/Along_time_ago_d.jpg"
-                        alt="A long time ago illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>A long time ago</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#Leon" class="col" data-work="Leon">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/leon_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/leon_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/leon_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/leon_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/leon_d.jpg"
-                        alt="Leon illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Leon</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+        <!-- row 7 -->
+        <div class="row">
+          <a href="#hard-bop-times" class="col" data-work="hard-bop-times">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/hard_bop_times.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/hard_bop_times.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/hard_bop_times.jpg"
+                alt="Poster of Jazz musicians."
+                width="450"
+                height="600"
+              />
+            </picture>
+          </a>
 
-            <!-- row 13 -->
-            <div class="row">
-                <a href="#Belafonte" class="col" data-work="Belafonte">
-                    <picture>
-                      <!-- desktop: -->
-                      <source
-                        data-srcset="images/media-works/gallery/belafonte_d.webp"
-                        media="(min-width: 768px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/belafonte_d.jpg"
-                        media="(min-width: 768px)"
-                        type="image/jpeg"
-                      />
-                      <!-- mobile: -->
-                      <source
-                        data-srcset="images/media-works/gallery/belafonte_m.webp"
-                        media="(max-width: 767px)"
-                        type="image/webp"
-                      />
-                      <source
-                        data-srcset="images/media-works/gallery/belafonte_m.jpg"
-                        media="(max-width: 767px)"
-                        type="image/jpeg"
-                      />
-                      <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/belafonte_d.jpg"
-                        alt="Belafonte illustration."
-                        width="841"
-                        height="628"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Belafonte</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#PlayingCards" class="col" data-work="PlayingCards">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/playing_cards_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/playing_cards_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/playing_cards_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/playing_cards_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/playing_cards_d.jpg"
-                        alt="Playing Cards."
-                        width="841"
-                        height="626"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Playing Cards</p>
-                        </div>
-                        <div class="title-detail">
-                            <!-- <p>- Vol. 2 -</p> -->
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#the-new-yorker-josh-thomas" class="col" data-work="the-new-yorker-josh-thomas">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/the_new_yorker_josh_thomas.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/the_new_yorker_josh_thomas.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/the_new_yorker_josh_thomas.jpg"
+                alt="Josh Thomas illustration."
+                width="480"
+                height="600"
+              />
+            </picture>
+          </a>
 
-            <!-- row 14 -->
-            <div class="row">
-                <a href="#NoMaam" class="col" data-work="NoMaam">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/no_maam_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/no_maam_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/no_maam_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/no_maam_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/no_maam_d.jpg"
-                        alt="No maam, we're musicians. Illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>No maam, we're musicians</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#England" class="col" data-work="England">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/England_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/England_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/England_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/England_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/England_d.jpg"
-                        alt="England 932 A.D. Illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>England 932 A.D.></p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Poster -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#LonelyPhoneBooth" class="col" data-work="LonelyPhoneBooth">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/lonely-phone-book_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/lonely-phone-book_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/lonely-phone-book_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/lonely-phone-book_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/lonely-phone-book_d.jpg"
-                        alt="The Lonely Phone Booth. Illustration."
-                        width="560"
-                        height="747"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>The Lonely Phone Booth</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Book -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#sister-rosetta" class="col" data-work="sister-rosetta">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/sister_rosetta_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/sister_rosetta_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/sister_rosetta_main.jpg"
+                alt="Sister Rosetta Tharpe illustration."
+                width="486"
+                height="600"
+              />
+            </picture>
+          </a>
+        </div>
 
-            <!-- row 15 -->
-            <div class="row">
-                <a href="#MagneticDolls" class="col" data-work="MagneticDolls">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/magnetic_dolls_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/magnetic_dolls_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/magnetic_dolls_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/magnetic_dolls_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/magnetic_dolls_d.jpg"
-                        alt="Bill's Magnetic Dolls Collection."
-                        width="560"
-                        height="520"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Bill's Magnetic Dolls Collection</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Custom magnet set -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#Puzzle" class="col" data-work="Puzzle">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/puzzle_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/puzzle_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/puzzle_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/puzzle_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/puzzle_d.jpg"
-                        alt="Le Fabuleux Destin D'Amélie Poulin. Puzzle."
-                        width="560"
-                        height="520"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Le Fabuleux Destin D'Amélie Poulin</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Puzzle -</p>
-                        </div>
-                    </div>
-                </a>
-                <a href="#ExtremeOpposites" class="col" data-work="ExtremeOpposites">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/extreme_opposites_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/extreme_opposites_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/extreme_opposites_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/extreme_opposites_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/extreme_opposites_d.jpg"
-                        alt="Extreme Opposites Book."
-                        width="560"
-                        height="520"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Extreme Opposites</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- Book -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+        <!-- row 8 -->
+        <div class="row">
+          <a href="#pete" class="col" data-work="pete">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/townshend_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/townshend_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/townshend_main.jpg"
+                alt="Pete Townshend illustration."
+                width="511"
+                height="650"
+              />
+            </picture>
+          </a>
 
-            <!-- row 16 -->
-            <div class="row">
-                <a href="#Maxtape" class="col" data-work="Maxtape">
-                    <picture>
-                        <!-- desktop: -->
-                        <source
-                          data-srcset="images/media-works/gallery/maxtape_d.webp"
-                          media="(min-width: 768px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/maxtape_d.jpg"
-                          media="(min-width: 768px)"
-                          type="image/jpeg"
-                        />
-                        <!-- mobile: -->
-                        <source
-                          data-srcset="images/media-works/gallery/maxtape_m.webp"
-                          media="(max-width: 767px)"
-                          type="image/webp"
-                        />
-                        <source
-                          data-srcset="images/media-works/gallery/maxtape_m.jpg"
-                          media="(max-width: 767px)"
-                          type="image/jpeg"
-                        />
-                        <!-- -->
-                      <img
-                        data-src="images/media-works/gallery/maxtape_d.jpg"
-                        alt="Maxtape. Illustration."
-                        width="1688"
-                        height="656"
-                      />
-                    </picture>
-                    <div class="title">
-                        <div class="title-main">
-                            <p>Maxtape</p>
-                        </div>
-                        <div class="title-detail">
-                            <p>- NYC Solo Show -</p>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <a href="#hendrix" class="col" data-work="hendrix">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/hendrix_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/hendrix_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/hendrix_main.jpg"
+                alt="Jimi Hendrix illustration."
+                width="911"
+                height="650"
+              />
+            </picture>
+          </a>
+        </div>
 
-        </main>
+        <!-- row 9 -->
+        <div class="row">
+          <a href="#belafonte" class="col" data-work="belafonte">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/belafonte.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/belafonte.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/belafonte.jpg"
+                alt="The Belafonte illustration."
+                width="878"
+                height="634"
+              />
+            </picture>
+          </a>
+
+          <a href="#jaws" class="col" data-work="jaws">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/jaws.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/jaws.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/jaws.jpg"
+                alt="Jaws movie illustration."
+                width="544"
+                height="634"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 10 -->
+        <div class="row">
+          <a href="#wes-anderson-cards" class="col" data-work="wes-anderson-cards">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/wes_anderson_cards.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/wes_anderson_cards.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/wes_anderson_cards.jpg"
+                alt="Photo of Wes Anderson's cards."
+                width="453"
+                height="636"
+              />
+            </picture>
+          </a>
+
+          <a href="#111-archer-avenue" class="col" data-work="111-archer-avenue">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/111_archer_avenue.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/111_archer_avenue.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/111_archer_avenue.jpg"
+                alt="Illustration of 111 Archer Avenue."
+                width="969"
+                height="636"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 11 -->
+        <div class="row">
+          <a href="#viewmaxter" class="col" data-work="viewmaxter">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/viewmaxter_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/viewmaxter_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/viewmaxter_main.jpg"
+                alt="Viewmaxter photo."
+                width="417"
+                height="387"
+              />
+            </picture>
+          </a>
+
+          <a href="#ferris-bueller" class="col" data-work="ferris-bueller">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/ferris_bueller.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/ferris_bueller.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/ferris_bueller.jpg"
+                alt="Ferris Bueller board game photo."
+                width="464"
+                height="387"
+              />
+            </picture>
+          </a>
+
+          <a href="#mr-rogers" class="col" data-work="mr-rogers">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/mr_rogers.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/mr_rogers.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/mr_rogers.jpg"
+                alt="Mister Rogers' card illustration."
+                width="535"
+                height="387"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 12 -->
+        <div class="row">
+          <a href="#no-direction-home" class="col" data-work="no-direction-home">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/no_direction_home.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/no_direction_home.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/no_direction_home.jpg"
+                alt="No Direction Home poster."
+                width="921"
+                height="686"
+              />
+            </picture>
+          </a>
+
+          <a href="#ten-great-years" class="col" data-work="ten-great-years">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/ten_great_years.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/ten_great_years.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/ten_great_years.jpg"
+                alt="Ten Great Years poster."
+                width="501"
+                height="686"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 13 -->
+        <div class="row">
+          <a href="#all-of-them-witches" class="col" data-work="all-of-them-witches">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/all_of_them_witches.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/all_of_them_witches.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/all_of_them_witches.jpg"
+                alt="All of them witches poster."
+                width="1428"
+                height="575"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 14 -->
+        <div class="row">
+          <a href="#emily-dickinson" class="col" data-work="emily-dickinson">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/emily_dickinson.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/emily_dickinson.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/emily_dickinson.jpg"
+                alt="Emily Dickinson illustration."
+                width="818"
+                height="532"
+              />
+            </picture>
+          </a>
+
+          <a href="#painters-studios" class="col" data-work="painters-studios">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/painters_studios.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/painters_studios.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/painters_studios.jpg"
+                alt="Illustration of Magritte painting."
+                width="604"
+                height="532"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 15 -->
+        <div class="row">
+          <a href="#coltrane" class="col" data-work="coltrane">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/coltrane_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/coltrane_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/coltrane_main.jpg"
+                alt="Coltrane illustration."
+                width="711"
+                height="711"
+              />
+            </picture>
+          </a>
+
+          <a href="#dexter-gordon" class="col" data-work="dexter-gordon">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/dex_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/dex_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/dex_main.jpg"
+                alt="Dexter Gordon illustration."
+                width="711"
+                height="711"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 16 -->
+        <div class="row">
+          <a href="#fair-and-square" class="col" data-work="fair-and-square">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/fair_and_square.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/fair_and_square.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/fair_and_square.jpg"
+                alt="Fair & Square packaging."
+                width="1014"
+                height="657"
+              />
+            </picture>
+          </a>
+
+          <a href="#bff" class="col" data-work="bff">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/bff.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/bff.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/bff.jpg"
+                alt="Tony illustration."
+                width="408"
+                height="657"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 17 -->
+        <div class="row">
+          <a href="#johnny" class="col" data-work="johnny">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/johnny_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/johnny_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/johnny_main.jpg"
+                alt="Johnny Ramone illustration."
+                width="474"
+                height="652"
+              />
+            </picture>
+          </a>
+
+          <a href="#craft-boss" class="col" data-work="craft-boss">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/craft_boss.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/craft_boss.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/craft_boss.jpg"
+                alt="Craft Boss illustration."
+                width="948"
+                height="652"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 18 -->
+        <div class="row">
+          <a href="#godzilla" class="col" data-work="godzilla">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/godzilla.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/godzilla.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/godzilla.jpg"
+                alt="Godzilla illustration."
+                width="474"
+                height="632"
+              />
+            </picture>
+          </a>
+
+          <a href="#the-new-yorker" class="col" data-work="the-new-yorker">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/the_new_yorker.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/the_new_yorker.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/the_new_yorker.jpg"
+                alt="NYC illustration."
+                width="486"
+                height="632"
+              />
+            </picture>
+          </a>
+
+          <a href="#new-york" class="col" data-work="new-york">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/new_york.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/new_york.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/new_york.jpg"
+                alt="NYC illustration."
+                width="456"
+                height="632"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 19 -->
+        <div class="row">
+          <a href="#space-odyssey" class="col" data-work="space-odyssey">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/space_odyssey.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/space_odyssey.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/space_odyssey.jpg"
+                alt="Space Odyssey poster."
+                width="474"
+                height="613"
+              />
+            </picture>
+          </a>
+
+          <a href="#sci-fi" class="col" data-work="sci-fi">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/sci_fi_main.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/sci_fi_main.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/sci_fi_main.jpg"
+                alt="Sci-fi character illustration."
+                width="486"
+                height="613"
+              />
+            </picture>
+          </a>
+
+          <a href="#star-wars" class="col" data-work="star-wars">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/star_wars.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/star_wars.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/star_wars.jpg"
+                alt="Star Wars poster."
+                width="456"
+                height="613"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 20 -->
+        <div class="row">
+          <a href="#romeo-and-juliet" class="col" data-work="romeo-and-juliet">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/romeo_and_juliet.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/romeo_and_juliet.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/romeo_and_juliet.jpg"
+                alt="Romeo and Juliet windmill illustration."
+                width="474"
+                height="648"
+              />
+            </picture>
+          </a>
+
+          <a href="#pulp-fiction" class="col" data-work="pulp-fiction">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/pulp_fiction.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/pulp_fiction.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/pulp_fiction.jpg"
+                alt="Pulp Fiction poster."
+                width="486"
+                height="648"
+              />
+            </picture>
+          </a>
+
+          <a href="#hugo" class="col" data-work="hugo">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/hugo.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/hugo.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/hugo.jpg"
+                alt="Hugo poster."
+                width="456"
+                height="648"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 21 -->
+        <div class="row">
+          <a href="#double-threat" class="col" data-work="double-threat">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/double_threat.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/double_threat.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/double_threat.jpg"
+                alt="Double Threat poster."
+                width="508"
+                height="676"
+              />
+            </picture>
+          </a>
+
+          <a href="#mingus" class="col" data-work="mingus">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/mingus.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/mingus.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/mingus.jpg"
+                alt="Charles Mingus illustration."
+                width="914"
+                height="676"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 22 -->
+        <div class="row">
+          <a href="#christmas-card" class="col" data-work="christmas-card">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/christmas_card.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/christmas_card.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/christmas_card.jpg"
+                alt="Christmas card."
+                width="711"
+                height="711"
+              />
+            </picture>
+          </a>
+
+          <a href="#more-paris-2" class="col" data-work="more-paris-2">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/more_paris_sketch_main_2.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/more_paris_sketch_main_2.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/more_paris_sketch_main_2.jpg"
+                alt="Paris illustration."
+                width="711"
+                height="711"
+              />
+            </picture>
+          </a>
+        </div>
+
+        <!-- row 23 -->
+        <div class="row">
+          <a href="#extreme-opposites-cover" class="col" data-work="extreme-opposites-cover">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/extreme_opposites_cover.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/extreme_opposites_cover.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/extreme_opposites_cover.jpg"
+                alt="Extreme Opposites book cover."
+                width="472"
+                height="472"
+              />
+            </picture>
+          </a>
+
+          <a href="#extreme-opposites-too-noisy" class="col" data-work="extreme-opposites-too-noisy">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/extreme_opposites_too_noisy.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/extreme_opposites_too_noisy.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/extreme_opposites_too_noisy.jpg"
+                alt="Extreme Opposites illustration."
+                width="472"
+                height="472"
+              />
+            </picture>
+          </a>
+
+          <a href="#extreme-opposites-too-quiet" class="col" data-work="extreme-opposites-too-quiet">
+            <picture>
+              <source
+                srcset="images/media-works/gallery/extreme_opposites_too_quiet.webp"
+                type="image/webp"
+              />
+              <source
+                srcset="images/media-works/gallery/extreme_opposites_too_quiet.jpg"
+                type="image/jpeg"
+              />
+              <img
+                loading="lazy"
+                src="images/media-works/gallery/extreme_opposites_too_quiet.jpg"
+                alt="Extreme Opposites illustration."
+                width="472"
+                height="472"
+              />
+            </picture>
+          </a>
+        </div>
+
+      </main>
 
     </div>
 
-
-    <script src="js/nav-general.js?v=1.0.0"></script>
-
-    <script src="js/works-content.js?v=1.0.0"></script>
+    <script src="js/preloader.js?v=3.0.0"></script>
+    <script src="js/nav-general.js?v=3.0.0"></script>
+    <script src="js/works-content.js?v=3.0.0"></script>
 
   </body>
 </html>
