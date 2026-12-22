@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
   xmlns:atom="http://www.w3.org/2005/Atom"
   xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -7,9 +8,54 @@
     <link>https://max-dalton.com/</link>
     <description>RSS feed containing the latest news from illustrator Max Dalton.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 27 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://max-dalton.com/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Jean-Michel Basquiat</title>
+      <link>https://max-dalton.com/news.html?name=jean-michel-basquiat</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=jean-michel-basquiat</guid>
+      <media:content url="https://max-dalton.com/images/media-news/jean-michel-basquiat-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=jean-michel-basquiat">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Helen Frankenthaler</title>
+      <link>https://max-dalton.com/news.html?name=helen-frankenthaler</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=helen-frankenthaler</guid>
+      <media:content url="https://max-dalton.com/images/media-news/helen-frankenthaler-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=helen-frankenthaler">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Any Doctor Who fans out there?</title>
+      <link>https://max-dalton.com/news.html?name=doctor-who</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=doctor-who</guid>
+      <media:content url="https://max-dalton.com/images/media-news/doctor-who-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=doctor-who">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Star Wars: The Bingo</title>
+      <link>https://max-dalton.com/news.html?name=star-wars-bingo</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=star-wars-bingo</guid>
+      <media:content url="https://max-dalton.com/images/media-news/star-wars-bingo-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=star-wars-bingo">More info</a></strong></div></content:encoded>
+    </item>
+
+    <item>
+      <title>Illustration for The New Yorker</title>
+      <link>https://max-dalton.com/news.html?name=newyorkermag-nov2026</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <guid>https://max-dalton.com/news.html?name=newyorkermag-nov2026</guid>
+      <media:content url="https://max-dalton.com/images/media-news/newyorkermag-nov2026-1.jpg" type="image/jpeg" medium="image"></media:content>
+      <content:encoded><div><strong><a href="https://max-dalton.com/news.html?name=newyorkermag-nov2026">More info</a></strong></div></content:encoded>
+    </item>
 
     <item>
       <title>Lichtenstein</title>

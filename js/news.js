@@ -1,6 +1,86 @@
 // Data
 const news = [
     {
+        name: "jean-michel-basquiat", // 90
+        date: "December 22, 2026",
+        dateTime: "2026-12-22",
+        hero: "jean-michel-basquiat-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Illustration of Jean-Michel Basquiat",
+        title: "Jean-Michel Basquiat",
+        content: "<p>Born on December 22, 1960 in Brooklyn, New York.</p>",
+        additionalImages: [
+          {
+              name: "jean-michel-basquiat-2" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "helen-frankenthaler", // 89
+        date: "December 12, 2026",
+        dateTime: "2026-12-12",
+        hero: "helen-frankenthaler-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of Helen Frankenthaler",
+        title: "Helen Frankenthaler",
+        content: "<p>Helen Frankenthaler (born December 12, 1928) was a pioneer in the soak-stain technique and color field painting.</p>" +
+        "<p>She was a major contributor to the American Abstract Expressionism movement.</p>" +
+        "<p>Here she is in her studio in the 1960's at 173 East 83rd Street, corner of Third Avenue, NYC.</p>",
+        additionalImages: [
+          {
+              name: "helen-frankenthaler-2" //.jpg || .webp
+          },
+          {
+              name: "helen-frankenthaler-3" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "doctor-who", // 88
+        date: "December 9, 2026",
+        dateTime: "2026-12-09",
+        hero: "doctor-who-1", //.jpg || .webp
+        width: 655,
+        height: 819,
+        alt: "Picture of Doctor Who TARDIS poster",
+        title: "Any Doctor Who fans out there?",
+        content: "<p>This is TARDIS, a poster inspired by the British TV show Doctor Who and Saul Bass's picture book Henri's Walk to Paris.</p>" +
+        "<p>Originally featured in my solo show A Match Made in Space, 2019, at <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a> in San Francisco.</p>",
+        additionalImages: [
+          {
+              name: "doctor-who-2" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "star-wars-bingo", // 87
+        date: "November 30, 2026",
+        dateTime: "2026-11-30",
+        hero: "star-wars-bingo-1", //.jpg || .webp
+        width: 655,
+        height: 611,
+        alt: "Picture of Star Wars: The Bingo",
+        title: "Star Wars: The Bingo",
+        content: "<p>Happy to present Star Wars: The Bingo, made in collaboration with the recently opened Lucas Museum of Narrative Art in Los Angeles, founded by George Lucas and Mellody Hobson with the mission of celebrating the power of visual storytelling.</p>" +
+        "<p>56 hand drawn characters from the Star Wars universe together for the first time in this bingo game!</p>" +
+        "<p>Published by <a target='_blank' rel='noreferrer' href='https://www.instagram.com/skittledogbooks/'>@skittledogbooks</a> and <a target='_blank' rel='noreferrer' href='https://www.instagram.com/thamesandhudsonusa/'>@thamesandhudsonusa</a></p>",
+        additionalImages: []
+    },
+    {
+        name: "newyorkermag-nov2026", // 86
+        date: "November 27, 2026",
+        dateTime: "2026-11-27",
+        hero: "newyorkermag-nov2026-1", //.jpg || .webp
+        width: 655,
+        height: 639,
+        alt: "Picture of Amy Poehler and Hugh Laurie for the show Dig",
+        title: "Illustration for The New Yorker",
+        content: "<p>My recent illustration for <a target='_blank' rel='noreferrer' href='https://www.instagram.com/newyorkermag/'>@newyorkermag</a> about the new show Dig, starring Amy Poehler and Hugh Laurie.</p>",
+        additionalImages: []
+    },
+    {
         name: "lichtenstein", // 85
         date: "October 27, 2026",
         dateTime: "2026-10-27",
@@ -2003,7 +2083,7 @@ const generateArticle = (article, index) => {
     return content;
 }
 
-// Hero image followed by the aditional images, as paths without extension
+// Hero image followed by the additional images, as paths without extension
 const getImages = (newsName) => {
     const selectedNews = news.find(item => item.name === newsName);
 
