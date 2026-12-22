@@ -10,6 +10,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon/android-chrome-192x192.png">
     <link rel="manifest" href="favicon/site.webmanifest">
     <link rel="mask-icon" href="favicon/safari-pinned-tab.svg" color="#5bbad5">
     <link rel="shortcut icon" href="favicon/favicon.ico">
@@ -17,10 +18,57 @@
     <meta name="msapplication-config" content="favicon/browserconfig.xml">
     <meta name="theme-color" content="#ffffff">
 
-    <meta name="description" content="Here are my details to get in touch.">
+    <meta name="description" content="Max Dalton's details to get in touch.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://max-dalton.com/contact.html">
+    <meta property="og:title" content="Max Dalton - Contact">
+    <meta property="og:description" content="Max Dalton's details to get in touch.">
+    <meta property="og:image" content="https://max-dalton.com/images/media-contact/max-dalton-contact.jpg">
+    <meta property="og:image:width" content="670">
+    <meta property="og:image:height" content="670">
+    <meta property="og:image:alt" content="Illustration of a man talking in a phone booth.">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "@id": "https://max-dalton.com/contact.html#webpage",
+      "url": "https://max-dalton.com/contact.html",
+      "name": "Max Dalton - Contact",
+      "description": "Max Dalton's details to get in touch.",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://max-dalton.com/images/media-contact/max-dalton-contact.jpg",
+        "width": 670,
+        "height": 670
+      },
+      "image": "https://max-dalton.com/images/media-contact/max-dalton-contact.jpg",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://max-dalton.com/",
+        "name": "Max Dalton - Illustration"
+      },
+      "about": {
+        "@type": "Person",
+        "name": "Max Dalton",
+        "jobTitle": "Illustrator",
+        "url": "https://max-dalton.com/"
+      }
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preload" href="./fonts/Oswald-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="./fonts/Oswald-Medium.ttf" as="font" type="font/ttf" crossorigin>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css?v=1.0.0">
+    <link rel="stylesheet" href="css/general-settings.css?v=3.0.0">
+    <link rel="stylesheet" href="css/preloader.css?v=3.0.0">
+    <link rel="stylesheet" href="css/navigation.css?v=3.0.0">
+    <link rel="stylesheet" href="css/styles-contact.css?v=3.0.0">
 
     <!-- Clarity -->
     <!-- <script type="text/javascript">
@@ -30,118 +78,74 @@
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "9pu050nfeg");
     </script> -->
-
   </head>
+
   <body>
+
+    <div class="pre-loader">
+      <div class="loader">
+        <svg viewBox="25 25 50 50">
+          <circle cx="50" cy="50" r="20"></circle>
+        </svg>
+      </div>
+    </div>
 
     <div class="container">
 
-        <nav class="mobile general">
+      <nav class="general">
 
-            <a href="/" class="name-container">
-                <h1>Max Dalton</h1>
-                <p>Illustration</p>
-            </a>
+        <a href="/" class="heading">
+          <h1>Max Dalton</h1>
+        </a>
 
-            <div class="">
-                <button aria-label="Open Menu" class="open" type="button" name="button">
-                    <img aria-hidden="true" src="icons/menu.svg" alt="Menu icon.">
-                </button>
+        <button aria-label="Open Menu" class="open" type="button" name="button">
+          <img aria-hidden="true" src="icons/menu.svg" alt="Menu icon.">
+        </button>
 
-                <button aria-label="Close Menu" class="close" type="button" name="button">
-                    <img aria-hidden="true" src="icons/close-outline.svg" alt="Menu icon.">
-                </button>
+        <button aria-label="Close Menu" class="close" type="button" name="button">
+          <img aria-hidden="true" src="icons/close.svg" alt="Menu icon.">
+        </button>
 
-                <ul class="menu-items">
-                    <li>
-                      <a href="about.html">About</a>
-                    </li>
-                    <li>
-                      <a href="work.html">Work</a>
-                    </li>
-                    <li>
-                      <a href="shop.html">Shop</a>
-                    </li>
-                    <li>
-                      <a href="news.html">Latest News</a>
-                    </li>
-                    <li>
-                      <a href="contact.html" style="font-family: 'Josefin Sans Bold', sans-serif; font-weight: 600;">Contact</a>
-                    </li>
-                </ul>
-            </div>
+        <ul class="menu-items">
+          <li>
+            <a href="about.html" data-title="About">About</a>
+          </li>
+          <li>
+            <a href="work.html" data-title="Work">Work</a>
+          </li>
+          <li>
+            <a href="shop.html" data-title="Shop">Shop</a>
+          </li>
+          <li>
+            <a href="news.html" data-title="Latest News">Latest News</a>
+          </li>
+          <li>
+            <a href="contact.html" data-title="Contact" style="font-family: 'Oswald Medium', sans-serif; font-weight: 500;">Contact</a>
+          </li>
+        </ul>
 
-        </nav>
+      </nav>
 
+      <main class="main main-contact">
 
-        <nav class="desktop general">
+        <div class="info-container">
 
-            <a href="/" class="name-container">
-                <h1>Max Dalton</h1>
-                <p>Illustration</p>
-            </a>
+          <h2>Contact</h2>
 
-            <ul class="menu-items">
-                <li>
-                  <a href="about.html">About</a>
-                </li>
-                <li>
-                  <a href="work.html">Work</a>
-                </li>
-                <li>
-                  <a href="shop.html">Shop</a>
-                </li>
-                <li>
-                  <a href="news.html">Latest News</a>
-                </li>
-                <li>
-                  <a href="contact.html" style="font-family: 'Josefin Sans Bold', sans-serif; font-weight: 600;">Contact</a>
-                </li>
-                </ul>
-        </nav>
+          <p class="text">For commissions, you can reach me at:</p>
 
-        <div class="pre-loader">
-          <div class="loader">
-            <svg viewBox="25 25 50 50">
-              <circle cx="50" cy="50" r="20"></circle>
-            </svg>
-          </div>
+          <a class="text boldify" href="mailto:maximdalton@gmail.com"  target="_blank" rel="noreferrer">maximdalton@gmail.com</a>
+
+          <p class="text">I'm also on <a class="boldify" href="https://www.instagram.com/maxdaltonillustration/" target="_blank" rel="noreferrer">Instagram</a> where I constantly publish my news.</p>
+
         </div>
 
-        <main class="main main-contact">
-
-            <div class="info-container">
-
-                <p class="title">Contact</p>
-
-                <p>For inquiries about posters and merchandise please contact Spoke Art Gallery:</p>
-
-                <a href="https://spoke-art.com/pages/visit-us" target="_blank" rel="noreferrer">Spoke Art’s site</a>
-
-                <p>For commissions, you can reach me at:</p>
-
-                <a href="mailto:maximdalton@gmail.com"  target="_blank"   rel="noreferrer">maximdalton@gmail.com</a>
-
-                <p>I'm also on <a href="https://www.instagram.com/maxdaltonillustration/" target="_blank" rel="noreferrer"><img src="images/logos/icon-instagram.jpg" alt="Instagram logo. Illustration.">Instagram</a> where I constantly publish my news.</p>
-
-            </div>
-
-            <div class="image-container">
-                <picture>
-                  <source srcset="images/contact.webp" type="image/webp">
-                  <source srcset="images/contact.jpg" type="image/jpeg">
-                  <img src="images/contact.jpg" alt="Phone booth illustration">
-                </picture>
-            </div>
-
-        </main>
+      </main>
 
     </div>
 
-
-    <script src="js/preloader.js?v=1.0.0"></script>
-
-    <script src="js/nav-general.js?v=1.0.0"></script>
+    <script src="js/preloader.js?v=3.0.0"></script>
+    <script src="js/nav-general.js?v=3.0.0"></script>
 
   </body>
 </html>

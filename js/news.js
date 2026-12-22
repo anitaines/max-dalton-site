@@ -1,6 +1,441 @@
 // Data
 const news = [
     {
+        name: "jean-michel-basquiat", // 90
+        date: "December 22, 2026",
+        dateTime: "2026-12-22",
+        hero: "jean-michel-basquiat-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Illustration of Jean-Michel Basquiat",
+        title: "Jean-Michel Basquiat",
+        content: "<p>Born on December 22, 1960 in Brooklyn, New York.</p>",
+        additionalImages: [
+          {
+              name: "jean-michel-basquiat-2" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "helen-frankenthaler", // 89
+        date: "December 12, 2026",
+        dateTime: "2026-12-12",
+        hero: "helen-frankenthaler-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of Helen Frankenthaler",
+        title: "Helen Frankenthaler",
+        content: "<p>Helen Frankenthaler (born December 12, 1928) was a pioneer in the soak-stain technique and color field painting.</p>" +
+        "<p>She was a major contributor to the American Abstract Expressionism movement.</p>" +
+        "<p>Here she is in her studio in the 1960's at 173 East 83rd Street, corner of Third Avenue, NYC.</p>",
+        additionalImages: [
+          {
+              name: "helen-frankenthaler-2" //.jpg || .webp
+          },
+          {
+              name: "helen-frankenthaler-3" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "doctor-who", // 88
+        date: "December 9, 2026",
+        dateTime: "2026-12-09",
+        hero: "doctor-who-1", //.jpg || .webp
+        width: 655,
+        height: 819,
+        alt: "Picture of Doctor Who TARDIS poster",
+        title: "Any Doctor Who fans out there?",
+        content: "<p>This is TARDIS, a poster inspired by the British TV show Doctor Who and Saul Bass's picture book Henri's Walk to Paris.</p>" +
+        "<p>Originally featured in my solo show A Match Made in Space, 2019, at <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a> in San Francisco.</p>",
+        additionalImages: [
+          {
+              name: "doctor-who-2" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "star-wars-bingo", // 87
+        date: "November 30, 2026",
+        dateTime: "2026-11-30",
+        hero: "star-wars-bingo-1", //.jpg || .webp
+        width: 655,
+        height: 611,
+        alt: "Picture of Star Wars: The Bingo",
+        title: "Star Wars: The Bingo",
+        content: "<p>Happy to present Star Wars: The Bingo, made in collaboration with the recently opened Lucas Museum of Narrative Art in Los Angeles, founded by George Lucas and Mellody Hobson with the mission of celebrating the power of visual storytelling.</p>" +
+        "<p>56 hand drawn characters from the Star Wars universe together for the first time in this bingo game!</p>" +
+        "<p>Published by <a target='_blank' rel='noreferrer' href='https://www.instagram.com/skittledogbooks/'>@skittledogbooks</a> and <a target='_blank' rel='noreferrer' href='https://www.instagram.com/thamesandhudsonusa/'>@thamesandhudsonusa</a></p>",
+        additionalImages: []
+    },
+    {
+        name: "newyorkermag-nov2026", // 86
+        date: "November 27, 2026",
+        dateTime: "2026-11-27",
+        hero: "newyorkermag-nov2026-1", //.jpg || .webp
+        width: 655,
+        height: 639,
+        alt: "Picture of Amy Poehler and Hugh Laurie for the show Dig",
+        title: "Illustration for The New Yorker",
+        content: "<p>My recent illustration for <a target='_blank' rel='noreferrer' href='https://www.instagram.com/newyorkermag/'>@newyorkermag</a> about the new show Dig, starring Amy Poehler and Hugh Laurie.</p>",
+        additionalImages: []
+    },
+    {
+        name: "lichtenstein", // 85
+        date: "October 27, 2026",
+        dateTime: "2026-10-27",
+        hero: "lichtenstein-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of Roy Lichtenstein in his studio",
+        title: "Lichtenstein",
+        content: "<p>Roy Lichtenstein. (October 27, 1923- September 29, 1997) Here in his studio at 190 Bowery, New York.</p>" +
+        "<p>This portrait is in my 2023 book Painters of the 20th Century Painting in their Studios. Published by <a target='_blank' rel='noreferrer' href='https://www.instagram.com/paragon_books/'>@paragon_books</a> Texts by Edel Cassidy.</p>",
+        additionalImages: []
+    },
+    {
+        name: "ed-emberley", // 84
+        date: "October 21, 2026",
+        dateTime: "2026-10-21",
+        hero: "ed-emberley-1", //.jpg || .webp
+        width: 655,
+        height: 524,
+        alt: "Picture of a step-by-step face drawing in the style of Ed Emberley",
+        title: "Happy 95th birthday, Ed Emberley!",
+        content: "<p>Happy 95th birthday, <a target='_blank' rel='noreferrer' href='https://www.instagram.com/edemberley/'>@edemberley</a>! Some of us started out with your books and went on to make a career out of it.</p>",
+        additionalImages: []
+    },
+    {
+        name: "portrait", // 83
+        date: "October 12, 2026",
+        dateTime: "2026-10-12",
+        hero: "portrait-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of a small portrait painting inspired in the old American West",
+        title: "Portrait",
+        content: "<p>Here's a small painting I made early this year. It's part of a series of portraits inspired in the old American West.</p>" +
+        "<p>Oil on wood. 7 x 9,5 cm (2.75 x 3.75 inches). The frame is handmade and it's vintage.</p>",
+        additionalImages: []
+    },
+    {
+        name: "mark-rothko", // 82
+        date: "September 25, 2026",
+        dateTime: "2026-09-25",
+        hero: "mark-rothko-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Illustration of Mark Rothko painting in his studio",
+        title: "Rothko",
+        content: "<p>Mark Rothko (September 25, 1903 - February 25, 1970) was a Latvian-born American abstract painter, best known for his rectangular regions of color, which he produced from 1949 to 1970. Here he is painting in his New York studio at 222 Bowery.</p>",
+        additionalImages: []
+    },
+    {
+        name: "coltrane-100th-birthday", // 81
+        date: "September 23, 2026",
+        dateTime: "2026-09-23",
+        hero: "coltrane-100th-birthday-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Illustration of John Coltrane",
+        title: "John Coltrane's 100th birthday",
+        content: "<p>Celebrating John Coltrane's 100th birthday (September 23, 1926 - July 17, 1967) American jazz saxophonist and composer.</p>",
+        additionalImages: []
+    },
+    {
+        name: "literary-detectives-murder-club", // 80
+        date: "August 28, 2026",
+        dateTime: "2026-08-28",
+        hero: "literary-detectives-murder-club-1", //.jpg || .webp
+        width: 655,
+        height: 819,
+        alt: "Picture of The Literary Detectives' Murder Club jigsaw puzzle",
+        title: "The Literary Detectives' Murder Club",
+        content: "<p>Introducing 'The Literary Detectives' Murder Club' - a 1000-piece jigsaw with a killer twist.</p>",
+        additionalImages: []
+    },
+    {
+        name: "yayoi-kusama", // 79
+        date: "August 27, 2026",
+        dateTime: "2026-08-27",
+        hero: "yayoi-kusama-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Illustration of Yayoi Kusama painting",
+        title: "Yayoi Kusama (1929-2026)",
+        content: "",
+        additionalImages: []
+    },
+    {
+        name: "international-dog-day", // 78
+        date: "August 27, 2026",
+        dateTime: "2026-08-27",
+        hero: "international-dog-day-1", //.jpg || .webp
+        width: 655,
+        height: 873,
+        alt: "Illustration of a dog on the Upper East Side in New York",
+        title: "Happy International Dog Day!",
+        content: "<p>Here's a picture of a dog I once saw on the Upper East Side in New York.</p>",
+        additionalImages: []
+    },
+    {
+        name: "schultute", // 77
+        date: "August 24, 2026",
+        dateTime: "2026-08-24",
+        hero: "schultute-1", //.jpg || .webp
+        width: 655,
+        height: 819,
+        alt: "Illustration of children carrying their Schultüten",
+        title: "Schultüte",
+        content: "<p>On their very first day of primary school, children in Germany often receive what's called a Schultüte. It's basically a colorful cardboard cone filled with cookies, candy, small toys and school supplies — presumably designed to convince kids that school is going to be fun and sweet.</p>" +
+        "<p>I received mine in 1981. It didn't seem to work.</p>",
+        additionalImages: [
+          {
+              name: "schultute-2" //.jpg || .webp
+          },
+          {
+              name: "schultute-3" //.jpg || .webp
+          },
+          {
+              name: "schultute-4" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "portlandia", // 76
+        date: "August 18, 2026",
+        dateTime: "2026-08-18",
+        hero: "portlandia-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of the Portlandia illustration",
+        title: "Portlandia",
+        content: "<p>An illustration I made once for <a target='_blank' rel='noreferrer' href='https://www.instagram.com/entertainmentweekly/'>@entertainmentweekly</a> of <a target='_blank' rel='noreferrer' href='https://www.instagram.com/sordociego/'>@sordociego</a> and <a target='_blank' rel='noreferrer' href='https://www.instagram.com/carrie_rachel/'>@carrie_rachel</a>.</p>",
+        additionalImages: []
+    },
+    {
+        name: "talking-heads", // 75
+        date: "August 15, 2026",
+        dateTime: "2026-08-15",
+        hero: "talking-heads-1", //.jpg || .webp
+        width: 655,
+        height: 819,
+        alt: "Picture of a literal drawing of Talking Heads",
+        title: "Talking Heads",
+        content: "<p>Same as it ever was. I once did this drawing for a friend who likes Talking Heads. Tried to be as literal as possible.</p>",
+        additionalImages: []
+    },
+    {
+        name: "old-work", // 74
+        date: "August 10, 2026",
+        dateTime: "2026-08-10",
+        hero: "old-work-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of postcards for CGV Cinemas South Korea",
+        title: "Old work",
+        content: "<p>In 2024 I made a series of postcards for CGV Cinemas South Korea, showing different movie genres: musical, crime, horror, adventure, sci-fi, historical, documentary, fantasy, drama and romance.</p>",
+        additionalImages: [
+          {
+              name: "old-work-2" //.jpg || .webp
+          },
+          {
+              name: "old-work-3" //.jpg || .webp
+          },
+          {
+              name: "old-work-4" //.jpg || .webp
+          },
+          {
+              name: "old-work-5" //.jpg || .webp
+          },
+          {
+              name: "old-work-6" //.jpg || .webp
+          },
+          {
+              name: "old-work-7" //.jpg || .webp
+          },
+          {
+              name: "old-work-8" //.jpg || .webp
+          },
+          {
+              name: "old-work-9" //.jpg || .webp
+          },
+          {
+              name: "old-work-10" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "international-cat-day", // 73
+        date: "August 8, 2026",
+        dateTime: "2026-08-08",
+        hero: "international-cat-day-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of a Dutch tile of a catfish",
+        title: "It's International Cat Day",
+        content: "<p>A few years ago I made a series of Dutch tiles for my home. This one is of a catfish.</p>",
+        additionalImages: []
+    },
+    {
+        name: "old-sketches-of-paris", // 72
+        date: "August 2, 2026",
+        dateTime: "2026-08-02",
+        hero: "old-sketches-of-paris-1", //.jpg || .webp
+        width: 655,
+        height: 870,
+        alt: "Picture of old sketches of Paris",
+        title: "Old sketches of Paris",
+        content: "",
+        additionalImages: [
+          {
+              name: "old-sketches-of-paris-2" //.jpg || .webp
+          },
+          {
+              name: "old-sketches-of-paris-3" //.jpg || .webp
+          },
+          {
+              name: "old-sketches-of-paris-4" //.jpg || .webp
+          },
+          {
+              name: "old-sketches-of-paris-5" //.jpg || .webp
+          },
+          {
+              name: "old-sketches-of-paris-6" //.jpg || .webp
+          },
+          {
+              name: "old-sketches-of-paris-7" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "wes-anderson-playing-cards", // 71
+        date: "July 18, 2026",
+        dateTime: "2026-07-18",
+        hero: "wes-anderson-playing-cards-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of Wes Anderson's Playing Cards",
+        title: "Wes Anderson's Playing Cards",
+        content: "<p>New Volume Three of Wes Anderson's Playing Cards is available now  <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a> featuring Isle of Dogs (2018), The French Dispatch (2021), Asteroid City (2023), and The Phoenician Scheme (2025)</p>" +
+        "<p>There's also an updated reedition of Volumes One and Two!</p>",
+        additionalImages: [
+          {
+              name: "wes-anderson-playing-cards-2" //.jpg || .webp
+          },
+          {
+              name: "wes-anderson-playing-cards-3" //.jpg || .webp
+          },
+          {
+              name: "wes-anderson-playing-cards-4" //.jpg || .webp
+          },
+          {
+              name: "wes-anderson-playing-cards-5" //.jpg || .webp
+          },
+          {
+              name: "wes-anderson-playing-cards-6" //.jpg || .webp
+          },
+          {
+              name: "wes-anderson-playing-cards-7" //.jpg || .webp
+          },
+          {
+              name: "wes-anderson-playing-cards-8" //.jpg || .webp
+          },
+          {
+              name: "wes-anderson-playing-cards-9" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "emily-dickinson-journal", // 70
+        date: "July 1, 2026",
+        dateTime: "2026-07-01",
+        hero: "emily-dickinson-journal-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of Emily Dickinson's journal",
+        title: "Poetry of Flowers: An Emily Dickinson Journal",
+        content: "<p>Last but not least - Poetry of Flowers: An Emily Dickinson Journal</p>" +
+        "<p>This 240-page, lightly guided journal is beautifully designed and inspired by Emily Dickinson's deep connection to nature, including her beloved garden and conservatory.</p>" +
+        "<p>Featuring delicate botanical illustrations and thoughtfully chosen quotes, this journal invites personal reflection and creative expression, providing the perfect space to capture thoughts and inspiration, just as Emily did amidst the beauty of her natural surroundings.</p>" +
+        "<p>Designed by Stacy Forte, published by Hachette Book Group, illustrations by Max Dalton.</p>" +
+        "<p>Coming July 14, 2026</p>",
+        additionalImages: [
+          {
+              name: "emily-dickinson-journal-2" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-journal-3" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-journal-4" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-journal-5" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "emily-dickinson-stationery-set", // 69
+        date: "July 1, 2026",
+        dateTime: "2026-07-01",
+        hero: "emily-dickinson-stationery-set-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of Emily Dickinson's stationery set",
+        title: "An Emily Dickinson Stationery Set",
+        content: "<p>From the same series - Tell It Slant: An Emily Dickinson Stationery Set</p>" +
+        "<p>Housed in a keepsake box, the set includes eight blank writing sheets and coordinating envelopes, each printed with a reproduction of Emily Dickinson's distinctive handwriting. The set evokes the intimate world in which Dickinson worked, offering a simple but meaningful space for reflection, correspondence, or creative thought. Whether used as personal stationery or given as a thoughtful gift, this set offers a tactile connection to the enduring presence of Emily's voice and vision.</p>" +
+        "<p>Designed by Stacy Forte, published by Hachette Book Group, illustrations by Max Dalton.</p>" +
+        "<p>Coming July 14, 2026</p>",
+        additionalImages: [
+          {
+              name: "emily-dickinson-stationery-set-2" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-stationery-set-3" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-stationery-set-4" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-stationery-set-5" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-stationery-set-6" //.jpg || .webp
+          }
+        ]
+    },
+    {
+        name: "emily-dickinson-library-kit", // 68
+        date: "July 1, 2026",
+        dateTime: "2026-07-01",
+        hero: "emily-dickinson-library-kit-1", //.jpg || .webp
+        width: 655,
+        height: 655,
+        alt: "Picture of Emily Dickinson's library kit",
+        title: "Happy to share this! — From the Desk of Emily Dickinson: A Library Kit",
+        content: "<p>Happy to share this! — From the Desk of Emily Dickinson: A Library Kit</p>" +
+        "<p>Created with the Emily Dickinson Museum, this kit brings the poet's world to your desk: a miniature diorama inspired by her Amherst bedroom, blank booklets for your own words, and prompt cards inspired by her themes of nature, grief, joy, and inner life.</p>" +
+        "<p>Designed by Stacy Forte, published by Hachette Book Group, Illustrations by Max Dalton.</p>" +
+        "<p>Coming July 14, 2026</p>" +
+        "<p>Preorder now — link here!</p>",
+        additionalImages: [
+          {
+              name: "emily-dickinson-library-kit-2" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-library-kit-3" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-library-kit-4" //.jpg || .webp
+          },
+          {
+              name: "emily-dickinson-library-kit-5" //.jpg || .webp
+          }
+        ]
+    },
+    {
         name: "the-phoenician-scheme", // 67
         date: "May 23, 2026",
         dateTime: "2026-05-23",
@@ -12,7 +447,7 @@ const news = [
         content: "<p style='text-transform: uppercase;'>The Wes Anderson Collection: The Phoenician Scheme</p>" +
         "<p>Publication date: November 10, 2026</p>" +
         "<p>By <a target='_blank' rel='noreferrer' href='https://www.instagram.com/abramsbooks/'>@abramsbooks</a></p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "happy-friday", // 66
@@ -24,7 +459,7 @@ const news = [
         alt: "Illustration",
         title: "Happy Friday",
         content: "<p>Another found drawing on a sketchbook. Seems like I often draw people behind counters, but I don't know why...</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "untitled", // 65
@@ -36,7 +471,7 @@ const news = [
         alt: "Untitled illustrations",
         title: "",
         content: "",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "untitled-2" //.jpg || .webp
             },
@@ -58,7 +493,7 @@ const news = [
         alt: "Illustration",
         title: "Have a nice week",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "hugo", // 63
@@ -70,7 +505,7 @@ const news = [
         alt: "Illustration of Hugo (2023)",
         title: "Hugo",
         content: "<p>Hugo (2023) Ink on paper. Unpublished.</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "hemingway-paris-d", // 62
@@ -82,7 +517,7 @@ const news = [
         alt: "Images related Hemingway's Paris puzzle",
         title: "Hemingway's Paris IV",
         content: "<p>Around 1906 Picasso painted Gertrude Stein's portrait at her apartment in París.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "hemingway-paris-d-2" //.jpg || .webp
             },
@@ -104,7 +539,7 @@ const news = [
         alt: "Images related Hemingway's Paris puzzle",
         title: "Hemingway's Paris III",
         content: "<p>Inspiration.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "hemingway-paris-c-2" //.jpg || .webp
             }
@@ -120,7 +555,7 @@ const news = [
         alt: "Illustrations of Hemingway's Paris puzzle",
         title: "Hemingway's Paris II",
         content: "<p>1924- René Clair, Francis Picabia, Erik Satie, Marcel Duchamp and Man Ray film scenes of the Dadaist film Entr'acte at the rooftop of the Théâthre des Champs-Élysées in Paris.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "hemingway-paris-b-2" //.jpg || .webp
             }
@@ -136,7 +571,7 @@ const news = [
         alt: "Illustrations Le Fabuleux Destin d'Amélie Poulain",
         title: "Le Fabuleux Destin d'Amélie Poulain",
         content: "<p>25 years ago Amélie opened in theaters and 9 years ago I made this poster.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "amelie-2" //.jpg || .webp
             },
@@ -172,9 +607,9 @@ const news = [
         "<li>Gertrude Stein and Alice B. Toklas in their apartment at 27 Rue Fleurus</li>" +
         "<li>Isadora Duncan and her deadly long scarf writing a letter at Dingo American Bar</li>" +
         "<li>A usual party at Cole Porter's mansion</li>" +
-        "<li>A surrealist meeting at the Café des Deux Magots</pli" +
+        "<li>A surrealist meeting at the Café des Deux Magots</li>" +
         "<li>Josephine Baker dancing at the Theatre des Champs-Elysées</li></ul>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "hemingway-paris-2" //.jpg || .webp
             },
@@ -211,7 +646,7 @@ const news = [
         alt: "Illustration of 111 Archer Avenue.",
         title: "Anniversary Edition of 111 Archer Avenue",
         content: "<p>Online release today! Spoke Art Gallery's Anniversary Edition of 111 Archer Avenue will be available today, Friday, October 24th at 10 am  Pacific/ 1 pm Eastern exclusively <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a></p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "the-vvitch", // 57
@@ -227,7 +662,7 @@ const news = [
         "<p>Directed by Robert Eggers and starring a very young <a target='_blank' rel='noreferrer' href='https://www.instagram.com/anyataylorjoy/'>@anyataylorjoy</a> (what a debut!), the film is packed with historical texture. Eggers did some serious research into the period, and I'm pretty sure one of his references was The History of Witches and Wizards (published in 1720), which collects many of the “testimonies” and imagery echoed throughout the film. You can actually browse the book on the Wellcome Collection website—it's a fascinating read.</p>" +
         "<p>For this print, I drew heavily from the engravings of that era—especially from that book. I chose to carve each illustration into wood by hand because I wanted to capture the spirit and authenticity of the original imagery. There's something about the physicality and texture of woodcut printing that felt right for this subject matter. After printing them one by one, I scanned and composed the elements into this commemorative poster to celebrate the film's 10th anniversary.</p>" +
         "<p>The print will debut at SpokeArt's booth at San Diego Comic Con, opening July 24. If you're going, come by and check it out! <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a> Booth 4900</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "the-vvitch-2" //.jpg || .webp
             },
@@ -261,7 +696,7 @@ const news = [
         "<p>My illustration depicts his departure from his home state of Minnesota on one side and New York's MacDougal Street in the 1960s on the other.</p>" +
         "<p>The print is sold out but I thought it would be fun to share this old image again after watching the latest movie, A Complete Unknown, which, I have to say, isn't half bad. I hope it helps more people discover Dylan's music and his genius poetry—if that still means anything these days.</p>" +
         "<p>I've also added a few references explaining who's who.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "no-direction-home-2" //.jpg || .webp
             },
@@ -289,7 +724,7 @@ const news = [
         "<p>Written by Matt Zoller Seitz with an introduction by the late David Bordwell. Contains tons of backstage photos and interviews to Wes Anderson, Jason Schwartzman and the Junior Stargazers. Published by Abrams Books.</p>" +
         "<p>Some of my drawings here.</p>" +
         "<p>Available to preorder.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "asteroid-city-2" //.jpg || .webp
             },
@@ -337,7 +772,7 @@ const news = [
         "<p>On View: January 11th to 25th at Minnesota Street Projects, 1275 Minnesota Street San Francisco, CA</p>" +
         "<p>Tuesday - Saturday from 10 to 6</p>" +
         "<p>To request the early preview or inquire about my piece DM <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a> or email SF@spoke-art.com</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "sfabf24", // 53
@@ -350,7 +785,7 @@ const news = [
         title: "SFABF24",
         content: "<p>Attention people who like books and 20th century painting and also happen to be in San Francisco this weekend! Our book <i>Painters of the 20th Century Painting in their Studios</i> will be at the San Francisco Art Book Fair ready for you to pick up. Visit Paragon Books at Booth E1 <a target='_blank' rel='noreferrer' href='https://www.instagram.com/sfartbookfair/'>@sfartbookfair</a>.</p>" +
         "<p>Opens today!</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "seventeen", // 52
@@ -362,7 +797,7 @@ const news = [
         alt: "Seventeen's latest album illustration.",
         title: "Seventeen",
         content: "<p>Not so long ago I made the art for K-pop group Seventeen's latest album. It's an opening box with a lot of stuff inside, very fun to make. Big thanks to Pledis Entertainment and to the band, that also sent me an autographed copy. Looks fabulous!</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "seventeen-2" //.jpg || .webp
             },
@@ -381,7 +816,7 @@ const news = [
         alt: "Illustrations for Craft Boss.",
         title: "Craft Boss",
         content: "<p>Happy to see my work for Craft Boss in the streets and stations of Tokyo.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "craft-boss-2" //.jpg || .webp
             },
@@ -410,7 +845,7 @@ const news = [
         "<p>Thank you to <a target='_blank' rel='noreferrer' href='https://www.instagram.com/myartmuseum_official/'>@myartmuseum_official</a>, <a target='_blank' rel='noreferrer' href='https://www.instagram.com/63culture/'>@63culture</a> and <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a> for curating, displaying and taking care of the logistics of this oversized exhibition.</p>" +
         "<p>And thank you especially to all of you visitors, for all your good comments and all the love.</p>" +
         "<p>Goodbye!</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "studio", // 49
@@ -424,7 +859,7 @@ const news = [
         content: "<p>This is a picture from the introduction of my last book <i>Painters of the 20th Century Painting in their Studios</i>.</p> " +
         "<p>That's my former studio in Berlin filled with all my stuff.</p>" +
         "<p>And that's my lazy dog on the floor. Her name is Fanny and she's always next to me. And by the window is my damaged cat named Marta. She's never with me but I still wanted to draw her so she doesn't get jealous and seek for revenge (that's what cats do).</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "matisse", // 48
@@ -438,7 +873,7 @@ const news = [
         content: "<p>Henri Matisse was born the last day of 1869. At the age of seventy-two, he became reliant on a wheelchair and since then he often worked from his bed, making drawings and collages. He used a two-metre-long bamboo cane tipped with charcoal to make sketches for the decoration of the Chapelle du Rosaire de Vence on the walls of his room.</p> " +
         "<p>This and more studio portraits are part of my new book <i>Painters of the 20th Century Painting in their Studios</i>. Written by Edel Cassidy and published by Paragon Books.</p>" +
         "<p>Available now at <a target='_blank' rel='noreferrer' href='https://www.instagram.com/paragon_books/'>@paragon_books</a> and the major book stores. If you're in Europe you can order it from <a target='_blank' rel='noreferrer' href='https://www.instagram.com/anthologymagazine/'>@anthologymagazine</a>.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "matisse-2" //.jpg || .webp
             },
@@ -458,7 +893,7 @@ const news = [
         title: "Happy Holidays",
         content: "<p>A few years back I've made this drawing of Santa having a tea break for a cover of The New Yorker. Unfortunately it wasn't accepted but I still think it's a nice illustration, so I picked it up from the bin and here I share it with you today.</p>" +
         "<p>Happy Holidays to all of you! &#127876;</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "kandinsky", // 46
@@ -472,7 +907,7 @@ const news = [
         content: "<p>Wassily Kandinsky was born this day in 1866 in Moscow. He moved to Paris when the Nazis closed the Bauhaus to finally establish his studio in Neuilly-sur-Seine.</p> " +
         "<p>This and more studio portraits are part of my new book <i>Painters of the 20th Century Painting in their Studios</i>. Written by Edel Cassidy and published by Paragon Books.</p>" +
         "<p>Available now at <a target='_blank' rel='noreferrer' href='https://www.instagram.com/paragon_books/'>@paragon_books</a> and the major book stores. If you're in Europe you can order it from <a target='_blank' rel='noreferrer' href='https://www.instagram.com/anthologymagazine/'>@anthologymagazine</a>.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "kandinsky-2" //.jpg || .webp
             },
@@ -497,7 +932,7 @@ const news = [
         "<p>This studio and many more are illustrated in my new book 'Painters of the 20th Century Painting in their Studios', with texts by Edel Cassidy, published by <a target='_blank' rel='noreferrer' href='https://www.instagram.com/paragon_books/'>@paragon_books</a>.</p>" +
         "<p>It's available now in all the major book stores. If you purchase it directly from Paragon, you'll get a small print as an extra.</p>" +
         "<p>If you're in Europe and worry about the shipping costs from the US, you can get it at <a target='_blank' rel='noreferrer' href='https://www.instagram.com/anthologymagazine/'>@anthologymagazine</a>, which is located in Ireland. Do those come also with a print? Yes, they do!</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "freud-2" //.jpg || .webp
             }
@@ -516,7 +951,7 @@ const news = [
         "<p>This studio and many more are portrayed in my book 'Painters of the 20th Century Painting in their Studios'. Written by Edel Cassidy (excerpt from the book copied here) and published by <a target='_blank' rel='noreferrer' href='https://www.instagram.com/paragon_books/'>@paragon_books</a>.</p>" +
         "<p>The design is from Ros Woddham <a target='_blank' rel='noreferrer' href='https://www.instagram.com/roswoodham/'>@roswoodham</a>.</p>" +
         "<p>Available now!</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "monet", // 43
@@ -531,7 +966,7 @@ const news = [
         "<p>This open-air studio is portrayed in my new book <i>Painters of the 20th Century Painting in their Studios</i> along with other 29 major artists of the past century. All the stories, such as the excerpt copied above, are beautifully written by Edel Cassidy <a target='_blank' rel='noreferrer' href='https://www.instagram.com/anthologymagazine/'>@anthologymagazine</a>.</p>" +
         "<p>The book is available now at <a target='_blank' rel='noreferrer' href='https://www.instagram.com/paragon_books/'>@paragon_books</a> books and many of your favourite book sellers.</p>" +
         "<p>Oh, you want this image as a puzzle? You got it! <a target='_blank' rel='noreferrer' href='https://www.instagram.com/everybodylovesrecess/'>@everybodylovesrecess</a>.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "monet-2" //.jpg || .webp
             }
@@ -547,7 +982,7 @@ const news = [
         alt: "Illustration of child carrying a pile of baguettes",
         title: "More Paris Sketches",
         content: "",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "more-paris-sketches-2" //.jpg || .webp
             },
@@ -590,7 +1025,7 @@ const news = [
         "<p>Each order from paragon-books.com will include your choice of an open edition, 9\" x 9\" print of Frida Kahlo or Andy Warhol in their studios.</p>" +
         "<p>Order now " +
         "<a target='_blank' rel='noreferrer' href='https://www.instagram.com/paragon_books/'>@paragon_books</a>.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "painters-book-a-2" //.jpg || .webp
             },
@@ -612,7 +1047,7 @@ const news = [
         alt: "Illustration of painter.",
         title: "Paris #7",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "paris-6", // 39
@@ -624,7 +1059,7 @@ const news = [
         alt: "Illustration of two persons sitting and having coffee.",
         title: "Paris #6",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "paris-5", // 38
@@ -636,7 +1071,7 @@ const news = [
         alt: "Illustration of Gyro's store.",
         title: "Paris #5",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "paris-4", // 38
@@ -648,7 +1083,7 @@ const news = [
         alt: "Self portrait illustration carrying a big canvas in the street.",
         title: "Paris #4",
         content: "<p>This one is actually a self portrait. I once carried a 2x2 meter canvas from Sennelier at Quai Voltaire to my studio at Le Marais. That's almost 30 blocks! And the wind by the Seine wasn't on my side either so it was no picnic. It was worth the experience, though. Would I do it again? Probably.</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "paris-3", // 37
@@ -660,7 +1095,7 @@ const news = [
         alt: "Illustration of man walking with a baguette.",
         title: "Paris #3",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "paris-2", // 36
@@ -672,7 +1107,7 @@ const news = [
         alt: "Illustration of a woman pushing a Crepes' cart.",
         title: "Paris #2",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "paris-1", // 35
@@ -684,7 +1119,7 @@ const news = [
         alt: "Illustration of a parisian front store.",
         title: "Paris #1",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "wake-the-dead", // 34
@@ -698,7 +1133,7 @@ const news = [
         content: "<p>Today is the day when the dead rise for one wild carnival. They might ring your bell asking for candy. You better do as they say. Happy Halloween!</p>" +
         "<p>*This fake victorian toy, I made it to celebrate my favourite time of the year. #halloween</p>" +
         "<p>Not for sale this one. It's just a prototype. Should I produce it in a large number?</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "wake-the-dead-2" //.jpg || .webp
             },
@@ -722,7 +1157,7 @@ const news = [
         content: "<p>A few months ago I've made this cover for a book by Maurice Carr, published by the Yiddish Book Center.</p>" +
         "<p>Maurice Carr, nephew of writers Israel Joshua and Nobel Prize winner Isaac Bashevis Singer, tells the story of his mother Esther Singer Kreitman, who was also an important writer living in the shadow of her two famous brothers and their exile to London at the outbreak of WWI. It's a good book, I've enjoyed it.</p>" +
         "<p>Alas, the publishers decided last minute to go with a photo for the cover. I still think this is a good illustration, so here I am showing it to you before it gets forgotten.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "the-family-singer-2" //.jpg || .webp
             },
@@ -747,7 +1182,7 @@ const news = [
         alt: "Picture of my dog in the studio.",
         title: "Dog in studio",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "squid-game", // 31
@@ -760,7 +1195,7 @@ const news = [
         title: "Squid Game",
         content: "<p>Remember The Squid Game? I've made this drawing exclusively for the second episode of my current show Moments in Film 63, based on M.C. Escher's Relativity. The original is in charcoal and there's also a coloured version. You can see them both " +
         "<a target='_blank' rel='noreferrer' href='https://www.instagram.com/63culture/'>@63culture</a>.</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     // 30
     {
@@ -784,7 +1219,7 @@ const news = [
         "for letting me participate on this very fun and ambitious rebrand.</p>" +
         "<p>Full case study on " +
         "<a target='_blank' rel='noreferrer' href='https://truffl.com/work/fair-and-square'>Truffl.com</a>.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "fair-and-square-2" //.jpg || .webp
             },
@@ -812,7 +1247,7 @@ const news = [
         "<a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a> " +
         "online store Thursday, March 30th at 10am PT.</p> " +
         "<p>WonderCon is at the Anaheim Convention Center and Spoke Art Gallery is at Booth 1109.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "addams-2" //.jpg || .webp
             },
@@ -856,7 +1291,7 @@ const news = [
         "shop.</p> " +
         "<p>High quality puzzle pieces come packaged in a sturdy and easy-to-wrap box, excellent for gifting, reuse, and storage.</p> " +
         "<p style='text-align: center;'><a target='_blank' rel='noreferrer' href='https://everybodylovesrecess.com'>everybodylovesrecess.com</a></p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "kmm-puzzles-2" //.jpg || .webp
             },
@@ -893,7 +1328,7 @@ const news = [
         alt: "A man and his cute dog in the snow.",
         title: "Happy winter! Happy Holidays!",
         content: "",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "golf-journal", // 25
@@ -908,7 +1343,7 @@ const news = [
         "<a target='_blank' rel='noreferrer' href='https://www.instagram.com/usga/'>@usga</a> " +
         "Golf Journal.</p> " +
         "<p>Out now!</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "golf-journal-02", //.jpg || .webp
             },
@@ -953,7 +1388,7 @@ const news = [
         "and " +
         "<a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a>" +
         "</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "interview-by-ringier", // 23
@@ -969,7 +1404,7 @@ const news = [
         "new issue.</p> " +
         "<p>Frank A. Meyer interviews Germany's Finance Minister Christian Lindner.</p> " +
         "<p>Out now!</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "mingus", // 22
@@ -981,7 +1416,7 @@ const news = [
         alt: "Illustration of Charles Mingus walking by the Berliner Philharmonie.",
         title: "Charles Mingus' 100th birthday",
         content: "<p>To celebrate genius jazz musician Charles Mingus' 100th birthday I portrayed him walking in front of the Berliner Philharmonie, a very nice and strange building constructed over the years 1960-1963.</p> <p>I passed it a few days ago and thought that it looked like a giant crown.</p> <p>As it happens, Mingus played here in the 70s.</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "gulaschpeter", // 21
@@ -993,7 +1428,7 @@ const news = [
         alt: "Illustration of Max eating Gulasch at a nice restaurant.",
         title: "Der Gulaschpeter",
         content: "<p>I went to have lunch at an Austrian restaurant. The gulasch that I ordered was very good and made me think a lot of my grandmother.</p> <p>She was Austrian and used to make an excellent gulasch. It was one of my regular meals when I was little.</p> <p>She also introduced me to Der Struwwelpeter, a picture book that, despite of its terrible stories, I'm to this day very fond of.</p> <p>After lunch, I went for a walk.</p> <p>Right on the corner of the restaurant there was this antiquarian bookshop with sidewalk sales tables. And there it was, a 1950's edition of Der Struwwelpeter.</p> <p>And so I got my first vintage picture book in Berlin.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "gulaschpeter-2", //.jpg || .webp
             },
@@ -1021,7 +1456,7 @@ const news = [
         alt: "Illustration of Max walking in a graveyard on a snowy day.",
         title: "Ending and beginning",
         content: "<p>Here's a little story about ending and beginning:</p> <p>After some time on leave for a stressful move from Buenos Aires to Berlin I'm finally settled in and getting ready to start working again.</p> <p>I went for a few art supplies (including this very sketchbook) in the afternoon. On my way back from the store I walked through a graveyard. There, as if the place wasn't cold enough, it started to snow.</p> <p>I saw the grave of a family whose name used to be “Ende”, which means “End” in German.</p> <p>That's an appropriate name to have written on a tomb, I thought.</p> <p>Then, I started this sketchbook.</p> <p style='text-align:center;'>The End</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "friedhof-2", //.jpg || .webp
             },
@@ -1043,7 +1478,7 @@ const news = [
         alt: "Illustration and a few previous ideas of The Small Stuff's book cover.",
         title: "The Small Stuff is finally out!",
         content: "<p>A few months ago <a target='_blank' rel='noreferrer' href='https://www.instagram.com/paulyd71/'>@paulyd71</a> gave me the opportunity to design the cover of his new novel.</p> <p>Here's the final illustration and a few previous ideas.</p> <p>The Small Stuff is finally out! Get it at your local bookstore or the major online stores.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "pd2", //.jpg || .webp
             },
@@ -1065,7 +1500,7 @@ const news = [
         alt: "Illustration of Parasite's home.",
         title: "Parasite poster",
         content: "<p>My Parasite poster is now available <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a>.</p> <p>Hand numbered 1-100.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "p2", //.jpg || .webp
             },
@@ -1102,7 +1537,7 @@ const news = [
         alt: "Illustrations of several cards found in the street.",
         title: "Cards found in the street",
         content: "<p>Since many years now, I've been finding playing cards in the street and other public spaces.</p> <p>I've found cards all around the world: New York City, USA; Paris, France; Buenos Aires, Argentina; London, UK; Marrakesh, Morocco...</p> <p>What does this mean?</p> <p>Who's throwing away single cards?</p>  <p>Will I ever be able to collect the 52 cards of a deck?</p> <p>Quite a mystery.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "cards-2", //.jpg || .webp
             },
@@ -1136,7 +1571,7 @@ const news = [
         alt: "Illustrations for Tricycle magazine's cover.",
         title: "Tricycle magazine",
         content: "<p>My illustration for the Spring issue cover of Buddhist magazine Tricycle. <a target='_blank' rel='noreferrer' href='https://www.instagram.com/tricyclemag/'>@tricyclemag</a></p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "tricycle_IG2", //.jpg || .webp
             },
@@ -1164,7 +1599,7 @@ const news = [
         alt: "Illustration of my piano.",
         title: "My turn of the 20th century Art Nouveau piano",
         content: "<p>This piano was built in Barcelona by the factory Ortiz & Cussó. It has a beautiful sound but what I like the most is its fine woodwork.</p> <p>The figures that are formed on its walnut root surface look like faces of people burning in Hell. I always feel being watched when I play it.</p> <p>Chopin once abandoned a concert in England because he had been terrified to see <q>cursed creatures</q> on the surface of his piano.</p> <p>I wonder if that piano was also made of walnut root. Or perhaps it was just the opium kicking in.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "piano-2", //.jpg || .webp
             },
@@ -1186,7 +1621,7 @@ const news = [
         alt: "Poster illustrated about Jeff Goodman dancing.",
         title: "Jeff Goodman is a Double Threat",
         content: "<p>He can act and he can sing. Dancing is not his thing, though, or so he says.</p> <p>He'll be doing a concert on February 18 and 100% of the ticket sales will support <a target='_blank' rel='noreferrer' href='https://www.instagram.com/childsplayaz/'>@childsplayaz</a>.</p> <p>VIP tickets include an after-party wine reception and a printed poster I've designed for this occasion.</p> <p>For more info, please visit <a target='_blank' rel='noreferrer' href='https://www.instagram.com/jeffsagoodman/'>@jeffsagoodman</a>'s website <a target='_blank' rel='noreferrer' href='https://www.jeffsagoodman.com/doublethreat'>jeffsagoodman.com/doublethreat</a>.</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "album", // 13
@@ -1198,7 +1633,7 @@ const news = [
         alt: "Illustration of my grandfather's photo album.",
         title: "Beikichi's Photo Album",
         content: "<p>My grandfather was born on a small island east of Okinawa named Tsuken. The island is also known as “Carrot Island” because of its production of carrots.</p> <p>His family were carrot farmers too and since the economy wasn't well, they sold their pig to help him buy his ticket to South America, so he could find an opportunity in a new land.</p> <p>When he left the island in 1931 he took with him a few things, among them a photo album full of pictures of his family.</p> <p>47 years later he returned to the island to see his family again for the first time, carrying the same photo album filled with pictures of his own wife and children.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "album-2", //.jpg || .webp
             },
@@ -1229,7 +1664,7 @@ const news = [
         alt: "Illustration of my grandfather's medals.",
         title: "Bernard Strasser's WWI medals",
         content: "<p>My great grandfather fought in World War I for the Austro-Hungarian Empire.</p> <p>For that, he received two medals: The Honour Cross of the World War 1914/1918 for front-line veterans and the Medal for Bravery (Der Tapferkeit), which has the portrait of Emperor Franz Josef on the obverse.</p> <p>I don't know exactly what he did in the war -except that he was in the K.U.K. Infantry Regiment- or why did he received these medals. Maybe he killed a lot of Russian (or French, or British) soldiers, or maybe he just stayed in the trench avoiding to get killed.</p> <p>Maybe they gave him the medals because he worked in the kitchen and knew how to make a killer Apfelstrudel. I choose to believe the latter.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "bernard-strasser-2", //.jpg || .webp
             },
@@ -1254,7 +1689,7 @@ const news = [
         alt: "Illustration of my Irish Bodhran.",
         title: "My Irish Bodhran",
         content: "<p>About twenty years ago, when I was visiting Ireland for the first time, I took a bus tour to the Cliffs of Moher. It was such beautiful place that I wandered along the cliffs for over two hours, went to an abandoned tower, took a few pictures and had a good time.</p> <p>When I returned to the parking lot, the bus had left. So I decided to hitchhike my way back to Dublin.</p> <p>A truck driver offered to take me to a small town not too far away named Doolin, where I could wait for another bus. And so I did.</p> <p>It was late in the afternoon and I had to wait for two more hours for the bus, so in my way to the pub I stumbled across an old and tiny music store.</p> <p>There was this drum in the window that was calling me, even though I had no idea how to play it. “A couple of Guinness pints and you'll be on your way”, said the woman in the store.</p> <p>Once in the pub, the locals were very kind and taught me a little how to play.</p> <p>And of course, I missed the bus again.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "bodhran-2", //.jpg || .webp
             },
@@ -1288,7 +1723,7 @@ const news = [
         alt: "Illustration of my grandmother's travel trunk.",
         title: "My grandmother's travel trunk",
         content: "<p>My grandmother left Vienna right before the Nazi occupation.</p> <p>Everything she could carry with her, fitted in a travel trunk.</p> <p>It has been with me since I was born.</p> <p>I used it as a coffin when I was a child pretending to be a vampire.</p> <p>It became my wardrobe in my twenties, when I was single and trying to make it as an artist.</p> <p>Lately, I've been using it to store art supplies in my studio.</p> <p>I wish I could use it as my luggage for flying, but I'm not so sure if the transportation security would accept it.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "grandmothers-trunk-2", //.jpg || .webp
             },
@@ -1316,7 +1751,7 @@ const news = [
         alt: "Photo of me in front of the blackboard in my studio in Buenos Aires.",
         title: "Happy New Year!",
         content: "<p>Happy New Year! Hope you had a good start of 2022 as I did.</p> <p>I have a few resolutions for this year. One of them will be to keep an illustrated compendium of my favourite objects. I feel the need to do it and, if you're interested to know, here's why:</p> <p>In a few weeks I'll be moving back to Europe after many years living in Buenos Aires. I'm very excited about that idea but one of the problems that I find (moving your home to another continent isn't easy) is to figure out what am I going to do with all of my stuff.</p> <p>I admit that I have a great deal of attachment to objects. Especially old ones. They're amulets to me. Their presence have a power on my state of mind. Sometimes they even seem to perform a magical act over particular events.They're also time machines. Every object that I have brings me back to a glorious or a dark moment of my life. They bring people back from death too. I feel the presence of those who I loved every time I pick up an object that belonged to them. Objects give me comfort. They're blankets in a cold night when feelings are overwhelming.</p> <p>I know I won't be able to take everything with me in my act of home changing. Some things I'll have to leave behind because they're too heavy to carry. Now I mean physically, not emotionally. I hope this detachment doesn't hurt too much. In the end- I try to convince myself- it's just stuff.</p> <p>I've heard that the less objects you possess, the happier you are. I'm still not so sure about that statement. I guess I'll find out soon enough. In the meantime, this list will work as a funeral for those things that I'll have to say goodbye to and as a celebratory homage to those that will keep accompanying me on my hoarding journey. I'll be posting them here once in a while (starting tomorrow).</p> <p>Finally, here's a photo of me in front of the blackboard in my studio in Buenos Aires. In my hands I have one of my favourite books. But I'll talk about them later.</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "the-small-stuff", // 8
@@ -1328,7 +1763,7 @@ const news = [
         alt: "The Small Stuff book cover.",
         title: "The Small Stuff",
         content: "<p>Not so long ago I designed the cover for <a target='_blank' rel='noreferrer' href='https://www.instagram.com/paulyd71/'>Paul Davidson</a>'s debut fiction novel <i>THE SMALL STUFF</i>. Coming April 2022 from <a target='_blank' rel='noreferrer' href='https://www.instagram.com/hadleighhousepublishing/'>Hadleigh House Publishing</a>.</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "the-small-stuff-2", //.jpg || .webp
             },
@@ -1356,7 +1791,7 @@ const news = [
         alt: "Stefan Zweig illustration.",
         title: "Stefan Zweig",
         content: "<p>Stefan Zweig was born in Vienna on November 28, 1881, exactly 140 years ago. He was a novelist, a playwright, a journalist and a biographer best known for his 1922 novel Amok. In 1934 Zweig was forced to leave Austria following Hitler's rise to power. He died in Brasil in 1942 after a suicide pact with his wife Lotte.</p> <p>Zweig's books were habitual at home when I was growing up, since my grandparents were also from Vienna, also had to leave before the occupation of Austria and were very acquainted to his writings.  Many years later, I was happily surprised to find out that Wes Anderson was partly inspired in his work when he wrote The Grand Budapest Hotel.</p> <p>Images belong to The Wes Anderson Collection: The Grand Budapest Hotel, written by Matt Zoller Seitz, published by Abrams Books, 2015 .</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "stefan-zweig-2", //.jpg || .webp
             },
@@ -1381,7 +1816,7 @@ const news = [
         alt: "Anthology Magazine covers.",
         title: "Anthology Magazine",
         content: "<p>Thank you Edel Cassidy <a target='_blank' rel='noreferrer' href='https://www.instagram.com/anthologymagazine/'>@anthologymagazine</a> for a beautiful article about my artists portraits. I'm on the cover! </p> <p>You can order the Winter Issue here <a target='_blank' rel='noreferrer' href='https://bit.ly/3bI0JBp'>https://bit.ly/3bI0JBp</a></p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "anthology-magazine-2", //.jpg || .webp
             },
@@ -1403,7 +1838,7 @@ const news = [
         alt: "Frank Lloyd Wright illustration.",
         title: "Frank Lloyd Wright: Timeless",
         content: "<p>Spoke Art Gallery and the Frank Lloyd Wright Foundation return this weekend with Frank Lloyd Wright: Timeless, an annual show featuring a dozen artists reinterpreting their favorite Frank Lloyd Wright sites. See it in person at Taliesin West in Scottsdale, AZ.</p> <p>My contribution this year is a new 3D View-Max-ter reel.</p> <p>For more info go to <a target='_blank' rel='noreferrer' href='https://www.instagram.com/spoke_art/'>@spoke_art</a> or <a target='_blank' rel='noreferrer' href='https://www.instagram.com/wrighttaliesin/'>@wrighttaliesin</a></p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "FLW-Timeless-2", //.jpg || .webp
             },
@@ -1437,7 +1872,7 @@ const news = [
         alt: "Director Bong Joon-ho and Production Designer Lee Ha-jun holding Parasite Poster.",
         title: "parasite",
         content: "<p>Thank you Director Bong Joon-ho and Production Designer Lee Ha-jun for this wonderful picture with my Parasite poster!</p> <p>I couldn't feel more honoured.</p>",
-        aditionalImages: []
+        additionalImages: []
     },
     {
         name: "art-classes", // 3
@@ -1449,7 +1884,7 @@ const news = [
         alt: "Group of children at an art show.",
         title: "Art classes",
         content: "<p><a target='_blank' rel='noreferrer' href='https://www.instagram.com/thinkmuseum/'>@thinkmuseum</a> is giving art classes to kids after visiting my show at <a target='_blank' rel='noreferrer' href='https://www.instagram.com/myartmuseum_official/'>My Art Museum</a>.</p> <p>There they create their own portraits with a lot of hair to honor me. They're all so very good! 🏆✨✨✨</p> <p>Images courtesy of <a target='_blank' rel='noreferrer' href='https://www.instagram.com/thinkmuseum/'>@thinkmuseum</a></p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "art-classes-2", //.jpg || .webp
             },
@@ -1486,7 +1921,7 @@ const news = [
         alt: "AI-AP American Illustration AI40 selected winner.",
         title: "American Illustration",
         content: "<p>Thank you <a target='_blank' rel='noreferrer' href='https://www.instagram.com/american_illustration_winners/'>@american_illustration_winners</a> for the honor!</p>",
-        aditionalImages: [
+        additionalImages: [
             {
                 name: "american-illustration-2", //.jpg || .webp
             },
@@ -1502,22 +1937,9 @@ const news = [
         alt: "Picture of my studio's blackboard.",
         title: "Blackboard",
         content: "<p>It's Sunday. I have a blackboard.</p> <p>#facts</p>",
-        aditionalImages: []
+        additionalImages: []
     },
 ];
-
-
-// Function definitions
-
-const applyBackgroundColor = (color) => {
-    document.querySelector(".main-news").style.backgroundColor = color;
-
-    document.querySelector(".rss-link").style.backgroundColor = color;
-
-    const tooltip = document.querySelector(".rss-link .tooltip");
-    tooltip.style.backgroundColor = color;
-    tooltip.style.setProperty('--pseudo-border-color', `transparent ${color} transparent transparent`);
-}
 
 const getNameParam = () => {
     const queryString = window.location.search;
@@ -1533,55 +1955,30 @@ const getNameParam = () => {
 }
 
 const getFromParam = () => {
-    const queryString = window.location.search;
-    const urlParam = new URLSearchParams(queryString);
+    const from = parseInt(new URLSearchParams(window.location.search).get('from'), 10);
 
-    let from = 0;
-
-    if (urlParam.get('item') != null){
-        from = urlParam.get('item');
-    }
-
-    return from;
+    return Number.isInteger(from) && from >= 0 ? from : 0;
 }
 
-const getToParam = () => {
-    const queryString = window.location.search;
-    const urlParam = new URLSearchParams(queryString);
-
-    let to = 9;
-
-    if (urlParam.get('item') != null){
-        to = urlParam.get('to');
-    }
-
-    return to;
-}
+const articlesPerPage = 10;
 
 const generateSingleArticle = (article) => {
-    const aditionalImages = article.aditionalImages.length;
-
-    let dots = "";
-
-    if (aditionalImages > 0){
-        for (let i = 0; i < aditionalImages; i++) {
-            dots += "<div class='dot' data-src='images/media-news/" + article.aditionalImages[i].name + "'></div>";
-        }
-    }
+    const totalImages = article.additionalImages.length + 1;
 
     const content = `
         <article class="single-item">
             <div class="link-date">
-                <a class="news-link" href="news.html">
+                <a class="news-link text boldify" href="news.html">
                     <img src="icons/cheveron-left.svg" alt="Left arrow icon.">
                     <span>Latest news</span>
                 </a>
-                <time datetime="${article.dateTime}">${article.date}</time>
+                <time datetime="${article.dateTime}" class="text">${article.date}</time>
             </div>
-            <h2>${article.title}</h2>
+
+            <h2 class="title">${article.title}</h2>
+
             <div class="image-container">
                 <picture data-news="${article.name}">
-
                     <source class="sourceWebp" srcset="images/media-news/${article.hero}.webp" type="image/webp">
 
                     <source class="sourceJpg" srcset="images/media-news/${article.hero}.jpg" type="image/jpeg">
@@ -1589,25 +1986,26 @@ const generateSingleArticle = (article) => {
                     <img class="srcImg" src="images/media-news/${article.hero}.jpg"
                     alt="${article.alt}"
                     width="${article.width}" height="${article.height}">
-
                 </picture>
-                <div class="controls-container" ${article.aditionalImages.length > 0 ? '' : 'style="display:none;"'}>
+                <div class="controls-container" ${article.additionalImages.length > 0 ? '' : 'style="display:none;"'}>
                     <div class="controls">
                         <button aria-label="Previous image" type="button" name="button" class="previous">
-                            <img aria-hidden="true" src="icons/cheveron-outline-left.svg" alt="Left icon.">
+                            <img aria-hidden="true" src="icons/cheveron-left.svg" alt="Left icon.">
                         </button>
 
+                        <div class="counter" data-index="0" ${totalImages > 1 ? '' : 'style="display:none;"'}>1/${totalImages}</div>
+
                         <button aria-label="Next image" type="button" name="button" class="next">
-                            <img aria-hidden="true" src="icons/cheveron-outline-right.svg" alt="Close menu icon.">
+                            <img aria-hidden="true" src="icons/cheveron-right.svg" alt="Close menu icon.">
                         </button>
                     </div>
                 </div>
-                <div class="dots-container ${article.name}" ${article.aditionalImages.length > 0 ? '' : 'style="display:none;"'}>
-                    <div class="dot active" data-src="images/media-news/${article.hero}"></div>
-                    ${dots}
-                </div>
+
             </div>
-            ${article.content}
+
+            <div class="content-container">
+                ${article.content}
+            </div>
         </article>
     `;
 
@@ -1623,10 +2021,9 @@ const generateSingleArticle = (article) => {
 }
 
 const generateNewsByPage = (news) => {
-    let from = getFromParam();
-    let to = getToParam();
+    const from = getFromParam();
 
-    for (let i = from; i <= to; i++) {
+    for (let i = from; i < from + articlesPerPage; i++) {
 
         if (typeof news[i] !== 'undefined'){
 
@@ -1640,15 +2037,7 @@ const generateNewsByPage = (news) => {
 }
 
 const generateArticle = (article, index) => {
-    const aditionalImages = article.aditionalImages.length;
-
-    let dots = "";
-
-    if (aditionalImages > 0){
-        for (let i = 0; i < aditionalImages; i++) {
-            dots += "<div class='dot' data-src='images/media-news/" + article.aditionalImages[i].name + "'></div>";
-        }
-    }
+    const totalImages = article.additionalImages.length + 1;
 
     let lazy = index;
     if (index.toString().length > 1){
@@ -1657,7 +2046,7 @@ const generateArticle = (article, index) => {
 
     const content = `
         <article class="item">
-            <time datetime="${article.dateTime}">${article.date}</time>
+            <time datetime="${article.dateTime}" class="text">${article.date}</time>
             <h2>${article.title}</h2>
             <div class="image-container">
                 <picture data-news="${article.name}">
@@ -1669,31 +2058,51 @@ const generateArticle = (article, index) => {
                     <img class="srcImg" src="images/media-news/${article.hero}.jpg"
                     alt="${article.alt}"
                     width="${article.width}" height="${article.height}"
-                    ${article.aditionalImages.length > 0 ? '' : 'style="width:100%;"'}
                     ${lazy > 3 ? 'loading="lazy"' : 'loading="eager"'}>
 
                 </picture>
-                <div class="controls-container" ${article.aditionalImages.length > 0 ? '' : 'style="display:none;"'}>
+                <div class="controls-container" ${article.additionalImages.length > 0 ? '' : 'style="display:none;"'}>
                     <div class="controls">
                         <button aria-label="Previous image" type="button" name="button" class="previous">
-                            <img aria-hidden="true" src="icons/cheveron-outline-left.svg" alt="Left icon.">
+                            <img aria-hidden="true" src="icons/cheveron-left.svg" alt="Left icon.">
                         </button>
 
+                        <div class="counter" data-index="0" ${totalImages > 1 ? '' : 'style="display:none;"'}>1/${totalImages}</div>
+
                         <button aria-label="Next image" type="button" name="button" class="next">
-                            <img aria-hidden="true" src="icons/cheveron-outline-right.svg" alt="Close menu icon.">
+                            <img aria-hidden="true" src="icons/cheveron-right.svg" alt="Close menu icon.">
                         </button>
                     </div>
                 </div>
-                <div class="dots-container ${article.name}" ${article.aditionalImages.length > 0 ? '' : 'style="display:none;"'}>
-                    <div class="dot active" data-src="images/media-news/${article.hero}"></div>
-                    ${dots}
-                </div>
+
             </div>
             ${article.content}
         </article>
     `;
 
     return content;
+}
+
+// Hero image followed by the additional images, as paths without extension
+const getImages = (newsName) => {
+    const selectedNews = news.find(item => item.name === newsName);
+
+    return [selectedNews.hero, ...selectedNews.additionalImages.map(image => image.name)]
+        .map(name => "images/media-news/" + name);
+}
+
+// Move the counter by step (1 or -1), looping at both ends, and return the new image url
+const updateCounter = (event, newsName, step) => {
+    const images = getImages(newsName);
+
+    const counter = event.target.closest("article").querySelector(".counter");
+
+    const index = (parseInt(counter.dataset.index) + step + images.length) % images.length;
+
+    counter.dataset.index = index;
+    counter.textContent = (index + 1) + "/" + images.length;
+
+    return images[index];
 }
 
 const next = (event) => {
@@ -1707,23 +2116,7 @@ const next = (event) => {
     heroImage.style.right = "unset";
     heroImage.style.left = "unset";
 
-    const aditionalImages = document.querySelectorAll(".dots-container." + newsName + " .dot");
-
-    const currentSelected = document.querySelector(".dots-container." + newsName + " .dot.active");
-
-    let nextImage = currentSelected.nextElementSibling; //div class dot
-
-    if (nextImage == null){
-        nextImage = aditionalImages[0];
-    }
-
-    aditionalImages.forEach((element) => {
-        element.classList.remove("active");
-    });
-
-    nextImage.classList.add("active");
-
-    const url = nextImage.getAttribute('data-src');
+    const url = updateCounter(event, newsName, 1);
 
     // set transition
     heroImage.style.opacity = "0";
@@ -1759,24 +2152,7 @@ const previous = (event) => {
     heroImage.style.right = "unset";
     heroImage.style.left = "unset";
 
-    const aditionalImages = document.querySelectorAll(".dots-container." + newsName + " .dot");
-
-    const currentSelected = document.querySelector(".dots-container." + newsName + " .dot.active");
-
-    let previousImage = currentSelected.previousElementSibling; //div class dot
-
-    if (previousImage == null){
-        let lastImage = (aditionalImages.length) -1;
-        previousImage = aditionalImages[lastImage];
-    }
-
-    aditionalImages.forEach((element) => {
-        element.classList.remove("active");
-    });
-
-    previousImage.classList.add("active");
-
-    const url = previousImage.getAttribute('data-src');
+    const url = updateCounter(event, newsName, -1);
 
     // set transition
     heroImage.style.opacity = "0";
@@ -1818,19 +2194,19 @@ const generatePagination = (news) => {
 
     let page = 0;
 
-    for (let i = 0; i < news.length; i+= 10) {
-
-        let counter = i + 9;
+    for (let i = 0; i < news.length; i+= articlesPerPage) {
 
         page++;
 
-        let pagination = `
-            <a href="news.html?item=${i}&to=${counter}">
-                <li ${from == i ? 'class="active"' : ''}>${page}</li>
+        const pagination = `
+          <li ${from === i ? 'class="active"' : ''}>
+            <a href="news.html?from=${i}">
+              ${page}
             </a>
+          </li>
         `;
 
-        let paginationContainer = document.querySelector(".pagination");
+        const paginationContainer = document.querySelector(".pagination");
 
         paginationContainer.insertAdjacentHTML('beforeend', pagination);
     }
@@ -1849,6 +2225,28 @@ const resize = () => {
 
     });
     grid.removeAttribute("style");
+    stretchLastItems(grid, rowHeight, rowGap);
+}
+
+const stretchLastItems = (grid, rowHeight, rowGap) => {
+    const gridBottom = grid.getBoundingClientRect().bottom;
+    const lastItemByColumn = new Map();
+
+    grid.querySelectorAll(".item").forEach(item => {
+        const { left, bottom } = item.getBoundingClientRect();
+        const current = lastItemByColumn.get(left);
+        if (!current || bottom > current.bottom) {
+            lastItemByColumn.set(left, { item, bottom });
+        }
+    });
+
+    lastItemByColumn.forEach(({ item, bottom }) => {
+        const extraRows = Math.round((gridBottom - bottom) / (rowHeight + rowGap));
+        if (extraRows > 0) {
+            const span = parseInt(item.style.gridRowEnd.replace("span ", ""));
+            item.style.gridRowEnd = `span ${span + extraRows}`;
+        }
+    });
 }
 
 const getStyleValue = (element, style) => {
@@ -1858,17 +2256,12 @@ const getStyleValue = (element, style) => {
 const setMasonryLayout = () => {
     window.addEventListener("load", resize);
     window.addEventListener("resize", resize);
+    // Fonts can finish loading after "load" and change the articles' height
+    document.fonts.addEventListener("loadingdone", resize);
 }
 
 
 // Code execution
-
-let backgroundColor = localStorage.getItem('backgroundColor');
-if (backgroundColor == null){
-    backgroundColor = '#6fa594';
-}
-
-applyBackgroundColor(backgroundColor);
 
 const articleName = getNameParam();
 const article = news.find(article => article.name === articleName);
@@ -1905,9 +2298,7 @@ document.addEventListener('touchstart', (event) => {
     if (event.target.matches('img.srcImg')) {
         const newsName = event.target.parentElement.getAttribute('data-news');
 
-        const aditionalImages = document.querySelector(".dots-container." + newsName).children;
-
-        if (aditionalImages.length > 1){
+        if (getImages(newsName).length > 1){
             touchstartX = event.changedTouches[0].screenX;
         }
     }
@@ -1918,9 +2309,7 @@ document.addEventListener('touchend', (event) => {
     if (event.target.matches('img.srcImg')) {
         const newsName = event.target.parentElement.getAttribute('data-news');
 
-        const aditionalImages = document.querySelector(".dots-container." + newsName).children;
-
-        if (aditionalImages.length > 1){
+        if (getImages(newsName).length > 1){
 
             touchendX = event.changedTouches[0].screenX;
             handleGesture(event);
