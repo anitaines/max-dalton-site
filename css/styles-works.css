@@ -42,14 +42,14 @@
   z-index: 100;
   top: 0;
   right: 0;
+  bottom: 0;
   width: 100vw;
-  height: 101vh;
   overflow-y: scroll;
   background-color: #fff;
 }
 
 .pre-loader-content {
-  height: 101vh;
+  height: 100%;
   width: 100vw;
   background-color: #fff;
   display: flex;
