@@ -5,52 +5,58 @@
 /*************************************/
 
 .main-contact {
-  display: flex;
-  flex-wrap: wrap;
-  flex-direction: column;
-  justify-content: space-between;
+  background-image: url('../images/media-contact/contact-mobile.jpg');
+  background-image: image-set(
+    url("../images/media-contact/contact-mobile.webp") type("image/webp"),
+    url("../images/media-contact/contact-mobile.jpg") type("image/jpeg")
+  );
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top;
 
   @media (min-width:992px) {
-    flex-direction: row;
+    background-image: url('../images/media-contact/contact-desktop.jpg');
+    background-image: image-set(
+      url("../images/media-contact/contact-desktop.webp") type("image/webp"),
+      url("../images/media-contact/contact-desktop.jpg") type("image/jpeg")
+    );
+    background-size: 100%;
   }
 }
 
 .main-contact .info-container {
+  border: 2px solid #000;
+  background-color: #fff;
   text-align: center;
-  margin: 0 auto;
+  padding: 25px 20px 46px;
+  position: absolute;
+  width: 75%;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  @media (min-width:768px) {
+    width: auto;
+  }
 
   @media (min-width:992px) {
-    width: 45%;
+    padding: 25px 40px 72px;
   }
 }
 
+.main-contact .info-container h2 {
+  margin: 0;
+}
+
 .main-contact .info-container p {
-  margin: 35px 18px 10px;
+  margin: 35px 0 10px;
 
   @media (min-width:992px) {
-    margin: 42px 18px 10px;
+    margin: 42px 0 10px;
   }
 }
 
 .main-contact .info-container a {
   text-decoration: underline;
   margin: 0;
-}
-
-.main-contact .image-container {
-  width: 100%;
-  margin: 40px 0 0;
-  display: flex;
-  align-items: center;
-  background-color: #fff;
-
-  @media (min-width:992px) {
-    width: 50%;
-    margin: 0;
-    border-top: none;
-  }
-}
-
-.main-contact .image-container img {
-  width: 100%;
 }
