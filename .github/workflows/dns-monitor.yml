@@ -1,0 +1,80 @@
+name: DNS & HTTPS monitor
+
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Install dig
+        run: command -v dig || (sudo apt-get update -qq && sudo apt-get install -y -qq dnsutils)
+
+      - name: Run checks
+        shell: bash
+        run: |
+          set -u
+          DOMAIN="max-dalton.com"
+          WWW_TARGET="anitaines.github.io."
+          EXPECTED_NS="hgns1.hostgator.com. hgns2.hostgator.com."
+          EXPECTED_A="185.199.108.153 185.199.109.153 185.199.110.153 185.199.111.153"
+          CHALLENGE_NAME="_github-pages-challenge-anitaines.$DOMAIN"
+          CHALLENGE_VALUE="7595413f6975e8821eee442cc830cb"
+
+          FAIL=0
+          norm() { tr 'A-Z' 'a-z' | sort | paste -sd' ' -; }
+          check() { # label, expected, actual
+            if [ "$2" = "$3" ]; then
+              echo "OK    $1"
+            else
+              echo "FAIL  $1"
+              echo "      expected: ${2:-<empty>}"
+              echo "      got:      ${3:-<empty>}"
+              FAIL=1
+            fi
+          }
+
+          echo "--- 1. Registry: which nameservers does .com send people to?"
+          REG=$(dig @a.gtld-servers.net "$DOMAIN" NS +norecurse +noall +authority | awk '{print $5}' | norm)
+          check "registry NS" "$EXPECTED_NS" "$REG"
+
+          echo "--- 2. HostGator's nameservers: what do they answer?"
+          for S in hgns1.hostgator.com hgns2.hostgator.com; do
+            check "$S NS"            "$EXPECTED_NS"           "$(dig @$S $DOMAIN NS +short | norm)"
+            check "$S A"             "$EXPECTED_A"            "$(dig @$S $DOMAIN A +short | norm)"
+            check "$S AAAA (none)"   ""                       "$(dig @$S $DOMAIN AAAA +short | norm)"
+            check "$S www CNAME"     "$WWW_TARGET"            "$(dig @$S www.$DOMAIN CNAME +short | norm)"
+            check "$S GitHub TXT"    "\"$CHALLENGE_VALUE\""   "$(dig @$S $CHALLENGE_NAME TXT +short | norm)"
+          done
+
+          echo "--- 3. Public resolvers: what do most visitors get?"
+          for R in 8.8.8.8 1.1.1.1 9.9.9.9; do
+            check "resolver $R A" "$EXPECTED_A" "$(dig @$R $DOMAIN A +short | norm)"
+          done
+
+          echo "--- 4. HTTPS on every GitHub IP, with certificate name validation"
+          for HOST in $DOMAIN www.$DOMAIN; do
+            for IP in $EXPECTED_A; do
+              CODE=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 \
+                       --resolve "$HOST:443:$IP" "https://$HOST/" 2>&1)
+              case "$CODE" in
+                2??|3??) echo "OK    https://$HOST via $IP ($CODE)" ;;
+                *)       echo "FAIL  https://$HOST via $IP: $CODE"; FAIL=1 ;;
+              esac
+            done
+          done
+
+          echo "--- 5. Certificate expiry (fail if under 14 days)"
+          END=$(echo | openssl s_client -connect 185.199.108.153:443 -servername "$DOMAIN" 2>/dev/null \
+                | openssl x509 -noout -enddate 2>/dev/null | cut -d= -f2)
+          if [ -n "$END" ] && [ $(( ( $(date -d "$END" +%s) - $(date +%s) ) / 86400 )) -ge 14 ]; then
+            echo "OK    certificate valid until $END"
+          else
+            echo "FAIL  certificate expiring soon or unreadable: ${END:-<none>}"
+            FAIL=1
+          fi
+
+          exit $FAIL
